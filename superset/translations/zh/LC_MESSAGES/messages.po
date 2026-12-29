@@ -587,9 +587,9 @@ msgstr "%s（缺失）"
 msgid "%s (now temporal)"
 msgstr "%s（现为时间类型）"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s (semantic view, not selectable)"
-msgstr ""
+msgstr "%s（语义视图，不可选择）"
 
 #, python-format
 msgid "%s ENCRYPTED EXTRA"
@@ -684,9 +684,9 @@ msgstr "%s 字节"
 msgid "%s change(s)"
 msgstr "%s 项变更"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s change(s) no longer apply to the latest canvas and were left out: %s"
-msgstr ""
+msgstr "有 %s 项更改不再适用于最新画布，已将其忽略：%s"
 
 #, python-format
 msgid "%s chart"
@@ -703,14 +703,14 @@ msgid "%s chart updated"
 msgid_plural "%s charts updated"
 msgstr[0] "已更新 %s 张图表"
 
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "%s chart, dashboard or filter uses this semantic view and will show an "
 "error until it is restored."
 msgid_plural ""
 "%s charts, dashboards or filters use this semantic view and will show an "
 "error until it is restored."
-msgstr[0] ""
+msgstr[0] "有 %s 个图表、看板或筛选器使用了此语义视图，在恢复前将显示错误。"
 
 #, python-format
 msgid "%s column"
@@ -1688,10 +1688,11 @@ msgstr "已存在同名规则。"
 msgid "A saved query with this name already exists"
 msgstr ""
 
+#, fuzzy
 msgid ""
 "A semantic layer cannot be deleted while it contains semantic views. Its "
 "semantic views could not be listed."
-msgstr ""
+msgstr "语义层包含语义视图时无法删除。无法列出其语义视图。"
 
 msgid ""
 "A semantic query filter is invalid. Check its operator and values, then "
@@ -2588,8 +2589,9 @@ msgid ""
 "DELETE, etc)"
 msgstr "允许执行DDL（数据定义语言：CREATE、DROP、TRUNCATE等）和DML（数据修改语言：INSERT、UPDATE、DELETE等）"
 
+#, fuzzy
 msgid "Allow these addresses in your firewall or network policy."
-msgstr ""
+msgstr "请在防火墙或网络策略中允许这些地址。"
 
 msgid "Allow this database to be explored"
 msgstr "允许浏览此数据库"
@@ -2609,8 +2611,9 @@ msgstr "允许的邮箱域名"
 msgid "Alphabetical"
 msgstr "按字母顺序排列"
 
+#, fuzzy
 msgid "Already a dataset (will be skipped)"
-msgstr ""
+msgstr "已是数据集（将跳过）"
 
 msgid "Already at this version"
 msgstr "已经是当前版本"
@@ -2649,10 +2652,11 @@ msgstr "发生了一个错误"
 msgid "An alert named \"%(name)s\" already exists"
 msgstr "名为“%(name)s”的告警已存在"
 
+#, fuzzy
 msgid ""
 "An alert or report uses this semantic view. Remove or repoint it before "
 "archiving the view."
-msgstr ""
+msgstr "有告警或报表正在使用此语义视图。请在归档该视图前将其移除或重新指向。"
 
 msgid ""
 "An archived semantic view has the same name and definition. Restore it "
@@ -2843,9 +2847,9 @@ msgstr "获取编辑器值时出错：%s"
 msgid "An error occurred while fetching function names."
 msgstr "获取函数名称时出错。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "An error occurred while fetching modifiers: %s"
-msgstr ""
+msgstr "获取修改者时出错：%s"
 
 #, python-format
 msgid "An error occurred while fetching row level security subject values: %s"
@@ -2910,9 +2914,9 @@ msgstr "生成文件时出错。请重试，如果问题仍然存在，请联系
 msgid "An error occurred while importing %s: %s"
 msgstr "导入 %s 时出错：%s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "An error occurred while importing CSS templates: %s"
-msgstr ""
+msgstr "导入 CSS 模板时出错：%s"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
 msgid ""
@@ -3158,8 +3162,9 @@ msgstr "任何使用这些主题的看板将自动与它们解除关联。"
 msgid "Any dashboards using this theme will be automatically dissociated from it."
 msgstr "任何使用此主题的看板都将自动与其解除关联。"
 
+#, fuzzy
 msgid "Any database with a SQLAlchemy URI can be added."
-msgstr ""
+msgstr "任何带有 SQLAlchemy URI 的数据库都可以添加。"
 
 msgid "Application default"
 msgstr "应用默认"
@@ -3259,17 +3264,18 @@ msgstr "归档所选的图表？"
 msgid "Archive selected dashboards?"
 msgstr "归档所选的看板？"
 
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Archive the other semantic view, %s? You can restore it from Recently "
 "Archived."
 msgid_plural ""
 "Archive the other semantic views, %s? You can restore them from Recently "
 "Archived."
-msgstr[0] ""
+msgstr[0] "归档其他语义视图 %s？您可以从“最近归档”中恢复。"
 
+#, fuzzy
 msgid "Archive the other semantic views?"
-msgstr ""
+msgstr "归档其他语义视图？"
 
 msgid "Archived"
 msgstr "已归档"
@@ -3299,11 +3305,12 @@ msgstr "已归档项目必须先恢复，才能打开。"
 msgid "Archived: %s"
 msgstr "已归档：%s"
 
+#, fuzzy
 msgid ""
 "Archiving is blocked while an alert or report uses a selected semantic "
 "view. Charts and dashboards on archived semantic views show an error "
 "until the views are restored."
-msgstr ""
+msgstr "当告警或报表使用所选语义视图时，无法归档。在语义视图恢复之前，基于已归档语义视图的图表和看板会显示错误。"
 
 msgid ""
 "Archiving or deleting this chart will be blocked while the following "
@@ -3330,8 +3337,9 @@ msgstr "确实要删除选定的 %s 吗？"
 msgid "Are you sure you want to delete the selected annotations?"
 msgstr "确实要删除选定的注释吗？"
 
+#, fuzzy
 msgid "Are you sure you want to delete the selected canvases?"
-msgstr ""
+msgstr "确定要删除所选画布吗？"
 
 msgid "Are you sure you want to delete the selected charts?"
 msgstr "确实要删除所选图表吗？"
@@ -3428,9 +3436,9 @@ msgstr "面积图与折线图类似，都用相同的刻度表示变量，但面
 msgid "Arrow"
 msgstr "箭头"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Ask an administrator to grant you %(permission)s on %(resource)s."
-msgstr ""
+msgstr "请联系管理员为您授予 %(resource)s 的 %(permission)s 权限。"
 
 msgid "Assign a set of parameters as"
 msgstr "将一组参数指定为"
@@ -3444,8 +3452,9 @@ msgstr "关联的告警与报表"
 msgid "Asynchronous query execution"
 msgstr "异步执行查询"
 
+#, fuzzy
 msgid "At least one editor is required"
-msgstr ""
+msgstr "至少需要一位编辑者"
 
 msgid "Athena work group to run queries against"
 msgstr ""
@@ -4089,8 +4098,9 @@ msgid ""
 "Bar chart."
 msgstr ""
 
+#, fuzzy
 msgid "Can make limits stricter, never looser"
-msgstr ""
+msgstr "可以将限制设得更严格，但绝不能放宽"
 
 msgid "Can not move top level tab into nested tabs"
 msgstr "无法将顶级选项卡移动到嵌套选项卡中"
@@ -5808,8 +5818,9 @@ msgstr "复制查询URL"
 msgid "Copy query link to your clipboard"
 msgstr "将查询链接复制到剪贴板"
 
+#, fuzzy
 msgid "Copy the HTTP path of your cluster."
-msgstr ""
+msgstr "复制集群的 HTTP 路径。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fr, ja, lv, mi, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -5864,10 +5875,11 @@ msgid ""
 "Deleting them may break charts and dashboards."
 msgstr "无法检查依赖所选%s的图表和看板。删除操作可能会导致图表和看板失效。"
 
+#, fuzzy
 msgid ""
 "Could not check which charts and dashboards use this semantic view. "
 "Archiving it may make them unavailable."
-msgstr ""
+msgstr "无法检查哪些图表和看板使用了此语义视图。归档它可能导致这些对象不可用。"
 
 msgid ""
 "Could not check which charts will be removed. Restoring may remove charts"
@@ -5918,9 +5930,9 @@ msgid ""
 " See the server logs for details."
 msgstr "无法加载此配置的元数据；显示默认表单。详情请参阅服务器日志。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Could not load the stored secrets: %s"
-msgstr ""
+msgstr "无法加载已存储的密钥：%s"
 
 msgid ""
 "Could not parse the CSS to convert @import rules. Check for syntax errors"
@@ -6397,10 +6409,11 @@ msgid ""
 "applied"
 msgstr ""
 
+#, fuzzy
 msgid ""
 "Dark mode is turned off for this deployment, so a system dark theme would"
 " have no effect"
-msgstr ""
+msgstr "此部署已关闭深色模式，因此系统深色主题不会生效"
 
 msgid "Dashboard"
 msgstr "看板"
@@ -7251,13 +7264,14 @@ msgstr "删除所选"
 msgid "Delete template"
 msgstr "删除模板"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Delete the other semantic view, %s? This cannot be undone."
 msgid_plural "Delete the other semantic views, %s? This cannot be undone."
-msgstr[0] ""
+msgstr[0] "删除其他语义视图 %s？此操作无法撤销。"
 
+#, fuzzy
 msgid "Delete the other semantic views?"
-msgstr ""
+msgstr "删除其他语义视图？"
 
 msgid "Delete theme"
 msgstr "删除主题"
@@ -7453,8 +7467,9 @@ msgstr "在大数字下面显示描述文本"
 msgid "Deselect all"
 msgstr "取消全选"
 
+#, fuzzy
 msgid "Deselect the items you cannot modify and try again."
-msgstr ""
+msgstr "请取消选择您无法修改的项目，然后重试。"
 
 msgid "Deselected series"
 msgstr "已取消选择的系列"
@@ -8207,10 +8222,11 @@ msgstr "编辑者"
 msgid "Editors"
 msgstr "编辑者"
 
+#, fuzzy
 msgid ""
 "Editors is a list of subjects who can alter the canvas. Searchable by "
 "name."
-msgstr ""
+msgstr "编辑者是可以修改画布的主体列表。可按名称搜索。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fa, fi, fr, it, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn,
@@ -8531,8 +8547,9 @@ msgstr "输入报表名称"
 msgid "Enter stored epoch partition keys, not timestamps"
 msgstr "请输入存储的纪元分区键，而非时间戳"
 
+#, fuzzy
 msgid "Enter the database passwords to import them."
-msgstr ""
+msgstr "输入数据库密码以导入。"
 
 msgid ""
 "Enter the email address of your account and we will send you a link to "
@@ -8552,11 +8569,14 @@ msgstr "输入组名称"
 msgid "Enter the required %(dbModelName)s credentials"
 msgstr "请输入必要的 %(dbModelName)s 的凭据"
 
+#, fuzzy
 msgid ""
 "Enter the scopes allowed by your Snowflake integration, for example "
 "session:role:ANALYST refresh_token. Without a role scope, Snowflake uses "
 "the user's default role."
 msgstr ""
+"输入您的 Snowflake 集成允许的范围，例如 session:role:ANALYST "
+"refresh_token。未指定角色范围时，Snowflake 使用用户的默认角色。"
 
 msgid "Enter the user's email"
 msgstr "输入用户的电子邮件"
@@ -8575,8 +8595,9 @@ msgstr "输入用户密码"
 msgid "Enter the user's username"
 msgstr "输入用户的用户名"
 
+#, fuzzy
 msgid "Enter the values that were masked on export to import this database."
-msgstr ""
+msgstr "输入导出时被遮蔽的值以导入此数据库。"
 
 msgid "Enter theme name"
 msgstr "输入主题名称"
@@ -8584,9 +8605,9 @@ msgstr "输入主题名称"
 msgid "Enter values"
 msgstr "输入值"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Enter your %(dbModelName)s database connection details"
-msgstr ""
+msgstr "输入您的 %(dbModelName)s 数据库连接详情"
 
 #, python-format
 msgid "Enter your %(provider)s connection details"
@@ -10161,11 +10182,13 @@ msgstr "H3 列"
 msgid "HTTP Path"
 msgstr "HTTP 路径"
 
+#, fuzzy
 msgid "HTTPS will be used to connect to the Druid SQL endpoint."
-msgstr ""
+msgstr "将使用 HTTPS 连接 Druid SQL 端点。"
 
+#, fuzzy
 msgid "HTTPS will be used to connect to the Trino coordinator."
-msgstr ""
+msgstr "将使用 HTTPS 连接 Trino 协调器。"
 
 #. do-not-translate
 msgid "Handlebars"
@@ -10393,6 +10416,7 @@ msgstr "Id"
 msgid "Id of root node of the tree."
 msgstr "树的根节点的ID。"
 
+#, fuzzy
 msgid ""
 "If Presto or Trino, all the queries in SQL Lab are going to be executed "
 "as the currently logged on user who must have permission to run them. If "
@@ -10405,6 +10429,11 @@ msgid ""
 "credentials. Snowflake OAuth2 connections also require it for embedded "
 "guest credentials."
 msgstr ""
+"如果使用 Presto 或 Trino，SQL Lab 中的所有查询都将以当前登录用户的身份执行，该用户必须具有运行查询的权限。如果使用 Hive"
+" 且启用了 hive.server2.enable.doAs，则以服务账号运行查询，但会通过 hive.server2.proxy.user "
+"属性模拟当前登录用户。如果使用 Databricks，则使用 OAuth2 以当前登录用户身份进行身份验证。如果使用 Snowflake 或 "
+"Google Sheets，且数据库配置了 OAuth 身份验证，则通过用户自己的 OAuth2 "
+"凭据以当前登录用户身份运行查询。Snowflake OAuth2 连接使用嵌入式访客凭据时也需要启用此选项。"
 
 msgid "If a metric is specified, sorting will be done based on the metric value"
 msgstr "如果指定了指标，则将根据该指标值进行排序"
@@ -10685,10 +10714,11 @@ msgstr "内部左上"
 msgid "Inside top right"
 msgstr "右上角内部"
 
+#, fuzzy
 msgid ""
 "Install the notification bot in the approved team before delivery. You "
 "can save this alert, but delivery requires an active installation."
-msgstr ""
+msgstr "请在已批准团队中安装通知机器人后再投递。您可以保存此告警，但投递需要有效的安装。"
 
 msgid "Intensity"
 msgstr "强度"
@@ -11317,8 +11347,9 @@ msgstr "图形的布局类型"
 msgid "Layout type of tree"
 msgstr "树的布局类型"
 
+#, fuzzy
 msgid "Learn how to connect a database driver"
-msgstr ""
+msgstr "了解如何连接数据库驱动"
 
 msgid "Least recently modified"
 msgstr "最近修改时间最久"
@@ -11493,8 +11524,9 @@ msgstr ""
 msgid "Limit recipients to users"
 msgstr "将收件人限制为用户"
 
+#, fuzzy
 msgid "Limit time ranges on all dashboards"
-msgstr ""
+msgstr "限制所有看板的时间范围"
 
 msgid "Limit type"
 msgstr "限制类型"
@@ -11507,10 +11539,11 @@ msgstr ""
 "限制此密钥可访问的 MCP 资源和操作。这些权限范围不限制 REST API 请求，也不会授予用户原本没有的权限。留空则沿用仅依赖 RBAC "
 "的行为。"
 
+#, fuzzy
 msgid ""
 "Limits of a day or longer count whole calendar days, from midnight in the"
 " server's time zone."
-msgstr ""
+msgstr "一天或更长的限制按完整日历日计算，从服务器时区的午夜开始。"
 
 msgid ""
 "Limits the number of cells that get retrieved. With non-additive metrics "
@@ -12006,8 +12039,9 @@ msgid "Matched %(rows)s sampled rows across %(partitions)s partition"
 msgid_plural "Matched %(rows)s sampled rows across %(partitions)s partitions"
 msgstr[0] "已匹配 %(rows)s 行样本，覆盖 %(partitions)s 个分区"
 
+#, fuzzy
 msgid "Materialize cluster to run queries on."
-msgstr ""
+msgstr "用于运行查询的 Materialize 集群。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
 # ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -12738,9 +12772,9 @@ msgstr "原生粒度"
 msgid "Need help? Learn how to connect your database"
 msgstr "需要帮助？学习如何连接到数据库"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Need help? Read the %(dbModelName)s setup guide"
-msgstr ""
+msgstr "需要帮助？请阅读 %(dbModelName)s 设置指南"
 
 msgid "Network Error"
 msgstr "网络错误"
@@ -12863,8 +12897,9 @@ msgstr "没有注释"
 msgid "No applied filters"
 msgstr "没有应用筛选器"
 
+#, fuzzy
 msgid "No approved Teams destinations are configured. Contact your administrator."
-msgstr ""
+msgstr "未配置已批准的 Teams 目标。请联系管理员。"
 
 msgid "No archived items"
 msgstr "没有已归档的项目"
@@ -12923,14 +12958,16 @@ msgstr "没有可用的描述"
 msgid "No eligible time grains configured"
 msgstr ""
 
+#, fuzzy
 msgid "No ending is available for this secret."
-msgstr ""
+msgstr "此密钥没有可用的末尾部分。"
 
 msgid "No entities have this tag currently assigned"
 msgstr "当前没有实体被分配此标签"
 
+#, fuzzy
 msgid "No extension provides a page with this name."
-msgstr ""
+msgstr "没有扩展提供此名称的页面。"
 
 msgid "No filter"
 msgstr "无筛选"
@@ -13003,10 +13040,11 @@ msgstr ""
 msgid "No partition column is set."
 msgstr "尚未设置分区列。"
 
+#, fuzzy
 msgid ""
 "No past runs with a numeric value yet. The chart appears once the alert "
 "has run a few times."
-msgstr ""
+msgstr "尚无包含数值的历史运行记录。告警运行几次后即会显示图表。"
 
 msgid "No provider query is available for this run."
 msgstr "本次运行没有可用的提供方查询。"
@@ -13020,8 +13058,9 @@ msgstr ""
 msgid "No results"
 msgstr "无结果"
 
+#, fuzzy
 msgid "No results for the current filters"
-msgstr ""
+msgstr "当前筛选条件下没有结果"
 
 msgid "No results found"
 msgstr "未找到结果"
@@ -13080,13 +13119,13 @@ msgid ""
 " a semantic layer or grant you access to one."
 msgstr "您没有可用的语义层。请联系管理员设置语义层或授予您访问权限。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "No semantic views were archived because alerts or reports depend on %s."
-msgstr ""
+msgstr "由于有告警或报表依赖于 %s，未归档任何语义视图。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "No semantic views were deleted because other assets depend on %s."
-msgstr ""
+msgstr "由于其他资源依赖于 %s，未删除任何语义视图。"
 
 msgid "No series available"
 msgstr "无可用系列"
@@ -13558,10 +13597,11 @@ msgstr "只能将现有且处于启用状态的用户邮箱地址用作收件人
 msgid "Only exact match is available for non-string columns."
 msgstr "非字符串列仅支持精确匹配。"
 
+#, fuzzy
 msgid ""
 "Only needed when the server uses a private CA or a self-signed "
 "certificate. Paste the CA_BUNDLE contents."
-msgstr ""
+msgstr "仅当服务器使用私有 CA 或自签名证书时需要。请粘贴 CA_BUNDLE 内容。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
 # sr_Latn]
@@ -13579,9 +13619,9 @@ msgstr "仅支持单个查询"
 msgid "Only the default catalog is supported for this connection"
 msgstr "此连接仅支持默认目录"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Only the ending of secrets with at least %s characters is shown."
-msgstr ""
+msgstr "仅显示长度至少为 %s 个字符的密钥末尾部分。"
 
 #, python-format
 msgid "Only the first %(count)s chart was checked."
@@ -13728,8 +13768,9 @@ msgid ""
 "series."
 msgstr "可选维度，用于将图表拆成多个 K线系列。"
 
+#, fuzzy
 msgid "Optional if your workgroup sets a result location."
-msgstr ""
+msgstr "如果工作组设置了结果位置，则此项可选。"
 
 msgid ""
 "Optional maximum width in pixels for row header labels. Long labels will "
@@ -14074,8 +14115,9 @@ msgstr "粘贴"
 msgid "Paste Private Key here"
 msgstr "在此粘贴私钥"
 
+#, fuzzy
 msgid "Paste a new token into Secure extra and click Save."
-msgstr ""
+msgstr "请将新令牌粘贴到 Secure extra 中并点击保存。"
 
 msgid "Paste content of service credentials JSON file here"
 msgstr "在此粘贴服务凭据 JSON 文件的内容"
@@ -14646,8 +14688,9 @@ msgstr "私钥密码"
 msgid "Private key (PEM)"
 msgstr "私钥 (PEM)"
 
+#, fuzzy
 msgid "Private key passphrase (optional)"
-msgstr ""
+msgstr "私钥密码短语（可选）"
 
 msgid "Proceed"
 msgstr "继续"
@@ -14889,8 +14932,9 @@ msgstr "重新选择字段"
 msgid "Re-select fields for %s"
 msgstr "为 %s 重新选择字段"
 
+#, fuzzy
 msgid "Read from the token's exp claim."
-msgstr ""
+msgstr "从令牌的 exp 声明中读取。"
 
 msgid ""
 "Read interval bounds as percentages of the axis range, e.g. 50,80,100, so"
@@ -15097,8 +15141,9 @@ msgstr "移除数据集限制"
 msgid "Remove dependency"
 msgstr "移除依赖"
 
+#, fuzzy
 msgid "Remove embedded guest credentials"
-msgstr ""
+msgstr "移除嵌入式访客凭据"
 
 msgid "Remove filter"
 msgstr "移除筛选器"
@@ -15429,10 +15474,11 @@ msgstr "如果您的账户已有密码，则必须填写"
 msgid "Required to mirror range filters, including the time range."
 msgstr "同步应用范围筛选条件（包括时间范围）时必须设置。"
 
+#, fuzzy
 msgid ""
 "Requires an OAuth2 client ID and secret, and “Impersonate logged in user”"
 " (Advanced → Security)."
-msgstr ""
+msgstr "需要 OAuth2 客户端 ID 和密钥，以及“模拟已登录用户”（高级 → 安全）。"
 
 msgid "Resample"
 msgstr "重新采样"
@@ -15499,9 +15545,9 @@ msgstr "调整大小"
 msgid "Resize column"
 msgstr "调整列宽"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Resize widget from the %s corner"
-msgstr ""
+msgstr "从 %s 角调整组件大小"
 
 msgid "Resized"
 msgstr "已调整大小"
@@ -15541,14 +15587,14 @@ msgstr "恢复此版本？"
 msgid "Restored %s"
 msgstr "已恢复 %s"
 
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Restored %s; %s widget no longer exists or is no longer yours to place, "
 "so it was left out."
 msgid_plural ""
 "Restored %s; %s widgets no longer exist or are no longer yours to place, "
 "so they were left out."
-msgstr[0] ""
+msgstr[0] "已恢复 %s；%s 个组件已不存在或不再由您放置，因此已将其忽略。"
 
 msgid "Restored an earlier version"
 msgstr "已恢复较早版本"
@@ -15577,10 +15623,11 @@ msgid ""
 "be lost."
 msgstr "恢复操作会创建一个新版本。您现有的版本历史不会丢失。"
 
+#, fuzzy
 msgid ""
 "Restoring saves a new version, so no history is lost. Unsaved changes "
 "made before the restore can no longer be saved."
-msgstr ""
+msgstr "恢复会保存一个新版本，因此不会丢失历史记录。恢复前所做的未保存更改将无法再保存。"
 
 #, python-format
 msgid ""
@@ -16368,17 +16415,21 @@ msgstr "搜索..."
 msgid "Searches all text fields: Name, Description, Database & Schema"
 msgstr "搜索所有文本字段：名称、描述、数据库和模式"
 
+#, fuzzy
 msgid "Searches first name, last name, username and email"
-msgstr ""
+msgstr "搜索名、姓、用户名和邮箱"
 
+#, fuzzy
 msgid "Searches name, description, group key and clause"
-msgstr ""
+msgstr "搜索名称、描述、组键和规则子句"
 
+#, fuzzy
 msgid "Searches name, label and description"
-msgstr ""
+msgstr "搜索名称、标签和描述"
 
+#, fuzzy
 msgid "Searches username, first name, last name and email"
-msgstr ""
+msgstr "搜索用户名、名、姓和邮箱"
 
 msgid "Second"
 msgstr "秒"
@@ -16417,9 +16468,9 @@ msgstr "%s 秒"
 msgid "Secure extra"
 msgstr "安全附加"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Secure extra isn't valid JSON, so the new %s can't be saved yet."
-msgstr ""
+msgstr "Secure extra 不是有效的 JSON，因此暂时无法保存新的 %s。"
 
 msgid "Security"
 msgstr "安全"
@@ -16593,8 +16644,9 @@ msgid ""
 "tables."
 msgstr ""
 
+#, fuzzy
 msgid "Select an approved Teams channel"
-msgstr ""
+msgstr "选择已批准的 Teams 频道"
 
 msgid "Select catalog or type to search catalogs"
 msgstr "选择目录或输入目录名来搜索"
@@ -17154,8 +17206,9 @@ msgid ""
 "moves the mapping with it."
 msgstr "根据上方的默认日期时间列设置，因此更改该列时，映射也会随之转移。"
 
+#, fuzzy
 msgid "Set in the deployment configuration. Changing it needs a restart."
-msgstr ""
+msgstr "在部署配置中设置。更改后需要重启。"
 
 msgid "Set local theme for testing"
 msgstr "设置用于测试的本地主题"
@@ -17549,8 +17602,9 @@ msgstr "显示单个指标相对于给定目标的进度。填充越高，指标
 msgid "Showing %s of %s items"
 msgstr "显示 %s 个，共 %s 个"
 
+#, fuzzy
 msgid "Showing access as it was last loaded"
-msgstr ""
+msgstr "显示上次加载时的访问权限"
 
 msgid "Shows a list of all series available at that point in time"
 msgstr "显示那个时间点可用的所有系列的列表。"
@@ -18127,9 +18181,9 @@ msgid ""
 "characters."
 msgstr "存储键超过允许的最大长度 %(max_length)d 个字符。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Stored at %s. Edits to Secure extra above are not reflected until saved."
-msgstr ""
+msgstr "存储于 %s。在上方对 Secure extra 的编辑在保存前不会生效。"
 
 msgid "Stream"
 msgstr "流"
@@ -18583,13 +18637,15 @@ msgstr "任务"
 msgid "Tasks will appear here as background operations are executed."
 msgstr "后台操作执行时，任务将在此处显示。"
 
+#, fuzzy
 msgid ""
 "Teams delivery is unavailable. Contact your administrator to check the "
 "integration configuration and optional Teams dependency."
-msgstr ""
+msgstr "Teams 投递不可用。请联系管理员检查集成配置和可选的 Teams 依赖项。"
 
+#, fuzzy
 msgid "Teams delivery requires an alert with attachments disabled."
-msgstr ""
+msgstr "Teams 投递要求告警禁用附件。"
 
 msgid "Teams deployment is not configured"
 msgstr ""
@@ -18609,8 +18665,9 @@ msgstr ""
 msgid "Teams recipients require disabled attachments (NONE format)"
 msgstr ""
 
+#, fuzzy
 msgid "Tell the AI assistant what you want to see."
-msgstr ""
+msgstr "告诉 AI 助手您想查看什么。"
 
 msgid "Template"
 msgstr "模板"
@@ -18676,11 +18733,13 @@ msgstr "显示在主指标和次指标之间的文本"
 msgid "Text embedded in email"
 msgstr "邮件中嵌入的文本"
 
+#, fuzzy
 msgid "That change could not be saved."
-msgstr ""
+msgstr "该更改无法保存。"
 
+#, fuzzy
 msgid "That change could not be undone."
-msgstr ""
+msgstr "该更改无法撤销。"
 
 #, python-format
 msgid "The %(aggregate)s aggregate is not supported on this database"
@@ -18803,10 +18862,13 @@ msgid ""
 "settings, then retry the import."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "The Trino catalog to connect to (e.g. hive, iceberg). To also set a "
 "default schema, enter it as catalog/schema (e.g. hive/sales)."
 msgstr ""
+"要连接的 Trino 目录（例如 hive、iceberg）。如需同时设置默认模式，请按 catalog/schema 格式输入（例如 "
+"hive/sales）。"
 
 msgid ""
 "The Trino server's SSL certificate could not be verified. If it was "
@@ -18890,10 +18952,11 @@ msgid ""
 "version, then retry."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "The canvas changed since this draft started, so your changes were "
 "reapplied to the latest version. Review them, then save."
-msgstr ""
+msgstr "自草稿创建以来画布已发生变化，因此您的更改已重新应用到最新版本。请检查后保存。"
 
 msgid ""
 "The canvas changed since this draft started; rebase the draft onto it to "
@@ -18916,11 +18979,12 @@ msgid ""
 "equivalent and were left out:"
 msgstr "画布已就绪。看板中的以下部分没有对应的画布元素，已省略："
 
+#, fuzzy
 msgid ""
 "The canvas was replaced since this draft started, so all your changes "
 "were reapplied to it without checking what they overwrite. Review them, "
 "then save."
-msgstr ""
+msgstr "自草稿创建以来画布已被替换，因此您的更改已全部重新应用到画布，且未检查覆盖了哪些内容。请检查后保存。"
 
 #, fuzzy
 msgid ""
@@ -18933,14 +18997,15 @@ msgstr "历史记录加载完成后画布又被保存，因此已取消还原以
 msgid "The canvas could not be renamed: %s"
 msgstr "无法重命名画布：%s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "The canvas will be restored to %s."
-msgstr ""
+msgstr "画布将恢复到 %s。"
 
+#, fuzzy
 msgid ""
 "The canvas' current access could not be read, so this may be out of date."
 " Reopen to try again."
-msgstr ""
+msgstr "无法读取画布当前的访问权限，因此这些信息可能已过时。请重新打开以重试。"
 
 #, python-format
 msgid ""
@@ -19320,8 +19385,9 @@ msgstr ""
 msgid "The encoding format of the lines"
 msgstr "线条的编码格式"
 
+#, fuzzy
 msgid "The ending is hidden because the secret is too short."
-msgstr ""
+msgstr "由于密钥太短，末尾部分已隐藏。"
 
 msgid ""
 "The engine_params object gets unpacked into the sqlalchemy.create_engine "
@@ -19337,10 +19403,11 @@ msgstr "用于计算所有尺寸的指数。仅限\"EXP\""
 msgid "The extension %(id)s could not be loaded."
 msgstr "扩展 %(id)s 无法加载。"
 
+#, fuzzy
 msgid ""
 "The extension may not be installed, may be switched off, or may have "
 "failed to load. Check the browser console and the Extensions screen."
-msgstr ""
+msgstr "该扩展可能尚未安装、已关闭或加载失败。请检查浏览器控制台和扩展页面。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -19557,22 +19624,22 @@ msgstr "GetCapabilities 中描述的图层名称"
 msgid "The name of the rule must be unique"
 msgstr "规则名称必须唯一"
 
-#, python-format
+#, fuzzy, python-format
 msgid "The new %s expires on %s. Click Finish to save it."
-msgstr ""
+msgstr "新的 %s 将于 %s 过期。点击完成以保存。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "The new, unsaved %s expired on %s."
-msgstr ""
+msgstr "新的、未保存的 %s 已于 %s 过期。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "The new, unsaved %s expires in %s day (%s)."
 msgid_plural "The new, unsaved %s expires in %s days (%s)."
-msgstr[0] ""
+msgstr[0] "新的、未保存的 %s 将在 %s 天后过期（%s）。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "The new, unsaved %s expires today at %s."
-msgstr ""
+msgstr "新的、未保存的 %s 将于今天 %s 过期。"
 
 msgid "The number color \"steps\""
 msgstr "数字颜色 \"步骤\""
@@ -19668,19 +19735,21 @@ msgstr "连接数据库时提供的密码无效。"
 msgid "The password reset was successful"
 msgstr "密码重置成功。"
 
+#, fuzzy
 msgid ""
 "The passwords for the databases below are needed in order to import them "
 "together with the charts. Please note that the \"Certificate\" section of"
 " the database configuration is not present in export files, and should be"
 " added manually after the import if it is needed."
-msgstr ""
+msgstr "导入图表时，需要以下数据库的密码。请注意，导出文件中不包含数据库配置的“证书”部分；如有需要，请在导入后手动添加。"
 
+#, fuzzy
 msgid ""
 "The passwords for the databases below are needed in order to import them "
 "together with the dashboards. Please note that the \"Certificate\" "
 "section of the database configuration is not present in export files, and"
 " should be added manually after the import if it is needed."
-msgstr ""
+msgstr "导入看板时，需要以下数据库的密码。请注意，导出文件中不包含数据库配置的“证书”部分；如有需要，请在导入后手动添加。"
 
 msgid ""
 "The passwords for the databases below are needed in order to import them "
@@ -19689,12 +19758,13 @@ msgid ""
 "be added manually after the import if it is needed."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "The passwords for the databases below are needed in order to import them "
 "together with the saved queries. Please note that the \"Certificate\" "
 "section of the database configuration is not present in export files, and"
 " should be added manually after the import if it is needed."
-msgstr ""
+msgstr "导入已保存查询时，需要以下数据库的密码。请注意，导出文件中不包含数据库配置的“证书”部分；如有需要，请在导入后手动添加。"
 
 #. i18n: translate the whole sentence, including the link
 #. text; keep the [text](%(…)s) link syntax, the backticks
@@ -19963,11 +20033,11 @@ msgid ""
 "dependent charts unavailable until they are recovered."
 msgstr "所选%(type)s正被 %(charts)s 使用。归档后，依赖的图表将无法使用，直到这些资源被恢复。"
 
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "The selected %s are linked to %s and %s. Deleting them will break those "
 "objects."
-msgstr ""
+msgstr "所选 %s 已关联到 %s 和 %s。删除它们将导致这些对象无法正常工作。"
 
 msgid ""
 "The selected metrics, dimensions and filters can't be combined in one "
@@ -20016,14 +20086,14 @@ msgstr "计算所有尺寸的斜率。仅限\"LINEAR\""
 msgid "The stored %s expired on %s."
 msgstr "存储的 %s 已于 %s 过期。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "The stored %s expires in %s day (%s)."
 msgid_plural "The stored %s expires in %s days (%s)."
-msgstr[0] ""
+msgstr[0] "已存储的 %s 将在 %s 天后过期（%s）。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "The stored %s expires today at %s."
-msgstr ""
+msgstr "已存储的 %s 将于今天 %s 过期。"
 
 msgid "The submitted payload failed validation."
 msgstr "提交的有效负载未通过验证。"
@@ -20573,13 +20643,13 @@ msgstr "归档时出现问题：%s"
 msgid "There was an issue cancelling the task: %s"
 msgstr "取消任务时出现问题：%s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "There was an issue changing access to %s: %s"
-msgstr ""
+msgstr "更改 %s 的访问权限时出现问题：%s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "There was an issue creating the canvas: %s"
-msgstr ""
+msgstr "创建画布时出现问题：%s"
 
 #, python-format
 msgid "There was an issue deleting %s"
@@ -20609,9 +20679,9 @@ msgstr "删除所选 %s 时出现问题: %s"
 msgid "There was an issue deleting the selected annotations: %s"
 msgstr "删除所选注释时出现问题：%s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "There was an issue deleting the selected canvases: %s"
-msgstr ""
+msgstr "删除所选画布时出现问题：%s"
 
 #, python-format
 msgid "There was an issue deleting the selected charts: %s"
@@ -20666,11 +20736,13 @@ msgstr "导出所选看板时出现问题"
 msgid "There was an issue exporting the selected queries"
 msgstr "导出所选查询时出现问题"
 
+#, fuzzy
 msgid "There was an issue exporting the selected template"
-msgstr ""
+msgstr "导出所选模板时出现问题"
 
+#, fuzzy
 msgid "There was an issue exporting the selected templates"
-msgstr ""
+msgstr "导出所选模板时出现问题"
 
 msgid "There was an issue exporting the selected themes"
 msgstr "导出所选主题时出现问题"
@@ -20700,9 +20772,9 @@ msgstr "获取您最近的活动时出错：%s"
 msgid "There was an issue fetching your saved queries: %s"
 msgstr "获取已保存查询时出现问题：%s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "There was an issue loading access for %s: %s"
-msgstr ""
+msgstr "加载 %s 的访问权限时出现问题：%s"
 
 #, python-format
 msgid "There was an issue previewing the selected query %s"
@@ -20736,13 +20808,15 @@ msgstr "这些%(type)s将移至“最近归档”。您可以前往该处恢复�
 msgid "These are the datasets this filter will be applied to."
 msgstr "这些是此筛选器将应用到的数据集。"
 
+#, fuzzy
 msgid "These changes are no longer available"
-msgstr ""
+msgstr "这些更改已不可用。"
 
+#, fuzzy
 msgid ""
 "These changes are no longer available. They were saved, discarded or "
 "expired elsewhere."
-msgstr ""
+msgstr "这些更改已不可用。它们已在其他位置被保存、丢弃或过期。"
 
 msgid ""
 "These charts on this dataset use their own time range, which these limits"
@@ -20755,10 +20829,11 @@ msgid ""
 " you change it."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "These databases already exist. Overwriting them may lose some of your "
 "work."
-msgstr ""
+msgstr "这些数据库已存在。覆盖它们可能会丢失部分工作。"
 
 msgid ""
 "These limits apply to every temporal chart query on this dataset, in "
@@ -20775,8 +20850,9 @@ msgid ""
 "\"Waiting for a valid time range\" until you change them."
 msgstr ""
 
+#, fuzzy
 msgid "They were saved, discarded or expired, or they belong to someone else."
-msgstr ""
+msgstr "它们已被保存、丢弃或过期，或者属于他人。"
 
 #, python-format
 msgid ""
@@ -20875,26 +20951,33 @@ msgid ""
 "mydatabase.com)."
 msgstr "这可以是一个IP地址(例如127.0.0.1)或一个域名(例如mydatabase.com)。"
 
+#, fuzzy
 msgid ""
 "This can be either an IP address (e.g. 127.0.0.1) or a domain name (e.g. "
 "mydatabase.com). For a named instance (host\\INSTANCE), enter only the "
 "host here and the port the instance listens on below, or connect with a "
 "SQLAlchemy URI instead."
 msgstr ""
+"此项可以是 IP 地址（例如 127.0.0.1）或域名（例如 "
+"mydatabase.com）。对于命名实例（host\\INSTANCE），请在此处仅输入主机，并在下方输入实例监听的端口，或改用 "
+"SQLAlchemy URI 连接。"
 
 msgid "This cannot be undone."
 msgstr "此操作无法撤销。"
 
+#, fuzzy
 msgid "This canvas changed while you were editing, so your change was undone."
-msgstr ""
+msgstr "在您编辑期间画布已发生变化，因此您的更改已撤销。"
 
+#, fuzzy
 msgid ""
 "This canvas changed while you were editing, so your changes couldn't be "
 "saved."
-msgstr ""
+msgstr "在您编辑期间画布已发生变化，因此无法保存您的更改。"
 
+#, fuzzy
 msgid "This canvas does not exist, or you do not have access to it"
-msgstr ""
+msgstr "此画布不存在，或您无权访问。"
 
 #, python-format
 msgid ""
@@ -21185,8 +21268,9 @@ msgstr "此数据集使用了分区。不指定时间范围就列出筛选值会
 msgid "This defines the element to be plotted on the chart"
 msgstr "这定义了要在图表上绘制的元素"
 
+#, fuzzy
 msgid "This deletes the canvas for everyone. The widgets on it are not deleted."
-msgstr ""
+msgstr "此操作会为所有人删除该画布。画布上的组件不会被删除。"
 
 msgid ""
 "This dimension is not compatible with the current selections. Select a "
@@ -21314,10 +21398,11 @@ msgstr ""
 msgid "This is the default dark theme"
 msgstr "这是默认的深色主题"
 
+#, fuzzy
 msgid ""
 "This is the default dark theme, which has no effect while dark mode is "
 "turned off for this deployment"
-msgstr ""
+msgstr "这是默认深色主题；当此部署的深色模式关闭时，它不会生效"
 
 msgid "This is the default folder"
 msgstr "这是默认文件夹"
@@ -21481,10 +21566,11 @@ msgid ""
 "execution account's access."
 msgstr ""
 
+#, fuzzy
 msgid ""
 "This saved Teams destination is unavailable. Ask your administrator to "
 "restore it or choose another destination."
-msgstr ""
+msgstr "此已保存的 Teams 目标不可用。请联系管理员恢复它，或选择其他目标。"
 
 msgid ""
 "This saved filter state predates the member-ID format. Reset it and "
@@ -21517,7 +21603,7 @@ msgstr "本节包含允许对查询结果进行高级分析后处理的选项。
 msgid "This section contains validation errors"
 msgstr "此部分包含验证错误"
 
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "This semantic layer cannot be deleted because it still contains %s "
 "archived semantic view. Open Recently Archived and delete it permanently "
@@ -21526,19 +21612,20 @@ msgid_plural ""
 "This semantic layer cannot be deleted because it still contains %s "
 "archived semantic views. Open Recently Archived and delete them "
 "permanently first."
-msgstr[0] ""
+msgstr[0] "此语义层仍包含 %s 个已归档语义视图，因此无法删除。请先打开“最近归档”并将其永久删除。"
 
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "This semantic layer cannot be deleted because it still contains %s "
 "semantic view. Delete it first."
 msgid_plural ""
 "This semantic layer cannot be deleted because it still contains %s "
 "semantic views. Delete them first."
-msgstr[0] ""
+msgstr[0] "此语义层仍包含 %s 个语义视图，因此无法删除。请先将其删除。"
 
+#, fuzzy
 msgid "This semantic layer contains no semantic views. This cannot be undone."
-msgstr ""
+msgstr "此语义层不包含任何语义视图。此操作无法撤销。"
 
 #, python-format
 msgid ""
@@ -21695,8 +21782,9 @@ msgstr "此组件不可用"
 msgid "This widget names no chart."
 msgstr "此组件未指定图表。"
 
+#, fuzzy
 msgid "This widget's data couldn't be loaded."
-msgstr ""
+msgstr "无法加载此组件的数据。"
 
 #, python-format
 msgid "This will abort (stop) the task for all %s subscriber(s)."
@@ -22077,8 +22165,9 @@ msgstr ""
 msgid "Token Request URI"
 msgstr "令牌请求URI"
 
+#, fuzzy
 msgid "Tokens expired or expiring soon"
-msgstr ""
+msgstr "令牌已过期或即将过期"
 
 msgid "Too many custom time presets"
 msgstr "自定义时间预设过多"
@@ -22525,8 +22614,9 @@ msgid ""
 " as \"1 month ago\"."
 msgstr "无法解释时间偏移量：%(offset)s。请使用相对时间，例如“1 month ago”。"
 
+#, fuzzy
 msgid "Unable to load Teams destinations. Try reopening this dialog."
-msgstr ""
+msgstr "无法加载 Teams 目标。请尝试重新打开此对话框。"
 
 msgid "Unable to load columns for the selected table."
 msgstr "无法加载所选表的列。"
@@ -23003,6 +23093,7 @@ msgid ""
 " from the pluginʼs package.json"
 msgstr "在内部用于标识插件。应该在插件的 package.json 内被设置为包名。"
 
+#, fuzzy
 msgid ""
 "Used only when a dashboard is viewed through an embedded guest token. "
 "Every embedded viewer of this connection queries as this one user, so it "
@@ -23010,6 +23101,8 @@ msgid ""
 "need. Logged-in users are unaffected and continue to authenticate "
 "individually via OAuth2."
 msgstr ""
+"仅当通过嵌入式访客令牌查看看板时使用。该连接的所有嵌入式查看者都以这一个用户身份查询，因此应使用专用账号，并仅授予这些看板所需的最小权限。已登录用户不受影响，仍通过"
+" OAuth2 分别进行身份验证。"
 
 msgid ""
 "Used to summarize a set of data by grouping together multiple statistics "
@@ -23299,10 +23392,11 @@ msgstr "查看者"
 msgid "Viewers cannot be added while the ENABLE_VIEWERS feature flag is disabled"
 msgstr ""
 
+#, fuzzy
 msgid ""
 "Viewers is a list of subjects who can view the canvas. Editors and admins"
 " can always view it."
-msgstr ""
+msgstr "查看者是可以查看画布的主体列表。编辑者和管理员始终可以查看。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # fr, it, ja, lv, mi, nl, ru, sk, sl, tr, uk]
@@ -23906,8 +24000,9 @@ msgid ""
 "canvas to keep its other changes."
 msgstr ""
 
+#, fuzzy
 msgid "Widgets you changed say this about what they ask of viewers."
-msgstr ""
+msgstr "您更改过的组件对查看者提出的要求如下。"
 
 msgid "Width"
 msgstr "宽度"
@@ -24119,10 +24214,11 @@ msgstr "是的，覆盖更改"
 msgid "You"
 msgstr "您"
 
+#, fuzzy
 msgid ""
 "You already had unsaved changes to this canvas, so they were reopened. "
 "Discard them to start over."
-msgstr ""
+msgstr "您已有此画布的未保存更改，因此已重新打开这些更改。请丢弃它们以重新开始。"
 
 #, python-format
 msgid "You are adding tags to %s"
@@ -24285,8 +24381,9 @@ msgid ""
 "dashboard. Only dashboard editors and admins can make this change."
 msgstr ""
 
+#, fuzzy
 msgid "You do not have permission to change this layout."
-msgstr ""
+msgstr "您无权更改此布局。"
 
 #, python-format
 msgid "You do not have permission to edit this %s"
@@ -24303,11 +24400,13 @@ msgid ""
 "administrator for the required access, then retry."
 msgstr ""
 
+#, fuzzy
 msgid "You do not have permission to modify this semantic view."
-msgstr ""
+msgstr "您无权修改此语义视图。"
 
+#, fuzzy
 msgid "You do not have permission to open this page."
-msgstr ""
+msgstr "您无权打开此页面。"
 
 msgid "You do not have permission to perform this operation"
 msgstr "您没有执行此操作的权限"
@@ -24411,8 +24510,9 @@ msgstr "您已删除此筛选条件。"
 msgid "You have unsaved changes"
 msgstr "您有一些未保存的修改。"
 
+#, fuzzy
 msgid "You have unsaved changes to this canvas."
-msgstr ""
+msgstr "您对此画布有未保存的更改。"
 
 msgid "You have unsaved changes."
 msgstr "您有一些未保存的修改。"
@@ -24521,15 +24621,17 @@ msgid ""
 "subscriber(s)."
 msgstr "您将被移出此任务。该任务将继续为其他 %s 名订阅者运行。"
 
+#, fuzzy
 msgid ""
 "You're editing. Only you can see changes until you save. You can also ask"
 " the AI assistant or use MCP to make changes."
-msgstr ""
+msgstr "您正在编辑。保存前只有您能看到更改。您也可以让 AI 助手或使用 MCP 进行更改。"
 
+#, fuzzy
 msgid ""
 "You're editing. Only you can see changes until you save. You can also use"
 " MCP to make changes."
-msgstr ""
+msgstr "您正在编辑。保存前只有您能看到更改。您也可以使用 MCP 进行更改。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -24580,14 +24682,16 @@ msgstr ""
 msgid "Your canvas is empty"
 msgstr "您的画布为空"
 
+#, fuzzy
 msgid "Your changes could not be reapplied to the latest canvas."
-msgstr ""
+msgstr "无法将您的更改重新应用到最新画布。"
 
 msgid "Your changes were accepted but are not live yet."
 msgstr ""
 
+#, fuzzy
 msgid "Your changes were saved, discarded or expired elsewhere."
-msgstr ""
+msgstr "您的更改已在其他位置被保存、丢弃或过期。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
 # lv, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -25184,8 +25288,9 @@ msgstr "例如：5432"
 msgid "e.g. 8080 (443 for HTTPS)"
 msgstr "例如 8080（HTTPS 为 443）"
 
+#, fuzzy
 msgid "e.g. 8082 (8888 for the router)"
-msgstr ""
+msgstr "例如 8082（路由器使用 8888）"
 
 msgid "e.g. AKIAIOSFODNN7EXAMPLE"
 msgstr "例如 AKIAIOSFODNN7EXAMPLE"
@@ -25225,8 +25330,9 @@ msgstr "例如 primary"
 msgid "e.g. quickstart"
 msgstr "例如 quickstart"
 
+#, fuzzy
 msgid "e.g. s3://my-bucket/athena-results/"
-msgstr ""
+msgstr "例如 s3://my-bucket/athena-results/"
 
 msgid "e.g. schema1,schema2"
 msgstr "例如 schema1,schema2"
@@ -25407,11 +25513,11 @@ msgstr "应该为整数"
 msgid "is false"
 msgstr "为假"
 
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "is linked to %s charts and %s dashboards. Are you sure you want to "
 "continue? Deleting the dataset will break those objects."
-msgstr ""
+msgstr "已关联 %s 个图表和 %s 个看板。确定要继续吗？删除该数据集将导致这些对象无法正常工作。"
 
 #, python-format
 msgid ""
