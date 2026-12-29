@@ -15102,7 +15102,7 @@ msgstr "更改连接目标时请重新输入访问令牌。"
 
 #, fuzzy
 msgid "Re-enter the password to test this connection"
-msgstr "重新输入 password 以测试此连接"
+msgstr "重新输入密码以测试此连接"
 
 #, fuzzy
 msgid ""
@@ -22691,13 +22691,13 @@ msgstr "立即触发"
 
 #, fuzzy
 msgid "Trino denied access. Check that the username and password are correct."
-msgstr "Trino 拒绝访问。请检查用户名和 password 是否正确。"
+msgstr "Trino 拒绝访问。请检查用户名和密码是否正确。"
 
 #, fuzzy
 msgid ""
 "Trino requires an encrypted connection when a password is used. Turn on "
 "SSL and check that the port serves HTTPS (usually 443)."
-msgstr "使用 password 时，Trino 要求加密连接。请开启 SSL 并检查端口是否提供 HTTPS（通常为 443）。"
+msgstr "使用密码时，Trino 要求加密连接。请开启 SSL 并检查端口是否提供 HTTPS（通常为 443）。"
 
 msgid "True"
 msgstr "真"
