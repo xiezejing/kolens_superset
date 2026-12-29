@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Apache Superset 0.22.1\n"
 "Report-Msgid-Bugs-To: zhouyao94@qq.com\n"
-"POT-Creation-Date: 2026-12-23 03:09+0000\n"
+"POT-Creation-Date: 2026-12-23 18:53-0800\n"
 "PO-Revision-Date: 2019-01-04 22:19+0800\n"
 "Last-Translator: cdmikechen\n"
 "Language: zh\n"
@@ -159,7 +159,7 @@ msgid " to mark a column as a time column"
 msgstr " 将列标记为时间列"
 
 msgid " to open SQL Lab. From there you can save the query as a dataset."
-msgstr " 然后打开SQL工具箱。在那里你可以将查询保存为一个数据集。"
+msgstr " 然后打开 SQL Lab。在那里您可以将查询保存为一个数据集。"
 
 msgid " to see details."
 msgstr " 查看查询详情"
@@ -211,17 +211,17 @@ msgstr "行总计占比"
 msgid "% of total"
 msgstr "总计的 %"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(chart)s (%(range)s)"
-msgstr ""
+msgstr "%(chart)s（%(range)s）"
 
 #, python-format
 msgid "%(chart)s (%(range)s): %(message)s"
 msgstr ""
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(chart)s: %(message)s"
-msgstr ""
+msgstr "%(chart)s：%(message)s"
 
 #, python-format
 msgid "%(chart)s: Time range limits could not be checked for this chart."
@@ -269,34 +269,34 @@ msgid "%(count)s dependent asset is archived."
 msgid_plural "%(count)s dependent assets are archived."
 msgstr[0] "%(count)s 个依赖资源已归档。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(count)s more"
 msgid_plural "%(count)s more"
-msgstr[0] ""
+msgstr[0] "还有 %(count)s 个"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(dataset)s: %(rules)s"
-msgstr ""
+msgstr "%(dataset)s：%(rules)s"
 
 #, python-format
 msgid "%(dialect)s cannot be used as a data source for security reasons."
 msgstr "出于安全原因，%(dialect)s 不能用作数据源。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(duration)s after %(time)s"
-msgstr ""
+msgstr "%(time)s 之后 %(duration)s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(duration)s ago"
-msgstr ""
+msgstr "%(duration)s 前"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(duration)s before %(time)s"
-msgstr ""
+msgstr "%(time)s 之前 %(duration)s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(duration)s from now"
-msgstr ""
+msgstr "从现在起 %(duration)s"
 
 #, python-format
 msgid ""
@@ -322,13 +322,13 @@ msgid_plural ""
 "choose dimensions these metrics share."
 msgstr[0] ""
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(file)s (database \"%(name)s\")"
-msgstr ""
+msgstr "%(file)s（数据库“%(name)s”）"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(first)s and %(last)s"
-msgstr ""
+msgstr "%(first)s 和 %(last)s"
 
 #. i18n: %(firstSuggestions)s is a comma-separated list of every suggested
 #. parameter name except the last one, which is %(lastSuggestion)s.
@@ -407,49 +407,49 @@ msgid "%(num)d second"
 msgid_plural "%(num)d seconds"
 msgstr[0] "%(num)d 秒"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(num)s day"
 msgid_plural "%(num)s days"
-msgstr[0] ""
+msgstr[0] "%(num)s 天"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(num)s hour"
 msgid_plural "%(num)s hours"
-msgstr[0] ""
+msgstr[0] "%(num)s 小时"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(num)s minute"
 msgid_plural "%(num)s minutes"
-msgstr[0] ""
+msgstr[0] "%(num)s 分钟"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(num)s month"
 msgid_plural "%(num)s months"
-msgstr[0] ""
+msgstr[0] "%(num)s 个月"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(num)s quarter"
 msgid_plural "%(num)s quarters"
-msgstr[0] ""
+msgstr[0] "%(num)s 个季度"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(num)s second"
 msgid_plural "%(num)s seconds"
-msgstr[0] ""
+msgstr[0] "%(num)s 秒"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(num)s week"
 msgid_plural "%(num)s weeks"
-msgstr[0] ""
+msgstr[0] "%(num)s 周"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(num)s year"
 msgid_plural "%(num)s years"
-msgstr[0] ""
+msgstr[0] "%(num)s 年"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(number)s %(name)s"
-msgstr ""
+msgstr "%(number)s %(name)s"
 
 #, python-format
 msgid "%(object)s does not exist in this database."
@@ -487,25 +487,25 @@ msgstr "%(report_type)s 计划频率超出限制。请配置每次执行最小�
 msgid "%(rows)d rows returned"
 msgstr "返回了 %(rows)d 行"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(rule)s %(limit)s"
-msgstr ""
+msgstr "%(rule)s %(limit)s"
 
 #, python-format
 msgid "%(rule)s %(limit)s (both limits apply)"
 msgstr ""
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(rule)s quantity"
-msgstr ""
+msgstr "%(rule)s 数量"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(rule)s unit"
-msgstr ""
+msgstr "%(rule)s 单位"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(start)s to %(end)s"
-msgstr ""
+msgstr "%(start)s 至 %(end)s"
 
 #, python-format
 msgid "%(start)s to %(end)s of %(total)s"
@@ -520,9 +520,9 @@ msgstr ""
 msgid "%(suggestion)s instead of \"%(undefinedParameter)s\"?"
 msgstr "用 %(suggestion)s 替换 \"%(undefinedParameter)s\" 吗？"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%(total)s %(children)s"
-msgstr ""
+msgstr "%(total)s %(children)s"
 
 #, python-format
 msgid ""
@@ -548,41 +548,45 @@ msgstr ""
 msgid "%s %s"
 msgstr "%s %s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s (%s → %s)"
-msgstr ""
+msgstr "%s（%s → %s）"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s (Bot installation required)"
-msgstr ""
+msgstr "%s（需要安装机器人）"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s (Draft)"
-msgstr ""
+msgstr "%s（草稿）"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s (Unavailable)"
-msgstr ""
+msgstr "%s（不可用）"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s (already added)"
-msgstr ""
+msgstr "%s（已添加）"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s (archived)"
-msgstr ""
+msgstr "%s（已归档）"
 
 #, python-format
 msgid "%s (copy from %s)"
 msgstr "%s（复制自 %s）"
 
-#, python-format
-msgid "%s (missing)"
-msgstr ""
+#, fuzzy, python-format
+msgid "%s (deleted)"
+msgstr "%s（已删除）"
 
-#, python-format
+#, fuzzy, python-format
+msgid "%s (missing)"
+msgstr "%s（缺失）"
+
+#, fuzzy, python-format
 msgid "%s (now temporal)"
-msgstr ""
+msgstr "%s（现为时间类型）"
 
 #, python-format
 msgid "%s (semantic view, not selectable)"
@@ -673,13 +677,13 @@ msgstr[0] "%s 张受影响的图表"
 msgid "%s aggregates(s)"
 msgstr "%s 聚合"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s bytes"
-msgstr ""
+msgstr "%s 字节"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s change(s)"
-msgstr ""
+msgstr "%s 项变更"
 
 #, python-format
 msgid "%s change(s) no longer apply to the latest canvas and were left out: %s"
@@ -718,6 +722,12 @@ msgstr[0] "%s 列"
 msgid "%s column(s)"
 msgstr "%s 列"
 
+#, fuzzy, python-format
+msgid ""
+"%s could not be tagged because you don’t have edit permissions to all "
+"selected objects."
+msgstr "%s 无法添加标签，因为您没有所有选定对象的编辑权限。"
+
 #, python-format
 msgid "%s created, %s skipped, %s failed"
 msgstr ""
@@ -747,17 +757,17 @@ msgid "%s dependent asset is one you can't see. Ask an admin for help."
 msgid_plural "%s dependent assets are ones you can't see. Ask an admin for help."
 msgstr[0] "您无法查看 %s 个依赖资源。请联系管理员寻求帮助。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s details"
-msgstr ""
+msgstr "%s 详情"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s expired"
-msgstr ""
+msgstr "%s 已过期"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s expires soon"
-msgstr ""
+msgstr "%s 即将过期"
 
 #, python-format
 msgid "%s field"
@@ -767,15 +777,15 @@ msgstr[0] "%s 个字段"
 #, fuzzy, python-format
 msgid "%s hr ago"
 msgid_plural "%s hr ago"
-msgstr[0] "%s 行"
+msgstr[0] "%s 小时前"
 
 #, python-format
 msgid "%s imported"
 msgstr "已导入 %s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s is required"
-msgstr ""
+msgstr "%s 为必填项"
 
 #, fuzzy, python-format
 msgid "%s item"
@@ -785,14 +795,6 @@ msgstr[0] "%s 个选项"
 #, python-format
 msgid "%s item(s)"
 msgstr "%s 个项目"
-
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, cs, de,
-# es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ru, sk, sl, sr, sr_Latn, tr, uk]
-#, python-format
-msgid ""
-"%s items could not be tagged because you don’t have edit permissions to "
-"all selected objects."
-msgstr "%s 个项目无法添加标签，因为您没有对所有选定对象的编辑权限。"
 
 #, python-format
 msgid "%s key"
@@ -819,9 +821,9 @@ msgid "%s min ago"
 msgid_plural "%s min ago"
 msgstr[0] "%s 分钟前"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s ms"
-msgstr ""
+msgstr "%s 毫秒"
 
 #, python-format
 msgid "%s operator(s)"
@@ -874,13 +876,18 @@ msgid "%s saved metric(s)"
 msgstr "%s 保存的指标"
 
 #, fuzzy, python-format
+msgid "%s saved query"
+msgid_plural "%s saved queries"
+msgstr[0] "%s 个已保存查询"
+
+#, fuzzy, python-format
 msgid "%s second"
 msgid_plural "%s seconds"
 msgstr[0] "%s 秒"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s selected"
-msgstr ""
+msgstr "已选择 %s"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, es, sr,
 # sr_Latn]
@@ -908,13 +915,13 @@ msgstr "已选中选项卡：%s"
 msgid "%s updated"
 msgstr "%s 已更新"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s · ascending"
-msgstr ""
+msgstr "%s · 升序"
 
-#, python-format
+#, fuzzy, python-format
 msgid "%s · descending"
-msgstr ""
+msgstr "%s · 降序"
 
 #, python-format
 msgid "%s — click the chart to return"
@@ -937,7 +944,7 @@ msgid "(no description, click to see stack trace)"
 msgstr "无描述，单击可查看堆栈跟踪"
 
 msgid "), and they become available in your SQL (example:"
-msgstr "），并且它们会在你的SQL中变为可用（例如："
+msgstr "），并且它们会在您的SQL中变为可用（例如："
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fr, ja, lv, mi, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
@@ -1048,8 +1055,9 @@ msgstr ""
 "--  注意：除非您保存查询，否则如果清除cookie或更改浏览器时，这些选项卡将不会保留。\n"
 "\n"
 
+#, fuzzy
 msgid "-----BEGIN PRIVATE KEY-----"
-msgstr ""
+msgstr "-----BEGIN PRIVATE KEY-----"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, es, sr,
 # sr_Latn]
@@ -1080,11 +1088,13 @@ msgstr "... 以及另外 %s 人"
 msgid "0 Selected"
 msgstr "0个被选中"
 
+#, fuzzy
 msgid "0.5 (more detail)"
-msgstr ""
+msgstr "0.5（更精细）"
 
+#, fuzzy
 msgid "1 (default)"
-msgstr ""
+msgstr "1（默认）"
 
 msgid "1 calendar day frequency"
 msgstr "1个日历日的频率"
@@ -1200,8 +1210,9 @@ msgstr "1M"
 msgid "1T"
 msgstr "1T"
 
+#, fuzzy
 msgid "2 (smoother)"
-msgstr ""
+msgstr "2（更平滑）"
 
 msgid "2 years"
 msgstr "2年"
@@ -1453,6 +1464,18 @@ msgid ""
 "another semantic view, remove this chart from its scope."
 msgstr "看板筛选器或展示控件存在不兼容的语义选择项。版本化语义视图不支持动态分组；请将该图表从该控件的作用范围中移除。对于其他筛选器或控件，请重置并重新选择字段或已保存的值。若其目标为其他语义视图，请将该图表从其作用范围中移除。"
 
+#, fuzzy
+msgid ""
+"A dashboard filter this report refers to no longer exists. Update the "
+"report to refer to active filters."
+msgstr "此报表引用的看板筛选器已不存在。请更新报表，使其引用有效的筛选器。"
+
+#, fuzzy, python-format
+msgid ""
+"A dashboard filter this report uses no longer exists: %(filters)s. The "
+"report will not be sent until you remove or replace it."
+msgstr "此报表使用的看板筛选器已不存在：%(filters)s。在您移除或替换该筛选器之前，报表将不会发送。"
+
 msgid "A database error occurred. Please try again shortly."
 msgstr ""
 
@@ -1479,17 +1502,17 @@ msgstr "使用自定义日期偏移时需要提供日期"
 msgid "A description for your dashboard"
 msgstr "为您的看板写一段描述"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fa, fr, ja, lv, mi, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
 #, python-brace-format
 msgid ""
 "A dictionary with column names and their data types if you need to change"
 " the defaults. Example: {\"user_id\":\"int\"}. Check Python's Pandas "
 "library for supported data types."
-msgstr "如果你需要更改默认值，一个包含列名及其数据类型的字典。示例：{\"user_id\":\"int\"}。请查阅Python的Pandas库以了解支持的数据类型。"
+msgstr "如果您需要更改默认值，一个包含列名及其数据类型的字典。示例：{\"user_id\":\"int\"}。请查阅Python的Pandas库以了解支持的数据类型。"
 
+#, fuzzy
 msgid "A download reason is required"
-msgstr ""
+msgstr "必须填写下载原因"
 
 msgid ""
 "A filter value carrying a UTC offset is not mirrored: a transform is "
@@ -1562,6 +1585,12 @@ msgid ""
 "A multiplier applied to the point radius. Use this to uniformly scale all"
 " points."
 msgstr "应用于点半径的乘数。使用此选项可统一缩放所有点。"
+
+#, fuzzy
+msgid ""
+"A new canvas is created with the same charts, filters and layout. This "
+"dashboard is not changed."
+msgstr "将使用相同的图表、筛选器和布局创建一个新画布。此看板不会发生更改。"
 
 msgid "A new chart and dashboard will be created."
 msgstr "将创建一个新图表和看板。"
@@ -1651,7 +1680,7 @@ msgstr ""
 
 #, python-format
 msgid "A report named \"%(name)s\" already exists"
-msgstr "名为“%(name)s”的报告已存在"
+msgstr "名为“%(name)s”的报表已存在"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -1772,11 +1801,13 @@ msgstr ""
 msgid "A-Z"
 msgstr "A-Z"
 
+#, fuzzy
 msgid "AI"
-msgstr ""
+msgstr "AI"
 
+#, fuzzy
 msgid "AI assistant"
-msgstr ""
+msgstr "AI 助手"
 
 msgid "AND"
 msgstr "且"
@@ -1812,20 +1843,25 @@ msgstr "AQE"
 msgid "AUG"
 msgstr "八月"
 
+#, fuzzy
 msgid "AWS Access Key ID"
-msgstr ""
+msgstr "AWS 访问密钥 ID"
 
+#, fuzzy
 msgid "AWS Secret Access Key"
-msgstr ""
+msgstr "AWS 秘密访问密钥"
 
+#, fuzzy
 msgid "AWS access key ID"
-msgstr ""
+msgstr "AWS 访问密钥 ID"
 
+#, fuzzy
 msgid "AWS region, e.g. us-east-1"
-msgstr ""
+msgstr "AWS 区域，例如 us-east-1"
 
+#, fuzzy
 msgid "AWS secret access key"
-msgstr ""
+msgstr "AWS 秘密访问密钥"
 
 msgid "Aborted"
 msgstr "已中止"
@@ -1847,11 +1883,13 @@ msgstr "访问"
 msgid "Access token"
 msgstr "访问令牌"
 
+#, fuzzy
 msgid "Accessible"
-msgstr ""
+msgstr "可访问"
 
+#, fuzzy
 msgid "Account identifier"
-msgstr ""
+msgstr "账户标识符"
 
 msgid "Action"
 msgstr "操作"
@@ -1948,8 +1986,9 @@ msgstr "新增插件"
 msgid "Add a dataset"
 msgstr "新增数据集"
 
+#, fuzzy
 msgid "Add a datasource"
-msgstr ""
+msgstr "添加数据源"
 
 msgid "Add a new tab"
 msgstr "添加新选项卡"
@@ -1980,8 +2019,9 @@ msgstr "新增注释层"
 msgid "Add another notification method"
 msgstr "添加另一种通知方式"
 
+#, fuzzy
 msgid "Add at least one level."
-msgstr ""
+msgstr "请至少添加一个层级。"
 
 msgid "Add calculated columns to dataset in \"Edit datasource\" modal"
 msgstr "在“编辑数据源”对话框中向数据集添加计算列"
@@ -2011,8 +2051,9 @@ msgid ""
 "value, wrap it in double quotes: \"San Francisco, CA\""
 msgstr "添加用于筛选的列。在输入或粘贴筛选值时，逗号会将值分隔为多个条目。要在值中包含逗号，请用双引号将其括起来：\"San Francisco, CA\""
 
+#, fuzzy
 msgid "Add condition"
-msgstr ""
+msgstr "添加条件"
 
 msgid "Add cross-filter"
 msgstr "添加交叉筛选"
@@ -2054,7 +2095,7 @@ msgid ""
 msgstr ""
 "为控制筛选器的源查询添加筛选条件，\n"
 "                    但这只限于自动完成的上下文，即这些条件\n"
-"                    不会影响筛选器在看板上的应用方式。当你希望通过只扫描底层数据的一个子集\n"
+"                    不会影响筛选器在看板上的应用方式。当您希望通过只扫描底层数据的一个子集\n"
 "                    来提高查询性能，或者限制筛选器中显示的可用值范围时，\n"
 "                    这一点特别有用。"
 
@@ -2070,8 +2111,9 @@ msgstr ""
 msgid "Add item"
 msgstr "添加项目"
 
+#, fuzzy
 msgid "Add level"
-msgstr ""
+msgstr "添加层级"
 
 msgid "Add metric"
 msgstr "新增指标"
@@ -2103,7 +2145,7 @@ msgid "Add ranges above to configure their colors here."
 msgstr ""
 
 msgid "Add report"
-msgstr "新增报告"
+msgstr "新增报表"
 
 msgid "Add required control values to preview chart"
 msgstr "添加必需的控制值以预览图表"
@@ -2111,8 +2153,9 @@ msgstr "添加必需的控制值以预览图表"
 msgid "Add required control values to save chart"
 msgstr "添加必需的控制值以保存图表"
 
+#, fuzzy
 msgid "Add semantic views"
-msgstr ""
+msgstr "添加语义视图"
 
 msgid "Add semantic views to chart its metrics and dimensions."
 msgstr ""
@@ -2154,10 +2197,10 @@ msgstr "已添加"
 msgid "Added %s '%s'"
 msgstr "已添加 %s '%s'"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Added %s widget"
 msgid_plural "Added %s widgets"
-msgstr[0] ""
+msgstr[0] "添加了 %s 个组件"
 
 #, python-format
 msgid "Added '%s' dimension"
@@ -2189,9 +2232,9 @@ msgid "Added to 1 dashboard"
 msgid_plural "Added to %s dashboards"
 msgstr[0] "已添加至 %s 个看板"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Added: %s"
-msgstr ""
+msgstr "新增：%s"
 
 msgid "Additional information"
 msgstr "附加信息"
@@ -2224,11 +2267,13 @@ msgstr "临时指标 SQL 表达式无效"
 msgid "Adhoc metric aggregate is invalid"
 msgstr "临时指标聚合无效"
 
+#, fuzzy
 msgid "Adjust and copy"
-msgstr ""
+msgstr "调整并复制"
 
+#, fuzzy
 msgid "Adjust and import"
-msgstr ""
+msgstr "调整并导入"
 
 msgid ""
 "Adjust and import to import with these changes, or cancel to import "
@@ -2241,12 +2286,13 @@ msgstr "调整此数据库与 SQL Lab 的交互方式。"
 msgid "Adjust performance settings of this database."
 msgstr "调整此数据库的性能设置"
 
+#, fuzzy
 msgid "Adjust time ranges?"
-msgstr ""
+msgstr "调整时间范围？"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Admin limit: %(limits)s."
-msgstr ""
+msgstr "管理员限制：%(limits)s。"
 
 msgid "Advanced"
 msgstr "高级选项"
@@ -2301,8 +2347,9 @@ msgstr "做出更改后，复制查询并粘贴到虚拟数据集SQL代码片段
 msgid "After the latest end allowed (%(date)s)"
 msgstr ""
 
+#, fuzzy
 msgid "After today"
-msgstr ""
+msgstr "今天之后"
 
 msgid "Aggregate"
 msgstr "聚合"
@@ -2351,8 +2398,9 @@ msgstr "告警"
 msgid "Alert \"%(alertName)s\" triggered successfully"
 msgstr "警报 \"%(alertName)s\" 触发成功"
 
+#, fuzzy
 msgid "Alert History Chart"
-msgstr ""
+msgstr "告警历史图表"
 
 msgid "Alert Triggered, In Grace Period"
 msgstr "告警已触发，在宽限期内"
@@ -2387,8 +2435,9 @@ msgstr "告警最小间隔"
 msgid "Alert name"
 msgstr "告警名称"
 
+#, fuzzy
 msgid "Alert name is required"
-msgstr ""
+msgstr "必须填写告警名称"
 
 msgid "Alert on grace period"
 msgstr "告警宽限期"
@@ -2436,7 +2485,7 @@ msgid "Alerts"
 msgstr "告警"
 
 msgid "Alerts & Reports"
-msgstr "告警和报告"
+msgstr "告警与报表"
 
 msgid "Alerts & Reports configuration"
 msgstr "告警与报表配置"
@@ -2451,7 +2500,7 @@ msgid "Alerts & Reports configuration updated"
 msgstr "告警与报表配置已更新"
 
 msgid "Alerts & reports"
-msgstr "告警和报告"
+msgstr "告警与报表"
 
 msgid "Align +/-"
 msgstr "对齐 +/-"
@@ -2509,8 +2558,9 @@ msgstr ""
 msgid "All time"
 msgstr "所有时间"
 
+#, fuzzy
 msgid "All users"
-msgstr ""
+msgstr "所有用户"
 
 msgid "Allow CREATE TABLE AS"
 msgstr "允许 CREATE TABLE AS"
@@ -2574,7 +2624,7 @@ msgid "Allow this database to be explored"
 msgstr "允许浏览此数据库"
 
 msgid "Allow this database to be queried in SQL Lab"
-msgstr "允许在SQL工具箱中查询此数据库"
+msgstr "允许在 SQL Lab 中查询此数据库"
 
 msgid "Allow users to select multiple values"
 msgstr "允许用户选择多个值"
@@ -2643,8 +2693,9 @@ msgid ""
 "a Time Comparison."
 msgstr "使用时间比较时，必须指定封闭的时间范围（有开始和结束）。"
 
+#, fuzzy
 msgid "An end date is required."
-msgstr ""
+msgstr "必须填写结束日期。"
 
 msgid ""
 "An engine must be specified when passing individual parameters to a "
@@ -2657,9 +2708,9 @@ msgstr "发生了一个错误"
 msgid "An error occurred"
 msgstr "发生了一个错误"
 
-#, python-format
+#, fuzzy, python-format
 msgid "An error occurred (status %s)"
-msgstr ""
+msgstr "发生错误（状态 %s）"
 
 msgid "An error occurred saving dataset"
 msgstr "保存数据集时发生错误"
@@ -2953,7 +3004,7 @@ msgid "An error occurred while syncing permissions for %s: %s"
 msgstr "同步 %s 的权限时出错：%s"
 
 msgid "An error occurred while triggering the report"
-msgstr "触发报告时出错"
+msgstr "触发报表时出错"
 
 msgid "An error occurred while updating the extension."
 msgstr "更新扩展时出错。"
@@ -3200,8 +3251,9 @@ msgid ""
 "to target specific components."
 msgstr "将自定义CSS应用于看板。使用类名或元素选择器来定位特定组件。"
 
+#, fuzzy
 msgid "Apply date filter to children"
-msgstr ""
+msgstr "对子级应用日期筛选"
 
 msgid "Apply filters"
 msgstr "应用筛选器"
@@ -3257,10 +3309,10 @@ msgstr "已归档"
 msgid "Archived %s item(s)"
 msgstr "已归档 %s 个项目"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Archived %s semantic view"
 msgid_plural "Archived %s semantic views"
-msgstr[0] ""
+msgstr[0] "已归档 %s 个语义视图"
 
 msgid "Archived by"
 msgstr "归档人"
@@ -3432,14 +3484,16 @@ msgstr ""
 msgid "Attribution"
 msgstr "归因"
 
+#, fuzzy
 msgid "Audit info"
-msgstr ""
+msgstr "审计信息"
 
 msgid "August"
 msgstr "八月"
 
+#, fuzzy
 msgid "Authentication method"
-msgstr ""
+msgstr "认证方式"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, fr, ja,
 # lv, ru, sr, sr_Latn, tr, uk]
@@ -3567,11 +3621,13 @@ msgstr "返回"
 msgid "Back to all"
 msgstr "返回到列表"
 
+#, fuzzy
 msgid "Back to current"
-msgstr ""
+msgstr "返回当前版本"
 
+#, fuzzy
 msgid "Back to execution log"
-msgstr ""
+msgstr "返回执行日志"
 
 msgid "Back to sign in"
 msgstr "返回登录页"
@@ -3604,14 +3660,23 @@ msgid "Bar orientation"
 msgstr "条形方向"
 
 #, fuzzy
+msgid ""
+"Bar series on a numeric x-axis use a categorical axis by default, so bars"
+" do not overflow and tick labels line up with the data. Enable to use a "
+"continuous numeric axis that preserves spacing for missing values."
+msgstr "在数值型 x 轴上，柱状系列默认使用分类轴，这样柱形不会溢出，刻度标签也能与数据对齐。启用后可使用连续数值轴，在缺失值处保留间距。"
+
+#, fuzzy
 msgid "Base"
 msgstr "基础"
 
+#, fuzzy
 msgid "Base background"
-msgstr ""
+msgstr "基础背景"
 
+#, fuzzy
 msgid "Base chart title"
-msgstr ""
+msgstr "基础图表标题"
 
 msgid "Base exponent"
 msgstr "基数指数"
@@ -3640,8 +3705,9 @@ msgstr "基础图层地图样式。参见MapLibre文档：%s"
 msgid "Base slope"
 msgstr "基础斜率"
 
+#, fuzzy
 msgid "Base title"
-msgstr ""
+msgstr "基础标题"
 
 msgid "Base width"
 msgstr "基础宽度"
@@ -3681,8 +3747,9 @@ msgstr "之前"
 msgid "Before the earliest start allowed (%(date)s)"
 msgstr ""
 
+#, fuzzy
 msgid "Before you save"
-msgstr ""
+msgstr "保存前须知"
 
 msgid "Big Number"
 msgstr "大数字"
@@ -3713,8 +3780,9 @@ msgstr "空白"
 msgid "Block %(block_num)s out of %(block_count)s"
 msgstr "块 %(block_num)s，共 %(block_count)s 块"
 
+#, fuzzy
 msgid "Border"
-msgstr ""
+msgstr "边框"
 
 msgid "Border color"
 msgstr "边框颜色"
@@ -3744,7 +3812,7 @@ msgid "Bottom to Top"
 msgstr "自下而上"
 
 msgid "Bound unit"
-msgstr "边界单位"
+msgstr "阈值单位"
 
 msgid "Bounds"
 msgstr "边界"
@@ -3796,8 +3864,9 @@ msgstr ""
 "                请注意，此功能只会扩展轴范围，\n"
 "                不会缩小数据的范围。"
 
+#, fuzzy
 msgid "Box"
-msgstr ""
+msgstr "箱线图"
 
 msgid "Box Plot"
 msgstr "箱线图"
@@ -3808,8 +3877,9 @@ msgid ""
 "peaks that a box can hide."
 msgstr ""
 
+#, fuzzy
 msgid "Break"
-msgstr ""
+msgstr "换行"
 
 msgid "Breakdowns"
 msgstr "细分"
@@ -3883,7 +3953,7 @@ msgid "By key: use row names as sorting key"
 msgstr "使用行名作为排序关键字"
 
 msgid "By value: use metric values as sorting key"
-msgstr "使用度量值作为排序关键字"
+msgstr "使用指标值作为排序关键字"
 
 msgid "CC recipients"
 msgstr "抄送收件人"
@@ -3944,8 +4014,9 @@ msgstr "无法删除 CSS 模板。"
 msgid "CSS templates could not be imported."
 msgstr ""
 
+#, fuzzy
 msgid "CSS templates imported"
-msgstr ""
+msgstr "CSS 模板已导入"
 
 msgid "CSV Export"
 msgstr "导出 CSV"
@@ -3994,8 +4065,9 @@ msgid ""
 "permissions. When disabled, a single cache will be used for all users."
 msgstr "根据用户的数据访问角色和权限，为每个用户单独缓存数据。禁用后，所有用户将使用同一个缓存。"
 
+#, fuzzy
 msgid "Cache hits"
-msgstr ""
+msgstr "缓存命中"
 
 msgid "Cache timeout"
 msgstr "缓存时间"
@@ -4010,17 +4082,17 @@ msgstr "已缓存"
 msgid "Cached %s"
 msgstr "缓存于%s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Cached %s, expires %s"
-msgstr ""
+msgstr "已缓存 %s，过期时间 %s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Cached %s, no expiry set"
-msgstr ""
+msgstr "已缓存 %s，未设置过期时间"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Cached data: up to %s old"
-msgstr ""
+msgstr "缓存数据：最长已有 %s"
 
 msgid "Calculate contribution per series or row"
 msgstr "计算每个系列或行的贡献"
@@ -4037,9 +4109,9 @@ msgstr "从第一步开始计算"
 msgid "Calculate from previous step"
 msgstr "从上一步计算"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Calculated column \"%s\" (%s)"
-msgstr ""
+msgstr "计算列“%s”（%s）"
 
 #, python-format
 msgid "Calculated column [%s] requires an expression"
@@ -4115,8 +4187,9 @@ msgstr "K线在开盘和收盘之间绘制实心实体。开高低收在最高-�
 msgid "Cannot access the query"
 msgstr "无法访问查询"
 
+#, fuzzy
 msgid "Cannot archive semantic views"
-msgstr ""
+msgstr "无法归档语义视图"
 
 #, python-format
 msgid "Cannot compute percentages over the row limit: %(column)s is not numeric."
@@ -4145,8 +4218,9 @@ msgstr ""
 "/api/v1/dataset/<uuid>/purge传入{\"confirmed_impact_token\": "
 "<token>}执行清除。恢复数据集（POST /api/v1/dataset/<uuid>/restore）会保留数据集，但数据库仍然无法删除。"
 
+#, fuzzy
 msgid "Cannot delete semantic views"
-msgstr ""
+msgstr "无法删除语义视图"
 
 msgid "Cannot delete system themes"
 msgstr "无法删除系统主题"
@@ -4166,6 +4240,13 @@ msgstr "无法删除设置为系统默认或深色主题的主题。"
 #, python-format
 msgid "Cannot find the table (%s) metadata."
 msgstr "找不到表 (%s) 的元数据。"
+
+#, fuzzy, python-format
+msgid ""
+"Cannot flatten the result: the column(s) %(names)s are present both as an"
+" index level and as a column. Rename or remove the duplicate column or "
+"dimension."
+msgstr "无法展平结果：%(names)s 列同时作为索引层级和列存在。请重命名或移除重复的列或维度。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -4196,23 +4277,33 @@ msgid ""
 "metrics. Add it to the chart's metrics or change the sort."
 msgstr ""
 
+#, fuzzy
 msgid "Canvas"
-msgstr ""
+msgstr "画布"
 
+#, fuzzy
 msgid "Canvas could not be created."
-msgstr ""
+msgstr "无法创建画布。"
 
+#, fuzzy
 msgid "Canvas could not be deleted."
-msgstr ""
+msgstr "无法删除画布。"
 
+#, fuzzy
 msgid "Canvas could not be updated."
-msgstr ""
+msgstr "无法更新画布。"
 
+#, fuzzy
 msgid "Canvas parameters are invalid."
-msgstr ""
+msgstr "画布参数无效。"
 
+#, fuzzy
+msgid "Canvas title"
+msgstr "画布标题"
+
+#, fuzzy
 msgid "Canvases"
-msgstr ""
+msgstr "画布"
 
 msgid "Captcha"
 msgstr "验证码"
@@ -4223,8 +4314,9 @@ msgstr "Cartodiagram"
 msgid "Catalog"
 msgstr "目录"
 
+#, fuzzy
 msgid "Catalog name"
-msgstr ""
+msgstr "Catalog 名称"
 
 msgid "Categorical"
 msgstr "分类"
@@ -4360,9 +4452,9 @@ msgstr "已修改筛选器"
 msgid "Changed a metric"
 msgstr "已修改指标"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Changed access to: %s"
-msgstr ""
+msgstr "将访问权限更改为：%s"
 
 msgid "Changed by"
 msgstr "更改人"
@@ -4370,21 +4462,24 @@ msgstr "更改人"
 msgid "Changed color palette"
 msgstr "已修改调色板"
 
+#, fuzzy
 msgid "Changed details"
-msgstr ""
+msgstr "更改了详情"
 
 #, python-format
 msgid "Changed filter on '%s'"
 msgstr "已修改'%s'的筛选器"
 
+#, fuzzy
 msgid "Changed filter scopes"
-msgstr ""
+msgstr "更改了筛选器作用域"
 
 msgid "Changed on"
 msgstr "修改时间"
 
+#, fuzzy
 msgid "Changed settings"
-msgstr ""
+msgstr "更改了设置"
 
 msgid "Changed the time range"
 msgstr "已修改时间范围"
@@ -4393,15 +4488,17 @@ msgstr "已修改时间范围"
 msgid "Changed time range to '%s'"
 msgstr "时间范围已修改为'%s'"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Changed: %s"
-msgstr ""
+msgstr "已更改：%s"
 
+#, fuzzy
 msgid "Changes discarded"
-msgstr ""
+msgstr "更改已放弃"
 
+#, fuzzy
 msgid "Changes saved"
-msgstr ""
+msgstr "更改已保存"
 
 msgid "Changes saved."
 msgstr "修改已保存"
@@ -4446,7 +4543,7 @@ msgid "Changing this datasource is forbidden"
 msgstr "禁止更改此数据源"
 
 msgid "Changing this report is forbidden"
-msgstr "禁止更改此报告"
+msgstr "禁止更改此报表"
 
 msgid "Changing this semantic layer is forbidden"
 msgstr "禁止更改此语义层"
@@ -4479,9 +4576,9 @@ msgstr "图表"
 msgid "Chart \"%(chart)s\" is used by alerts or reports: %(names)s."
 msgstr "图表“%(chart)s”正被告警或报表使用：%(names)s。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Chart \"%s\" (%s)"
-msgstr ""
+msgstr "图表“%s”（%s）"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
 # sr_Latn]
@@ -4535,9 +4632,9 @@ msgstr "图表 [%s] 已保存"
 msgid "Chart [%s] was added to dashboard [%s]"
 msgstr "图表 [%s] 已添加到看板 [%s]"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Chart archived: %s"
-msgstr ""
+msgstr "图表已归档：%s"
 
 msgid "Chart cache timeout"
 msgstr "图表缓存超时"
@@ -4587,8 +4684,9 @@ msgstr "图表高度"
 msgid "Chart imported"
 msgstr "图表已导入"
 
+#, fuzzy
 msgid "Chart load time"
-msgstr ""
+msgstr "图表加载时间"
 
 msgid "Chart name"
 msgstr "图表名称"
@@ -4630,8 +4728,9 @@ msgstr "图表标题"
 msgid "Chart type"
 msgstr "图表类型"
 
+#, fuzzy
 msgid "Chart type must be a string."
-msgstr ""
+msgstr "图表类型必须是字符串。"
 
 #, python-format
 msgid "Chart updated: %s"
@@ -4727,8 +4826,9 @@ msgstr "选择图表或看板，不能同时选择"
 msgid "Choose a data connection to browse schemas, tables, and views."
 msgstr ""
 
+#, fuzzy
 msgid "Choose a database"
-msgstr ""
+msgstr "选择数据库"
 
 msgid "Choose a database..."
 msgstr "选择数据库"
@@ -4772,12 +4872,11 @@ msgstr "选择要读取的列"
 msgid "Choose current semantic filter fields"
 msgstr "选择当前语义筛选字段"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
 # lv, ro, ru, sk, sr, sr_Latn, tr, uk]
 msgid ""
 "Choose from existing dashboard filters and select a value to refine your "
 "report results."
-msgstr "从现有看板筛选器中选择，并选取一个值来细化您的报告结果。"
+msgstr "从现有看板筛选器中选择，并选取一个值来细化您的报表结果。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
 # ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -4935,8 +5034,9 @@ msgstr "清除本地主题"
 msgid "Clear search"
 msgstr "清除搜索"
 
+#, fuzzy
 msgid "Clear selection"
-msgstr ""
+msgstr "清除选择"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
 # ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -5048,8 +5148,9 @@ msgstr "关闭版本历史"
 msgid "Closing value for each period."
 msgstr "每个周期的收盘值。"
 
+#, fuzzy
 msgid "Cluster"
-msgstr ""
+msgstr "集群"
 
 msgid "Cluster label aggregator"
 msgstr "聚类标签聚合器"
@@ -5167,19 +5268,21 @@ msgstr "图表右侧条形的颜色"
 msgid "Color for breakpoint"
 msgstr "断点颜色"
 
+#, fuzzy
 msgid "Color for decrease"
-msgstr ""
+msgstr "下降颜色"
 
+#, fuzzy
 msgid "Color for increase"
-msgstr ""
+msgstr "上升颜色"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Color for interval up to %s"
-msgstr ""
+msgstr "不超过 %s 的区间颜色"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Color for range up to %s"
-msgstr ""
+msgstr "不超过 %s 的范围颜色"
 
 msgid "Color metric"
 msgstr "颜色指标"
@@ -5257,11 +5360,13 @@ msgid ""
 "table."
 msgstr "表中包含地区/省/省的 ISO 3166-2 代码的列"
 
-msgid "Column containing latitude data"
-msgstr "包含纬度数据的列"
+#, fuzzy
+msgid "Column containing latitude data, in decimal degrees"
+msgstr "包含纬度数据的列，单位为十进制度"
 
-msgid "Column containing longitude data"
-msgstr "包含经度数据的列"
+#, fuzzy
+msgid "Column containing longitude data, in decimal degrees"
+msgstr "包含经度数据的列，单位为十进制度"
 
 msgid "Column data types"
 msgstr "列数据类型"
@@ -5425,8 +5530,9 @@ msgstr "通用（缩放级别 0 时每像素单位）"
 msgid "Comparator option"
 msgstr "比较器选项"
 
+#, fuzzy
 msgid "Compare"
-msgstr ""
+msgstr "对比"
 
 msgid ""
 "Compare multiple time series charts (as sparklines) and related metrics "
@@ -5514,8 +5620,9 @@ msgstr "配置看板自动刷新"
 msgid "Configure caching and performance settings"
 msgstr "配置缓存和性能设置"
 
+#, fuzzy
 msgid "Configure chart title"
-msgstr ""
+msgstr "配置图表标题"
 
 msgid "Configure custom time range"
 msgstr "配置自定义时间范围"
@@ -5545,8 +5652,9 @@ msgstr "配置此看板，以便将其嵌入到外部网络应用程序中。"
 msgid "Configure your how you overlay is displayed here."
 msgstr "在此配置您的标注显示方式。"
 
+#, fuzzy
 msgid "Configured"
-msgstr ""
+msgstr "已配置"
 
 #, python-format
 msgid ""
@@ -5595,17 +5703,20 @@ msgstr "将Google Sheet作为表格连接到此数据库"
 msgid "Connect a database"
 msgstr "连接数据库"
 
+#, fuzzy
 msgid "Connect a semantic layer"
-msgstr ""
+msgstr "连接语义层"
 
+#, fuzzy
 msgid "Connect data"
-msgstr ""
+msgstr "连接数据"
 
 msgid "Connect database"
 msgstr "连接数据库"
 
+#, fuzzy
 msgid "Connect null values"
-msgstr ""
+msgstr "连接空值"
 
 msgid "Connect this database using the dynamic form instead"
 msgstr "使用动态参数连接此数据库"
@@ -5631,8 +5742,9 @@ msgstr "连接成功!"
 msgid "Contact the report owner for error details."
 msgstr "联系报表所有者获取错误详情。"
 
+#, fuzzy
 msgid "Container background"
-msgstr ""
+msgstr "容器背景"
 
 msgid "Contains"
 msgstr "包含"
@@ -5666,6 +5778,10 @@ msgstr "继续"
 
 msgid "Continuous"
 msgstr "连续式"
+
+#, fuzzy
+msgid "Continuous numeric axis"
+msgstr "连续数值轴"
 
 msgid "Contours"
 msgstr "等高线"
@@ -5708,9 +5824,9 @@ msgstr ""
 msgid "Copied"
 msgstr "已复制"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Copied link to the \"%s\" tab"
-msgstr ""
+msgstr "已复制“%s”标签页的链接"
 
 msgid "Copied to clipboard!"
 msgstr "复制到剪贴板！"
@@ -5721,8 +5837,9 @@ msgstr "已复制！"
 msgid "Copy"
 msgstr "复制"
 
+#, fuzzy
 msgid "Copy IP addresses"
-msgstr ""
+msgstr "复制 IP 地址"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fr, ja, lv, mi, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -5746,11 +5863,13 @@ msgstr "将代码复制到剪贴板"
 msgid "Copy column name"
 msgstr "复制列名"
 
+#, fuzzy
 msgid "Copy link to this tab"
-msgstr ""
+msgstr "复制此标签页的链接"
 
+#, fuzzy
 msgid "Copy link with current filters"
-msgstr ""
+msgstr "复制包含当前筛选器的链接"
 
 #, python-format
 msgid "Copy of %s"
@@ -5909,8 +6028,9 @@ msgid ""
 "user."
 msgstr "无法解析数据库连接所要模拟的用户。查询未执行，因为执行会使用错误用户建立连接。"
 
+#, fuzzy
 msgid "Could not save this schedule"
-msgstr ""
+msgstr "无法保存此计划"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fr, ja, lv, mi, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -5930,9 +6050,9 @@ msgstr ""
 msgid "Couldn't connect to the database: %(reason)s"
 msgstr ""
 
-#, python-format
+#, fuzzy, python-format
 msgid "Couldn't load %s —"
-msgstr ""
+msgstr "无法加载 %s —"
 
 msgid "Couldn't validate the selected fields. Check the selection and try again."
 msgstr ""
@@ -5978,8 +6098,9 @@ msgstr "国家字段的类型"
 msgid "Country Map"
 msgstr "国家地图"
 
+#, fuzzy
 msgid "Coverage"
-msgstr ""
+msgstr "覆盖率"
 
 msgid "Create"
 msgstr "创建"
@@ -5998,7 +6119,7 @@ msgid ""
 "          SQL Lab to query your data."
 msgstr ""
 "创建一个数据集以开始将您的数据可视化为图表，或者前往\n"
-"          SQL 工具箱查询您的数据。"
+"          SQL Lab 查询您的数据。"
 
 msgid "Create a new Tag"
 msgstr "创建新标签"
@@ -6014,6 +6135,14 @@ msgstr "创建新标签并将其分配给现有实体，如图表或看板"
 msgid "Create and explore dataset"
 msgstr "创建并探索数据集"
 
+#, fuzzy
+msgid "Create canvas"
+msgstr "创建画布"
+
+#, fuzzy
+msgid "Create canvas from dashboard"
+msgstr "从看板创建画布"
+
 msgid "Create chart"
 msgstr "创建图表"
 
@@ -6023,8 +6152,9 @@ msgstr "创建数据框索引"
 msgid "Create dataset"
 msgstr "创建数据集"
 
+#, fuzzy
 msgid "Create datasets"
-msgstr ""
+msgstr "创建数据集"
 
 msgid "Create new chart"
 msgstr "创建新图表"
@@ -6133,8 +6263,9 @@ msgstr "当前年份"
 msgid "Currently rendered: %s"
 msgstr "当前渲染为：%s"
 
+#, fuzzy
 msgid "Curve smoothness"
-msgstr ""
+msgstr "曲线平滑度"
 
 msgid "Custom"
 msgstr "自定义"
@@ -6197,8 +6328,9 @@ msgstr "聚合热力图单元格中不可用自定义字段"
 msgid "Custom time filter plugin"
 msgstr "自定义时间筛选器插件"
 
+#, fuzzy
 msgid "Custom time presets"
-msgstr ""
+msgstr "自定义时间预设"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
@@ -6311,6 +6443,10 @@ msgstr "日期时间"
 msgid "DB column %(col_name)s has unknown type: %(value_type)s"
 msgstr "数据库列 %(col_name)s 存在未知类型：%(value_type)s"
 
+#, fuzzy
+msgid "DB engine"
+msgstr "数据库引擎"
+
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
 msgid "DD/MM format dates, international and European format"
@@ -6335,8 +6471,9 @@ msgstr "深色"
 msgid "Dark (Carto)"
 msgstr "深色（卡通）"
 
+#, fuzzy
 msgid "Dark (inactive)"
-msgstr ""
+msgstr "深色（未启用）"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -6376,13 +6513,13 @@ msgid ""
 "\"%(old)s\" → \"%(new)s\""
 msgstr ""
 
-#, python-format
+#, fuzzy, python-format
 msgid "Dashboard \"%s\""
-msgstr ""
+msgstr "看板“%s”"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Dashboard \"%s\" (%s)"
-msgstr ""
+msgstr "看板“%s”（%s）"
 
 #, python-format
 msgid "Dashboard \"%s\", filters %s (%s)"
@@ -6392,9 +6529,9 @@ msgstr ""
 msgid "Dashboard %(dashboard_id)s not found"
 msgstr "看板 %(dashboard_id)s 未找到"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Dashboard %(id)s not found"
-msgstr ""
+msgstr "未找到看板 %(id)s"
 
 msgid "Dashboard Filter"
 msgstr "看板筛选器"
@@ -6431,8 +6568,9 @@ msgstr "看板图表自定义项无法更新。"
 msgid "Dashboard color configuration could not be updated."
 msgstr "看板颜色配置无法更新。"
 
+#, fuzzy
 msgid "Dashboard content"
-msgstr ""
+msgstr "看板内容"
 
 msgid "Dashboard could not be deleted."
 msgstr "看板无法被删除。"
@@ -6450,8 +6588,9 @@ msgstr "看板数据已导出至Excel"
 msgid "Dashboard does not exist"
 msgstr "看板不存在"
 
+#, fuzzy
 msgid "Dashboard editors"
-msgstr ""
+msgstr "看板编辑者"
 
 msgid "Dashboard exported as example successfully"
 msgstr "看板已成功导出为示例。"
@@ -6723,8 +6862,9 @@ msgstr "数据集 %(table)s 已存在"
 msgid "Dataset Name"
 msgstr "数据集名称"
 
+#, fuzzy
 msgid "Dataset already exists."
-msgstr ""
+msgstr "数据集已存在。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
 msgid ""
@@ -6788,8 +6928,9 @@ msgstr "数据集名称"
 msgid "Dataset parameters are invalid."
 msgstr "数据集参数无效。"
 
+#, fuzzy
 msgid "Dataset registration results"
-msgstr ""
+msgstr "数据集注册结果"
 
 msgid "Dataset renamed"
 msgstr "数据集已重命名"
@@ -6797,6 +6938,10 @@ msgstr "数据集已重命名"
 #, python-format
 msgid "Dataset renamed to '%s'"
 msgstr "数据集重命名为'%s'"
+
+#, fuzzy
+msgid "Dataset saved, columns not refreshed"
+msgstr "数据集已保存，但列未刷新"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -6831,8 +6976,9 @@ msgstr "无法删除数据集。"
 msgid "Datasets do not contain a temporal column"
 msgstr "数据集不包含时间列"
 
+#, fuzzy
 msgid "Datasets with stricter limits"
-msgstr ""
+msgstr "具有更严格限制的数据集"
 
 msgid "Datasource"
 msgstr "数据源"
@@ -6863,9 +7009,6 @@ msgstr "数据源"
 
 msgid "Date Time Format"
 msgstr "时间格式"
-
-msgid "Date arithmetic out of range"
-msgstr ""
 
 #, python-format
 msgid "Date arithmetic out of range: %(phrase)s"
@@ -6916,9 +7059,9 @@ msgstr "决定按哪个列或度量对基轴进行排序。"
 msgid "Decimal character"
 msgstr "小数点字符"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Decimal degrees, %s to %s"
-msgstr ""
+msgstr "十进制度，%s 至 %s"
 
 msgid "Deck.gl Layer Visibility"
 msgstr "Deck.gl 图层可见性"
@@ -6963,8 +7106,9 @@ msgstr "缺省值"
 msgid "Default color"
 msgstr "默认颜色"
 
+#, fuzzy
 msgid "Default column expansion depth"
-msgstr ""
+msgstr "默认列展开深度"
 
 msgid "Default datetime column"
 msgstr "默认日期时间列"
@@ -6986,17 +7130,20 @@ msgid ""
 "than this if other columns don't need much space"
 msgstr "默认最小列宽(以像素为单位)，如果其他列不需要太多空间，则实际宽度可能仍大于此值"
 
+#, fuzzy
 msgid "Default row expansion depth"
-msgstr ""
+msgstr "默认行展开深度"
 
 msgid "Default schema (database) to connect to"
 msgstr ""
 
+#, fuzzy
 msgid "Default sort"
-msgstr ""
+msgstr "默认排序"
 
+#, fuzzy
 msgid "Default time filter"
-msgstr ""
+msgstr "默认时间筛选器"
 
 msgid "Default value must be set when \"Filter has default value\" is checked"
 msgstr "选中筛选器具有默认值时，必须设置默认值"
@@ -7163,11 +7310,13 @@ msgstr "删除全部令牌"
 msgid "Delete annotation"
 msgstr "删除注释"
 
+#, fuzzy
 msgid "Delete canvas"
-msgstr ""
+msgstr "删除画布"
 
+#, fuzzy
 msgid "Delete canvas?"
-msgstr ""
+msgstr "删除画布？"
 
 msgid "Delete component"
 msgstr "删除组件"
@@ -7176,7 +7325,7 @@ msgid "Delete dashboard tab?"
 msgstr "是否删除看板选项卡？"
 
 msgid "Delete email report"
-msgstr "删除邮件报告"
+msgstr "删除邮件报表"
 
 msgid "Delete group"
 msgstr "删除组"
@@ -7244,10 +7393,10 @@ msgid "Deleted %(num)d annotation layer"
 msgid_plural "Deleted %(num)d annotation layers"
 msgstr[0] "删除了 %(num)d 个注释层"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Deleted %(num)d canvas"
 msgid_plural "Deleted %(num)d canvases"
-msgstr[0] ""
+msgstr[0] "已删除 %(num)d 个画布"
 
 #, python-format
 msgid "Deleted %(num)d chart"
@@ -7272,7 +7421,7 @@ msgstr[0] "删除 %(num)d 个数据集"
 #, python-format
 msgid "Deleted %(num)d report schedule"
 msgid_plural "Deleted %(num)d report schedules"
-msgstr[0] "删除了 %(num)d 个报告计划"
+msgstr[0] "删除了 %(num)d 个报表计划"
 
 #, fuzzy, python-format
 msgid "Deleted %(num)d rules"
@@ -7282,7 +7431,7 @@ msgstr[0] "删除了 %(num)d 个规则"
 #, python-format
 msgid "Deleted %(num)d saved query"
 msgid_plural "Deleted %(num)d saved queries"
-msgstr[0] "删除 %(num)d 个保存的查询"
+msgstr[0] "删除 %(num)d 个已保存查询"
 
 #, python-format
 msgid "Deleted %(num)d semantic view"
@@ -7302,10 +7451,10 @@ msgstr "已删除：%s"
 msgid "Deleted %s item(s)"
 msgstr "已删除 %s 个项目"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Deleted %s semantic view"
 msgid_plural "Deleted %s semantic views"
-msgstr[0] ""
+msgstr[0] "已删除 %s 个语义视图"
 
 #, python-format
 msgid "Deleted group: %s"
@@ -7413,11 +7562,13 @@ msgstr "取消全选"
 msgid "Deselect the items you cannot modify and try again."
 msgstr ""
 
+#, fuzzy
 msgid "Deselected series"
-msgstr ""
+msgstr "已取消选择的系列"
 
+#, fuzzy
 msgid "Deselected series opacity"
-msgstr ""
+msgstr "已取消选择系列的透明度"
 
 msgid "Design with"
 msgstr "使用设计"
@@ -7425,8 +7576,9 @@ msgstr "使用设计"
 msgid "Detach or delete them first."
 msgstr "请先分离或删除它们。"
 
+#, fuzzy
 msgid "Detail fields"
-msgstr ""
+msgstr "详情字段"
 
 msgid "Details"
 msgstr "详细信息"
@@ -7525,13 +7677,13 @@ msgid "Directional"
 msgstr "方向"
 
 msgid "Disable SQL Lab data preview queries"
-msgstr "禁用 SQL 工具箱数据预览查询"
+msgstr "禁用 SQL Lab 数据预览查询"
 
 msgid ""
 "Disable data preview when fetching table metadata in SQL Lab.  Useful to "
 "avoid browser performance issues when using  databases with very wide "
 "tables."
-msgstr "在 SQL 工具箱中获取表的元数据时禁用数据预览。当使用具有非常宽表的数据库时，这样做有助于避免浏览器性能问题。"
+msgstr "在 SQL Lab 中获取表的元数据时禁用数据预览。当使用具有非常宽表的数据库时，这样做有助于避免浏览器性能问题。"
 
 msgid "Disable drill to detail"
 msgstr "禁用钻取到明细"
@@ -7548,12 +7700,13 @@ msgstr "禁用此数据库的钻取到明细功能。"
 msgid "Discard"
 msgstr "放弃"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Discard %s change(s)?"
-msgstr ""
+msgstr "放弃 %s 项更改？"
 
+#, fuzzy
 msgid "Discard changes?"
-msgstr ""
+msgstr "放弃更改？"
 
 msgid "Discard the value transform?"
 msgstr "放弃值转换?"
@@ -7675,8 +7828,9 @@ msgstr "分布范围"
 msgid "Distribution"
 msgstr "分布"
 
+#, fuzzy
 msgid "Distribution style"
-msgstr ""
+msgstr "分布样式"
 
 msgid "Divider"
 msgstr "分隔"
@@ -7726,8 +7880,9 @@ msgstr "下载为图片"
 msgid "Download is on the way"
 msgstr "下载正在进行中"
 
+#, fuzzy
 msgid "Download reason"
-msgstr ""
+msgstr "下载原因"
 
 msgid "Download to CSV"
 msgstr "下载为CSV"
@@ -7746,8 +7901,9 @@ msgstr "根据 LIMIT 配置，正在下载 %(rows)s 行数据。如需获取完�
 msgid "Draft"
 msgstr "草稿"
 
+#, fuzzy
 msgid "Draft dashboard access"
-msgstr ""
+msgstr "草稿看板访问权限"
 
 #, python-format
 msgid "Drag %s folder"
@@ -7766,6 +7922,10 @@ msgid ""
 " - items will appear in the same order in tooltips. Click the button to "
 "manually select columns and metrics."
 msgstr "将列和指标拖拽至此以自定义工具提示内容。顺序很重要——项目将按相同顺序显示在工具提示中。点击按钮可手动选择列和指标。"
+
+#, fuzzy
+msgid "Drag to move"
+msgstr "拖动以移动"
 
 msgid "Drag to reorder"
 msgstr "拖拽以重新排序"
@@ -7855,8 +8015,9 @@ msgstr[0] "将列/指标放在此处或单击"
 msgid "Drop a temporal column here or click"
 msgstr "将时间列拖放到此处或单击"
 
+#, fuzzy
 msgid "Drop a widget here"
-msgstr ""
+msgstr "将组件拖放到此处"
 
 msgid "Drop columns/metrics here or click"
 msgstr "将列/指标拖放到此处或单击"
@@ -7992,17 +8153,20 @@ msgstr ""
 msgid "ERROR"
 msgstr "错误"
 
+#, fuzzy
 msgid "Each level needs an id_column"
-msgstr ""
+msgstr "每个层级都需要 id_column"
 
 msgid "Each metric's own"
 msgstr "各指标自身"
 
+#, fuzzy
 msgid "Earliest start"
-msgstr ""
+msgstr "最早开始时间"
 
+#, fuzzy
 msgid "Earliest start from now."
-msgstr ""
+msgstr "从当前时间起的最早开始时间。"
 
 msgid "Edge length"
 msgstr "边长"
@@ -8082,7 +8246,7 @@ msgid "Edit database"
 msgstr "编辑数据库"
 
 msgid "Edit email report"
-msgstr "编辑邮件报告"
+msgstr "编辑邮件报表"
 
 msgid "Edit formatter"
 msgstr "编辑格式化"
@@ -8090,8 +8254,9 @@ msgstr "编辑格式化"
 msgid "Edit group"
 msgstr "编辑组"
 
+#, fuzzy
 msgid "Edit in dashboard properties"
-msgstr ""
+msgstr "在看板属性中编辑"
 
 msgid "Edit properties"
 msgstr "编辑属性"
@@ -8100,13 +8265,14 @@ msgid "Edit query"
 msgstr "编辑查询"
 
 msgid "Edit report"
-msgstr "编辑报告"
+msgstr "编辑报表"
 
 msgid "Edit role"
 msgstr "编辑角色"
 
+#, fuzzy
 msgid "Edit semantic layer"
-msgstr ""
+msgstr "编辑语义层"
 
 msgid "Edit tag"
 msgstr "编辑标签"
@@ -8137,34 +8303,35 @@ msgstr "可编辑"
 msgid "Edited"
 msgstr "已编辑"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Edited %s widget"
 msgid_plural "Edited %s widgets"
-msgstr[0] ""
+msgstr[0] "编辑了 %s 个组件"
 
+#, fuzzy
 msgid "Edited widget content"
-msgstr ""
+msgstr "编辑了组件内容"
 
+#, fuzzy
 msgid "Editing"
-msgstr ""
+msgstr "编辑中"
 
 msgid "Editing 1 filter:"
 msgstr "编辑1个筛选条件："
 
+#, fuzzy
 msgid "Editing could not be started."
-msgstr ""
+msgstr "无法开始编辑。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fa, fi, fr, it, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn,
 # th, tr, uk]
 msgid "Editor"
-msgstr "编辑"
+msgstr "编辑者"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fa, fi, fr, it, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn,
 # th, tr, uk]
 msgid "Editors"
-msgstr "编辑"
+msgstr "编辑者"
 
 msgid ""
 "Editors is a list of subjects who can alter the canvas. Searchable by "
@@ -8185,8 +8352,9 @@ msgid ""
 "name."
 msgstr "编辑者是一个主体列表，这些主体可以修改看板。可按名称搜索。"
 
+#, fuzzy
 msgid "Effective"
-msgstr ""
+msgstr "生效"
 
 msgid "Either the database is spelled incorrectly or does not exist."
 msgstr "数据库拼写不正确或不存在。"
@@ -8204,8 +8372,9 @@ msgstr "已用时间"
 msgid "Elevation"
 msgstr "高程"
 
+#, fuzzy
 msgid "Elevation Scale"
-msgstr ""
+msgstr "高程比例"
 
 msgid "Email"
 msgstr "电子邮件"
@@ -8220,7 +8389,7 @@ msgid "Email recipients"
 msgstr "电子邮件收件人"
 
 msgid "Email reports active"
-msgstr "邮件报告已激活"
+msgstr "邮件报表已激活"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fa, fr, ja, lv, mi, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
@@ -8245,8 +8414,9 @@ msgstr "嵌入式认证失败。访客令牌可能超出请求头大小限制。
 msgid "Embedded dashboard could not be deleted."
 msgstr "嵌入式看板无法被删除。"
 
+#, fuzzy
 msgid "Embedded guest credentials"
-msgstr ""
+msgstr "嵌入式访客凭据"
 
 msgid ""
 "Embedded guest credentials are invalid or incomplete. Provide all "
@@ -8403,9 +8573,9 @@ msgstr ""
 msgid "Ends With"
 msgstr "以...结尾"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Ends with %s."
-msgstr ""
+msgstr "以 %s 结尾。"
 
 #, python-format
 msgid "Ends with (ILIKE %x)"
@@ -8438,8 +8608,9 @@ msgstr "输入新密码"
 msgid "Enter a part of the object name"
 msgstr "输入对象名称的一部分"
 
+#, fuzzy
 msgid "Enter a title template."
-msgstr ""
+msgstr "请输入标题模板。"
 
 msgid "Enter a value transform before validating against data."
 msgstr "在校验数据前输入值转换。"
@@ -8485,7 +8656,7 @@ msgid "Enter one to three existing partition keys."
 msgstr "输入1至3个已存在的分区键。"
 
 msgid "Enter report name"
-msgstr "输入报告名称"
+msgstr "输入报表名称"
 
 msgid "Enter stored epoch partition keys, not timestamps"
 msgstr "请输入存储的纪元分区键，而非时间戳"
@@ -8616,11 +8787,13 @@ msgstr "获取图表时出错"
 msgid "Error handling"
 msgstr "错误处理"
 
+#, fuzzy
 msgid "Error importing dashboard"
-msgstr ""
+msgstr "导入看板出错"
 
+#, fuzzy
 msgid "Error importing dataset"
-msgstr ""
+msgstr "导入数据集出错"
 
 msgid "Error importing theme."
 msgstr "导入主题时出错。"
@@ -8726,8 +8899,9 @@ msgstr "对所选的查询进行成本估算"
 msgid "Estimate the cost before running a query"
 msgstr "在运行查询之前计算成本估算"
 
+#, fuzzy
 msgid "Estimated output rows"
-msgstr ""
+msgstr "预估输出行数"
 
 msgid "Event"
 msgstr "事件"
@@ -8824,9 +8998,9 @@ msgstr "展开"
 msgid "Expand %s"
 msgstr "展开%s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Expand %s level(s)"
-msgstr ""
+msgstr "展开 %s 个层级"
 
 msgid "Expand All"
 msgstr "全部展开"
@@ -8837,8 +9011,9 @@ msgstr "展开JSON"
 msgid "Expand all"
 msgstr "全部展开"
 
+#, fuzzy
 msgid "Expand all to level"
-msgstr ""
+msgstr "全部展开至层级"
 
 msgid "Expand data panel"
 msgstr "展开数据面板"
@@ -8852,9 +9027,9 @@ msgstr "展开行以编辑"
 msgid "Expand settings"
 msgstr "展开设置"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Expand to %s"
-msgstr ""
+msgstr "展开至 %s"
 
 msgid "Expected geographic query data to be a list of records"
 msgstr "地理查询数据应为记录列表"
@@ -8878,13 +9053,13 @@ msgstr "实验"
 msgid "Expired"
 msgstr "已过期"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Expired %s"
-msgstr ""
+msgstr "已过期 %s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Expires %s"
-msgstr ""
+msgstr "过期时间 %s"
 
 msgid "Expires on"
 msgstr "过期于"
@@ -8895,14 +9070,16 @@ msgid ""
 "ambiguous values fail rather than displaying blank regions."
 msgstr "显式格式会依据内置边界校验全部值。支持国家：美国、加拿大、澳大利亚、日本、英国。无法识别或存在歧义的值会校验失败，而不是显示空白区域。"
 
+#, fuzzy
 msgid "Explicit grain required"
-msgstr ""
+msgstr "需要显式指定粒度"
 
 msgid "Explore"
 msgstr "探索"
 
+#, fuzzy
 msgid "Explore chart"
-msgstr ""
+msgstr "探索图表"
 
 msgid "Explore the result set in the data exploration view"
 msgstr "在数据探索视图中探索结果集"
@@ -9019,7 +9196,7 @@ msgid ""
 msgstr "尚不支持导出语义视图。请取消选择语义视图行，然后重试。"
 
 msgid "Expose database in SQL Lab"
-msgstr "在SQL Lab中展示数据库"
+msgstr "在 SQL Lab 中展示数据库"
 
 msgid "Expose in SQL Lab"
 msgstr "在 SQL Lab 中展示"
@@ -9042,15 +9219,23 @@ msgid ""
 " %(quota)d bytes."
 msgstr "扩展 '%(extension_id)s' 已超出其持久存储配额 %(quota)d 字节。"
 
+#, fuzzy, python-format
+msgid ""
+"Extension '%(extension_id)s' has reached the limit of %(limit)d shared "
+"keys created over the REST API. Remove a key or wait for one to expire."
+msgstr ""
+"扩展“%(extension_id)s”已达到通过 REST API 创建的 %(limit)d "
+"个共享密钥的上限。请移除一个密钥，或等待某个密钥过期。"
+
 msgid "Extensions"
 msgstr "扩展"
 
 msgid "Extensions are not enabled on this server"
 msgstr "此服务端未启用扩展"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Extensions failed to load: %s"
-msgstr ""
+msgstr "扩展加载失败：%s"
 
 msgid "Extent"
 msgstr "范围"
@@ -9098,8 +9283,9 @@ msgstr "用于Jinja模板化查询的额外URL参数"
 msgid "Extruded"
 msgstr "拉伸"
 
+#, fuzzy
 msgid "Extruded (3D)"
-msgstr ""
+msgstr "拉伸 (3D)"
 
 msgid "FEB"
 msgstr "二月"
@@ -9111,7 +9297,7 @@ msgid "Factor"
 msgstr "因子"
 
 msgid "Factor to multiply the metric by"
-msgstr "用于乘以度量值的因子"
+msgstr "用于乘以指标值的因子"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -9142,9 +9328,9 @@ msgstr "复制堆栈跟踪到剪贴板失败"
 msgid "Failed to create API key"
 msgstr "创建 API 密钥失败"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Failed to create API key: %s"
-msgstr ""
+msgstr "创建 API 密钥失败：%s"
 
 msgid "Failed to create a new chart from this version"
 msgstr "无法基于此版本创建新图表"
@@ -9153,7 +9339,7 @@ msgid "Failed to create a new dashboard from this version"
 msgstr "无法基于此版本创建新看板"
 
 msgid "Failed to create report"
-msgstr "创建报告失败"
+msgstr "创建报表失败"
 
 #, python-format
 msgid "Failed to delete %(name)s"
@@ -9184,6 +9370,10 @@ msgstr "导出图表数据失败。请重试或与管理员联系。"
 
 msgid "Failed to fetch API keys"
 msgstr "获取API密钥失败"
+
+#, fuzzy, python-format
+msgid "Failed to fetch user info: %s"
+msgstr "获取用户信息失败：%s"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
@@ -9324,7 +9514,7 @@ msgid "Failed to trigger report \"%(alertName)s\": %(error)s"
 msgstr "触发报表 \"%(alertName)s\" 失败：%(error)s"
 
 msgid "Failed to update report"
-msgstr "更新报告失败"
+msgstr "更新报表失败"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
 # ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -9408,11 +9598,13 @@ msgid ""
 "browser like Chrome or Edge."
 msgstr "此浏览器不支持文件处理。请使用Chrome或Edge等现代浏览器。"
 
+#, fuzzy
 msgid "File name"
-msgstr ""
+msgstr "文件名"
 
+#, fuzzy
 msgid "File name (optional)"
-msgstr ""
+msgstr "文件名（可选）"
 
 msgid "File settings"
 msgstr "文件设置"
@@ -9448,7 +9640,7 @@ msgid "Filled"
 msgstr "填充"
 
 msgid "Filter"
-msgstr "筛选"
+msgstr "筛选器"
 
 msgid "Filter Configuration"
 msgstr "筛选器配置"
@@ -9692,10 +9884,13 @@ msgstr "列表中最大值的字体大小"
 msgid "Font size for the smallest value in the list"
 msgstr "列表中最小值的字体大小"
 
+#, fuzzy
 msgid ""
-"For BigQuery, Presto, Trino, Postgres, Oracle, Snowflake and Redshift, "
-"shows a button to compute cost before running a query."
+"For BigQuery, Presto, Trino, Postgres, Oracle, Snowflake, Redshift and "
+"ClickHouse, shows a button to compute cost before running a query."
 msgstr ""
+"对于 BigQuery、Presto、Trino、Postgres、Oracle、Snowflake、Redshift 和 "
+"ClickHouse，在运行查询前会显示一个用于计算成本的按钮。"
 
 msgid ""
 "For Trino, describe full schemas of nested ROW types, expanding them with"
@@ -9733,7 +9928,7 @@ msgstr "强制中止（停止所有订阅者的任务）"
 msgid ""
 "Force all tables and views to be created in this schema when clicking "
 "CTAS or CVAS in SQL Lab."
-msgstr "在SQL实验室中点击CTAS或CVAS时，强制在此模式中创建所有表或视图。"
+msgstr "在 SQL Lab 中点击CTAS或CVAS时，强制在此模式中创建所有表或视图。"
 
 msgid "Force categorical"
 msgstr "强制分类"
@@ -9886,8 +10081,9 @@ msgstr "全名"
 msgid "Fullscreen is not supported in this browser."
 msgstr "此浏览器不支持全屏。"
 
+#, fuzzy
 msgid "Fully expanded"
-msgstr ""
+msgstr "完全展开"
 
 msgid "Funnel Chart"
 msgstr "漏斗图"
@@ -9964,16 +10160,18 @@ msgstr "获取指定节假日的日期"
 msgid "Give access to multiple catalogs in a single database connection."
 msgstr "在单个数据库连接中授予对多个目录的访问权限。"
 
+#, fuzzy
 msgid "Global"
-msgstr ""
+msgstr "全局"
 
 msgid ""
 "Go to Recently Archived to restore and repoint archived assets, or delete"
 " them permanently, or ask an admin for help."
 msgstr "前往“最近归档”恢复已归档的资源并调整其引用，或永久删除这些资源，也可以联系管理员寻求帮助。"
 
+#, fuzzy
 msgid "Go to Secure extra"
-msgstr ""
+msgstr "前往“安全附加项”"
 
 msgid "Go to Welcome Page"
 msgstr "前往欢迎页面"
@@ -9984,17 +10182,17 @@ msgstr "前往欢迎页面"
 msgid "Go to the edit mode to configure the dashboard and add charts"
 msgstr "进入编辑模式以配置看板并添加图表"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
 # uk]
 msgid "Gold"
-msgstr "黄金"
+msgstr "金色"
 
 msgid "Google Sheet Name and URL"
 msgstr "Google Sheet名称和URL"
 
+#, fuzzy
 msgid "Got it"
-msgstr ""
+msgstr "知道了"
 
 msgid "Grace period"
 msgstr "宽限期"
@@ -10106,11 +10304,13 @@ msgstr "访客用户无法访问此查询"
 msgid "Guest user cannot modify chart payload"
 msgstr "访客用户无法修改图表负载"
 
+#, fuzzy
 msgid "H3"
-msgstr ""
+msgstr "H3"
 
+#, fuzzy
 msgid "H3 Column"
-msgstr ""
+msgstr "H3 列"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
 # lv, ru, sk, sr, sr_Latn, tr, uk]
@@ -10163,11 +10363,13 @@ msgstr "每行的高度（以像素为单位）"
 msgid "Height of the sparkline"
 msgstr "迷你图的高度"
 
+#, fuzzy
 msgid "Hexagon"
-msgstr ""
+msgstr "六边形"
 
+#, fuzzy
 msgid "Hexagon size multiplier (0-1)"
-msgstr ""
+msgstr "六边形大小乘数 (0-1)"
 
 msgid "Hidden"
 msgstr "隐藏"
@@ -10188,8 +10390,9 @@ msgid ""
 "non-empty summaries. This does not change totals or percentages."
 msgstr ""
 
+#, fuzzy
 msgid "Hide empty columns"
-msgstr ""
+msgstr "隐藏空列"
 
 msgid "Hide layer"
 msgstr "隐藏图层"
@@ -10218,8 +10421,9 @@ msgid ""
 " these tiles are enlarged instead of fetching new ones."
 msgstr ""
 
+#, fuzzy
 msgid "Highlight"
-msgstr ""
+msgstr "高亮"
 
 msgid "Histogram"
 msgstr "直方图"
@@ -10318,21 +10522,25 @@ msgstr "如何显示时间偏移：作为单独的行显示；作为主时间序
 msgid "Huge"
 msgstr "巨大"
 
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
+#, fuzzy
 msgid "ID column"
-msgstr ""
+msgstr "ID 列"
 
-#, python-format
+#, fuzzy, python-format
 msgid "ID: %s"
-msgstr ""
+msgstr "ID：%s"
 
+#, fuzzy
 msgid "IP addresses"
-msgstr ""
+msgstr "IP 地址"
 
+#, fuzzy
 msgid "IP addresses to allow"
-msgstr ""
+msgstr "允许的 IP 地址"
 
 msgid "ISO 3166-2"
 msgstr "ISO 3166-2"
@@ -10372,7 +10580,7 @@ msgid ""
 msgstr ""
 
 msgid "If a metric is specified, sorting will be done based on the metric value"
-msgstr "如果指定了度量，则将根据该度量值进行排序"
+msgstr "如果指定了指标，则将根据该指标值进行排序"
 
 msgid ""
 "If an account exists for that email address, a link to reset your "
@@ -10417,7 +10625,7 @@ msgid "If you don't save, changes will be lost."
 msgstr "如果不保存，更改将会丢失。"
 
 msgid "Ignore cache when generating report"
-msgstr "生成报告时忽略缓存"
+msgstr "生成报表时忽略缓存"
 
 msgid "Ignore null locations"
 msgstr "忽略空位置"
@@ -10446,8 +10654,9 @@ msgstr "导入"
 msgid "Import %s"
 msgstr "导入 %s"
 
+#, fuzzy
 msgid "Import CSS templates"
-msgstr ""
+msgstr "导入 CSS 模板"
 
 msgid "Import Error"
 msgstr "导入错误"
@@ -10480,7 +10689,7 @@ msgid "Import queries"
 msgstr "导入查询"
 
 msgid "Import saved query failed for an unknown reason."
-msgstr "由于未知原因，导入保存的查询失败。"
+msgstr "由于未知原因，导入已保存查询失败。"
 
 msgid "Import themes"
 msgstr "导入主题"
@@ -10488,10 +10697,10 @@ msgstr "导入主题"
 msgid "Imported"
 msgstr "已导入"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Imported %(num)d CSS template"
 msgid_plural "Imported %(num)d CSS templates"
-msgstr[0] ""
+msgstr[0] "已导入 %(num)d 个 CSS 模板"
 
 #, python-format
 msgid ""
@@ -10499,10 +10708,9 @@ msgid ""
 "%s"
 msgstr ""
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
 msgid "In"
-msgstr "在"
+msgstr "包含于"
 
 msgid "In Progress"
 msgstr "进行中"
@@ -10535,7 +10743,7 @@ msgid "Include Template Parameters"
 msgstr "包含模板参数"
 
 msgid "Include a description that will be sent with your report"
-msgstr "包含将随报告发送的描述"
+msgstr "包含将随报表发送的描述"
 
 msgid "Include a link back to Superset"
 msgstr "包含返回 Superset 的链接"
@@ -10619,8 +10827,9 @@ msgstr "插入图层URL"
 msgid "Insert Layer title"
 msgstr "插入图层标题"
 
+#, fuzzy
 msgid "Insert token"
-msgstr ""
+msgstr "插入变量"
 
 msgid "Inside"
 msgstr "内部"
@@ -10649,10 +10858,9 @@ msgstr "左内侧"
 msgid "Inside right"
 msgstr "内右"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
 # lv, ru, sk, sr, sr_Latn, tr, uk]
 msgid "Inside top"
-msgstr "顶部内部"
+msgstr "内部顶部"
 
 msgid "Inside top left"
 msgstr "内部左上"
@@ -10693,8 +10901,9 @@ msgstr "间隔结束列"
 msgid "Interval bounds"
 msgstr "区间边界"
 
+#, fuzzy
 msgid "Interval bounds as percentages"
-msgstr ""
+msgstr "区间边界使用百分比"
 
 msgid "Interval colors"
 msgstr "间隔颜色"
@@ -10788,12 +10997,13 @@ msgstr "累积运算符无效：%(operator)s"
 msgid "Invalid currency code in saved metrics"
 msgstr "保存的指标中存在无效的货币代码"
 
+#, fuzzy
 msgid "Invalid custom time preset"
-msgstr ""
+msgstr "自定义时间预设无效"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Invalid dashboard id: %(id)s"
-msgstr ""
+msgstr "无效的看板 ID：%(id)s"
 
 msgid "Invalid date/timestamp format"
 msgstr "无效的日期/时间戳格式"
@@ -11060,8 +11270,9 @@ msgid ""
 "from the chart query, so a template would not render the same way."
 msgstr "分区值转换不支持 Jinja 模板。转换的求值上下文和时间与图表查询不同，因此模板的渲染结果可能不一致。"
 
+#, fuzzy
 msgid "Join"
-msgstr ""
+msgstr "连接方式"
 
 msgid "July"
 msgstr "七月"
@@ -11088,8 +11299,9 @@ msgstr "键"
 msgid "Key Prefix"
 msgstr "密钥前缀"
 
+#, fuzzy
 msgid "Key pair"
-msgstr ""
+msgstr "密钥对"
 
 msgid "Keyboard shortcuts"
 msgstr "键盘快捷键"
@@ -11116,11 +11328,13 @@ msgstr "标签内容"
 msgid "Label Line"
 msgstr "标签线"
 
+#, fuzzy
 msgid "Label Max Width"
-msgstr ""
+msgstr "标签最大宽度"
 
+#, fuzzy
 msgid "Label Overflow"
-msgstr ""
+msgstr "标签溢出"
 
 msgid "Label Position"
 msgstr "标签位置"
@@ -11191,9 +11405,9 @@ msgstr "大"
 msgid "Last"
 msgstr "最后一个"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Last %(duration)s"
-msgstr ""
+msgstr "最近 %(duration)s"
 
 msgid "Last 30 days"
 msgstr "最近 30 天"
@@ -11265,11 +11479,13 @@ msgstr "上一年"
 msgid "Lat"
 msgstr "纬度"
 
+#, fuzzy
 msgid "Latest end"
-msgstr ""
+msgstr "最晚结束时间"
 
+#, fuzzy
 msgid "Latest end from now."
-msgstr ""
+msgstr "从当前时间起的最晚结束时间。"
 
 msgid "Latest save"
 msgstr "最近一次保存"
@@ -11294,8 +11510,9 @@ msgstr "图层URL"
 msgid "Layer configuration"
 msgstr "图层配置"
 
+#, fuzzy
 msgid "Layer style"
-msgstr ""
+msgstr "图层样式"
 
 msgid "Layer title"
 msgstr "图层标题"
@@ -11432,9 +11649,9 @@ msgstr "小于等于 (<=)"
 msgid "Less than (<)"
 msgstr "小于（<）"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Level %(number)s"
-msgstr ""
+msgstr "层级 %(number)s"
 
 #, python-format
 msgid "Level %(number)s is missing: %(fields)s."
@@ -11450,8 +11667,9 @@ msgid ""
 "column must be one of its Columns or Detail fields."
 msgstr ""
 
+#, fuzzy
 msgid "Levels"
-msgstr ""
+msgstr "层级"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
 # sr_Latn]
@@ -11471,14 +11689,13 @@ msgstr "浅色（Carto）"
 msgid "Light mode"
 msgstr "明亮模式"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
 # uk]
 msgid "Like"
-msgstr "喜欢"
+msgstr "模糊匹配"
 
 msgid "Like (case insensitive)"
-msgstr "Like（不区分大小写）"
+msgstr "模糊匹配（不区分大小写）"
 
 msgid "Limit"
 msgstr "限制"
@@ -11597,18 +11814,24 @@ msgstr "线列"
 msgid "Lines encoding"
 msgstr "线条编码"
 
+#, fuzzy
 msgid "Link"
-msgstr ""
+msgstr "链接"
 
 msgid "Link Copied!"
 msgstr "已复制！"
 
-#, python-format
-msgid "Linked to %(parent)s by"
-msgstr ""
+#, fuzzy
+msgid "Link URL"
+msgstr "链接 URL"
 
+#, fuzzy, python-format
+msgid "Linked to %(parent)s by"
+msgstr "通过 %(parent)s 关联"
+
+#, fuzzy
 msgid "Linked to parent by"
-msgstr ""
+msgstr "父级关联字段"
 
 #, python-format
 msgid ""
@@ -11691,9 +11914,9 @@ msgstr "已从语义缓存加载"
 msgid "Loading"
 msgstr "加载中"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Loading %s"
-msgstr ""
+msgstr "正在加载 %s"
 
 msgid "Loading dependent semantic views"
 msgstr "正在加载依赖的语义视图"
@@ -11785,16 +12008,17 @@ msgstr "经度"
 msgid "Long dashed"
 msgstr "长虚线"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Longer than %(limit)s"
-msgstr ""
+msgstr "超过 %(limit)s"
 
 #, python-format
 msgid "Longer than this dashboard allows (%(limit)s)"
 msgstr ""
 
+#, fuzzy
 msgid "Longest range"
-msgstr ""
+msgstr "最长范围"
 
 msgid "Longitude"
 msgstr "经度"
@@ -11862,8 +12086,9 @@ msgstr "主"
 msgid "Main navigation"
 msgstr "主导航"
 
+#, fuzzy
 msgid "Make draft"
-msgstr ""
+msgstr "设为草稿"
 
 msgid ""
 "Make sure that the controls are configured properly and the datasource "
@@ -11875,8 +12100,9 @@ msgstr "请确保控件配置正确，且数据源包含所选时间范围内的
 msgid "Make the x-axis categorical"
 msgstr "将x轴设为分类轴"
 
+#, fuzzy
 msgid "Make this dashboard a draft?"
-msgstr ""
+msgstr "将此看板设为草稿？"
 
 msgid ""
 "Malformed request. slice_id or table_name and db_name arguments are "
@@ -11900,7 +12126,7 @@ msgid "Manage dashboard editors and access permissions"
 msgstr "管理看板所有者及访问权限"
 
 msgid "Manage email report"
-msgstr "管理邮件报告"
+msgstr "管理邮件报表"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
 # sr_Latn]
@@ -12000,7 +12226,11 @@ msgstr "标记"
 msgid ""
 "Marks charts created through the MCP geographic contract so Explore keeps"
 " their validation guards."
-msgstr "标记通过 MCP 地理图表契约创建的图表，以便 Explore 保留其校验规则。"
+msgstr "标记通过 MCP 地理图表契约创建的图表，以便探索保留其校验规则。"
+
+#, fuzzy
+msgid "Marks scanned"
+msgstr "已扫描的标记数"
 
 msgid ""
 "Marks the column as a time column for time range filters and time grains."
@@ -12058,15 +12288,17 @@ msgstr "上界应大于下界"
 msgid "Max bound should be greater than target value"
 msgstr "上界应大于目标值"
 
+#, fuzzy
 msgid "Max from metric"
-msgstr ""
+msgstr "指标最大值"
 
 #, fuzzy
 msgid "Max value"
 msgstr "最大值"
 
+#, fuzzy
 msgid "Max zoom"
-msgstr ""
+msgstr "最大缩放级别"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fr, ja, lv, mi, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -12097,11 +12329,13 @@ msgstr "最大点大小"
 msgid "Maximum folder nesting depth reached"
 msgstr "已达到最大文件夹嵌套深度"
 
+#, fuzzy
 msgid "Maximum look-back"
-msgstr ""
+msgstr "最大回溯时间"
 
+#, fuzzy
 msgid "Maximum look-forward"
-msgstr ""
+msgstr "最大前瞻时间"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fr, ja, lv, mi, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -12117,8 +12351,9 @@ msgid ""
 "this insures that the circle respects this maximum radius."
 msgstr "圆的最大半径尺寸，以像素为单位。随着缩放级别的变化，这确保圆始终保持这一最大半径。"
 
+#, fuzzy
 msgid "Maximum span"
-msgstr ""
+msgstr "最大跨度"
 
 #, fuzzy
 msgid "Maximum value"
@@ -12140,8 +12375,9 @@ msgstr "路径的最大宽度大小，以像素或米为单位。"
 msgid "May"
 msgstr "五月"
 
+#, fuzzy
 msgid "May be affected:"
-msgstr ""
+msgstr "可能受影响："
 
 msgid "Mean of values over specified period"
 msgstr "特定时期内的平均值"
@@ -12230,9 +12466,9 @@ msgstr "计算显示值的方法。\"总体值\"计算整个筛选时间段内�
 msgid "Metric"
 msgstr "指标"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Metric \"%s\" (%s)"
-msgstr ""
+msgstr "指标“%s”（%s）"
 
 #, python-format
 msgid "Metric '%(metric)s' does not exist"
@@ -12257,7 +12493,7 @@ msgid "Metric assigned to the [Y] axis"
 msgstr "分配给 [Y] 轴的指标"
 
 msgid "Metric change in value from `since` to `until`"
-msgstr "从 `since` 到 `until` 的度量值变化"
+msgstr "从 `since` 到 `until` 的指标值变化"
 
 msgid "Metric currency"
 msgstr "指标货币类型"
@@ -12294,6 +12530,10 @@ msgstr "指标名称 [%s] 重复"
 msgid "Metric percent change in value from `since` to `until`"
 msgstr "从 `since` 到 `until` 的指标变化百分比"
 
+#, fuzzy
+msgid "Metric separator"
+msgstr "指标分隔符"
+
 msgid "Metric that defines the size of the bubble"
 msgstr "定义气泡大小的指标"
 
@@ -12303,33 +12543,31 @@ msgstr "显示底部标题的指标"
 msgid "Metric to use for ordering Top N values"
 msgstr "用于对 Top N 值进行排序的指标"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
 # uk]
 msgid "Metric used as a weight for the grid's coloring"
-msgstr "用作网格着色权重的度量"
+msgstr "用作网格着色权重的指标"
 
 msgid "Metric used to calculate bubble size"
 msgstr "用来计算气泡大小的指标"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
 # uk]
 msgid "Metric used to control height"
-msgstr "用于控制高度的度量"
+msgstr "用于控制高度的指标"
 
 #, fuzzy
 msgid ""
 "Metric used to define how the top series are sorted if a series or cell "
 "limit is present. If undefined reverts to the first metric (where "
 "appropriate)."
-msgstr "如果存在序列或行限制，则用于定义顶部序列的排序方式的度量。如果未定义，则返回第一个度量（如果适用）。"
+msgstr "如果存在序列或行限制，则用于定义顶部序列的排序方式的指标。如果未定义，则返回第一个指标（如果适用）。"
 
 msgid ""
 "Metric used to define how the top series are sorted if a series or row "
 "limit is present. If undefined reverts to the first metric (where "
 "appropriate)."
-msgstr "如果存在序列或行限制，则用于定义顶部序列的排序方式的度量。如果未定义，则返回第一个度量（如果适用）。"
+msgstr "如果存在序列或行限制，则用于定义顶部序列的排序方式的指标。如果未定义，则返回第一个指标（如果适用）。"
 
 msgid "Metrics"
 msgstr "指标"
@@ -12396,8 +12634,9 @@ msgstr "下界应小于上界"
 msgid "Min bound should be smaller than target value"
 msgstr "下界应小于目标值"
 
+#, fuzzy
 msgid "Min from metric"
-msgstr ""
+msgstr "指标最小值"
 
 msgid "Min periods"
 msgstr "最小周期"
@@ -12412,8 +12651,9 @@ msgstr "最小值不能大于最大值"
 msgid "Min value should be smaller or equal to max value"
 msgstr "最小值应小于或等于最大值"
 
+#, fuzzy
 msgid "Min zoom"
-msgstr ""
+msgstr "最小缩放级别"
 
 msgid "Min/max (no outliers)"
 msgstr "最大最小值（忽略离群值）"
@@ -12609,11 +12849,13 @@ msgstr "将映射移至此列 →"
 msgid "Move only"
 msgstr "仅移动"
 
+#, fuzzy
 msgid "Move widget"
-msgstr ""
+msgstr "移动组件"
 
+#, fuzzy
 msgid "Moved"
-msgstr ""
+msgstr "已移动"
 
 #, python-format
 msgid "Moved %s '%s'"
@@ -12765,8 +13007,9 @@ msgstr "目标节点名称"
 msgid "Name of your tag"
 msgstr "标签的名称"
 
+#, fuzzy
 msgid "Name one item at this level."
-msgstr ""
+msgstr "请为此层级命名一个项目。"
 
 msgid ""
 "Name used for the candlestick series in the legend and tooltip when no "
@@ -12786,11 +13029,13 @@ msgid ""
 " port the instance listens on, or connect with a SQLAlchemy URI instead."
 msgstr ""
 
+#, fuzzy
 msgid "Native"
-msgstr ""
+msgstr "原生"
 
+#, fuzzy
 msgid "Native allowed"
-msgstr ""
+msgstr "允许原生"
 
 msgid "Native filter column is required"
 msgstr "原生筛选器列是必需的"
@@ -12798,8 +13043,9 @@ msgstr "原生筛选器列是必需的"
 msgid "Native filter values has no values"
 msgstr "原生筛选器值没有值"
 
+#, fuzzy
 msgid "Native grain"
-msgstr ""
+msgstr "原生粒度"
 
 msgid "Need help? Learn how to connect your database"
 msgstr "需要帮助？学习如何连接到数据库"
@@ -12829,6 +13075,10 @@ msgstr "网络吞吐量，将 bytes/s 转换为比特单位显示（1000000 => 8
 msgid "New"
 msgstr "新建"
 
+#, fuzzy
+msgid "New canvas"
+msgstr "新建画布"
+
 msgid "New chart"
 msgstr "新增图表"
 
@@ -12857,9 +13107,9 @@ msgstr "新建选项卡 (Ctrl + t)"
 msgid "Next"
 msgstr "下一个"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Next %(duration)s"
-msgstr ""
+msgstr "接下来 %(duration)s"
 
 msgid "Nightingale"
 msgstr "南丁格尔玫瑰图"
@@ -12875,13 +13125,13 @@ msgstr ""
 msgid "No"
 msgstr "否"
 
-#, python-format
+#, fuzzy, python-format
 msgid "No %s"
-msgstr ""
+msgstr "无 %s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "No %s in the selected range"
-msgstr ""
+msgstr "所选范围内没有 %s"
 
 #, python-format
 msgid "No %s yet"
@@ -13055,8 +13305,9 @@ msgstr "暂无历史记录"
 msgid "No items"
 msgstr "无项目"
 
+#, fuzzy
 msgid "No limit"
-msgstr ""
+msgstr "无限制"
 
 msgid "No mapping"
 msgstr "无映射"
@@ -13169,8 +13420,9 @@ msgstr ""
 msgid "No semantic views were deleted because other assets depend on %s."
 msgstr ""
 
+#, fuzzy
 msgid "No series available"
-msgstr ""
+msgstr "无可用系列"
 
 msgid "No sort (original order)"
 msgstr "不排序（原始顺序）"
@@ -13179,7 +13431,7 @@ msgid "No stored results found, you need to re-run your query"
 msgstr "找不到存储的结果，需要重新运行查询"
 
 msgid "No such column found. To filter on a metric, try the Custom SQL tab."
-msgstr "没有发现这样的列。若要在度量值上筛选，请尝试自定义SQL选项卡。"
+msgstr "没有发现这样的列。若要在指标值上筛选，请尝试自定义SQL选项卡。"
 
 #, fuzzy
 msgid "No table columns"
@@ -13312,8 +13564,9 @@ msgstr ""
 msgid "Not a valid ZIP file"
 msgstr "不是有效的 ZIP 文件"
 
+#, fuzzy
 msgid "Not a valid mapping type."
-msgstr ""
+msgstr "不是有效的映射类型。"
 
 #, fuzzy
 msgid "Not added to any dashboard"
@@ -13324,8 +13577,9 @@ msgstr "没有添加到任何看板"
 msgid "Not all required fields are complete. Please provide the following:"
 msgstr "并非所有必填字段都已填写。请提供以下内容："
 
+#, fuzzy
 msgid "Not authorized"
-msgstr ""
+msgstr "未授权"
 
 msgid "Not available"
 msgstr "不可用"
@@ -13338,8 +13592,9 @@ msgid ""
 "by default\"."
 msgstr ""
 
+#, fuzzy
 msgid "Not available yet"
-msgstr ""
+msgstr "尚不可用"
 
 msgid "Not currently mapped to the partition column."
 msgstr "尚未映射到分区列。"
@@ -13356,15 +13611,15 @@ msgid "Not found"
 msgstr "未找到"
 
 msgid "Not in"
-msgstr "不在"
+msgstr "不包含于"
 
 #, python-format
 msgid "Not in this dataset, so viewers will not see: %s"
 msgstr "以下列不在此数据集中，因此查看者不会看到：%s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Not in this dataset: %s."
-msgstr ""
+msgstr "不在此数据集中的项：%s。"
 
 msgid "Not null"
 msgstr "非空"
@@ -13384,8 +13639,9 @@ msgstr "不是最新的"
 msgid "Nothing here yet"
 msgstr "这里还没有内容"
 
+#, fuzzy
 msgid "Nothing to save yet"
-msgstr ""
+msgstr "暂无可保存内容"
 
 msgid "Nothing triggered"
 msgstr "无触发"
@@ -13492,8 +13748,9 @@ msgstr "要读取的文件行数。留空（默认）以读取所有行。"
 msgid "Number of rows to skip at start of file."
 msgstr "在文件开始时跳过的行数。"
 
+#, fuzzy
 msgid "Number of runs"
-msgstr ""
+msgstr "运行次数"
 
 msgid "Number of split segments on the axis"
 msgstr "轴上分割段的数目"
@@ -13558,8 +13815,9 @@ msgstr "关闭"
 msgid "Older history exists but is beyond what can be shown here."
 msgstr "还有更早的历史记录，但已超出此处可显示的范围。"
 
+#, fuzzy
 msgid "Omitted grain"
-msgstr ""
+msgstr "省略的粒度"
 
 msgid "On Grace"
 msgstr "在宽限期内"
@@ -13726,8 +13984,9 @@ msgstr "面积图的不透明度"
 msgid "Opacity of bubbles, 0 means completely transparent, 1 means opaque"
 msgstr "气泡的不透明度，0表示完全透明，1表示不透明"
 
+#, fuzzy
 msgid "Opacity of deselected series."
-msgstr ""
+msgstr "已取消选择系列的透明度。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -13735,8 +13994,9 @@ msgstr ""
 msgid "Opacity, expects values between 0 and 100"
 msgstr "不透明度，期望值在0到100之间"
 
+#, fuzzy
 msgid "Open AI assistant"
-msgstr ""
+msgstr "打开 AI 助手"
 
 msgid "Open Datasource tab"
 msgstr "打开数据源选项卡"
@@ -13752,6 +14012,10 @@ msgstr "作为新图表打开"
 
 msgid "Open as new dashboard"
 msgstr "作为新看板打开"
+
+#, fuzzy
+msgid "Open canvas"
+msgstr "打开画布"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
 msgid "Open chart in new tab"
@@ -13770,11 +14034,13 @@ msgstr "在 SQL Lab 中打开"
 msgid "Open in SQL lab"
 msgstr "在 SQL Lab 中打开"
 
+#, fuzzy
 msgid "Open in Superset"
-msgstr ""
+msgstr "在 Superset 中打开"
 
+#, fuzzy
 msgid "Open page"
-msgstr ""
+msgstr "打开页面"
 
 msgid "Open price"
 msgstr "开盘价"
@@ -13868,6 +14134,10 @@ msgstr ""
 msgid "Optional name of the data column."
 msgstr "数据列的可选名称"
 
+#, fuzzy
+msgid "Optional secondary metric displayed alongside the primary metric (X/Y)"
+msgstr "可选，与主指标并排显示的次要指标（X/Y）"
+
 msgid "Optional warning about use of this metric"
 msgstr "关于使用此指标的可选警告"
 
@@ -13886,8 +14156,9 @@ msgid ""
 "inside the color range; otherwise the rule uses its single color."
 msgstr "可选。与下方的低值颜色、中间值颜色和高值颜色一起设置时，颜色以此值对应的中间值颜色为中心，向较小值的低值颜色和较大值的高值颜色渐变，而不是仅使用单一颜色的深浅变化。当使用“列百分比”并以“列总和”为分母时，计算得到的中心值仍须位于颜色范围内；否则该规则将使用单一颜色。"
 
+#, fuzzy
 msgid "Optional: CA certificate (PEM)"
-msgstr ""
+msgstr "可选：CA 证书 (PEM)"
 
 # 以下部分来源于 superset-ui 项目
 msgid "Options"
@@ -13896,11 +14167,9 @@ msgstr "选项"
 msgid "Options outside the time range limit are disabled."
 msgstr ""
 
-msgid "Options unavailable: the semantic view has changed"
-msgstr ""
-
+#, fuzzy
 msgid "Or choose from all databases"
-msgstr ""
+msgstr "或从所有数据库中选择"
 
 msgid "Or choose from all semantic layer types"
 msgstr ""
@@ -14027,7 +14296,7 @@ msgid "Overwrite"
 msgstr "覆盖"
 
 msgid "Overwrite & Explore"
-msgstr "覆盖并浏览"
+msgstr "覆盖并探索"
 
 #, python-format
 msgid "Overwrite Dashboard [%s]"
@@ -14071,8 +14340,9 @@ msgstr "每页行数"
 msgid "Page navigation"
 msgstr "页面导航"
 
+#, fuzzy
 msgid "Page not found"
-msgstr ""
+msgstr "页面未找到"
 
 msgid "Paired t-test Table"
 msgstr "配对t检验表"
@@ -14160,6 +14430,10 @@ msgid ""
 "Partitions whose height to parent height proportions are below this value"
 " are pruned"
 msgstr "高度与父高度的比例低于此值的分区将被修剪"
+
+#, fuzzy
+msgid "Parts scanned"
+msgstr "已扫描的分区数"
 
 msgid "Password"
 msgstr "密码"
@@ -14358,8 +14632,9 @@ msgstr "从定义分类颜色的维度中选择一个"
 msgid "Pick a name to help you identify this database."
 msgstr "选择一个名称来帮助您识别这个数据库。"
 
+#, fuzzy
 msgid "Pick a range"
-msgstr ""
+msgstr "选择范围"
 
 msgid "Pick a title for you annotation."
 msgstr "为您的注释选择一个标题"
@@ -14567,10 +14842,10 @@ msgid_plural "Please reach out to the Chart Editors for assistance."
 msgstr[0] "请联系图表编辑者寻求帮助。"
 
 msgid "Please save your chart first, then try creating a new email report."
-msgstr "请先保存您的图表，然后尝试创建一个新的电子邮件报告。"
+msgstr "请先保存您的图表，然后尝试创建一个新的电子邮件报表。"
 
 msgid "Please save your dashboard first, then try creating a new email report."
-msgstr "请先保存您的看板，然后尝试创建一个新的电子邮件报告。"
+msgstr "请先保存您的看板，然后尝试创建一个新的电子邮件报表。"
 
 msgid "Please select at least one role or group"
 msgstr "请至少选择一个角色或组"
@@ -14609,8 +14884,9 @@ msgstr "垂直地绘制数据中每一行的单个指标，并将它们链接成
 msgid "Plugins"
 msgstr "插件"
 
+#, fuzzy
 msgid "Plural name"
-msgstr ""
+msgstr "复数名称"
 
 msgid "Point Cluster Map"
 msgstr "点簇地图"
@@ -14642,7 +14918,7 @@ msgid "Point Unit"
 msgstr "点单位"
 
 msgid "Point to your spatial columns"
-msgstr "指向你的空间列"
+msgstr "指向您的空间列"
 
 msgid "Points"
 msgstr "点"
@@ -14738,7 +15014,7 @@ msgstr "正在准备导出…"
 msgid ""
 "Preserves the generated dashboard-time predicate subject through Explore "
 "saves."
-msgstr "在 Explore 中保存时，保留生成的看板时间筛选条件所使用的字段。"
+msgstr "在探索中保存时，保留生成的看板时间筛选条件所使用的字段。"
 
 msgid "Preview"
 msgstr "预览"
@@ -14804,8 +15080,9 @@ msgstr "私钥和密码"
 msgid "Private Key Password"
 msgstr "私钥密码"
 
+#, fuzzy
 msgid "Private key (PEM)"
-msgstr ""
+msgstr "私钥 (PEM)"
 
 msgid "Private key passphrase (optional)"
 msgstr ""
@@ -14900,7 +15177,7 @@ msgstr "查询状态"
 
 #, fuzzy
 msgid "Query data in SQL Lab"
-msgstr "在SQL工具箱中查询数据"
+msgstr "在 SQL Lab 中查询数据"
 
 #, fuzzy
 msgid "Query does not exist"
@@ -14916,8 +15193,9 @@ msgstr "查询已导入"
 msgid "Query in a new tab"
 msgstr "在新选项卡中查询"
 
+#, fuzzy
 msgid "Query inspector"
-msgstr ""
+msgstr "查询检查器"
 
 msgid "Query is too complex and takes too long to run."
 msgstr "查询太复杂，运行时间太长。"
@@ -14996,8 +15274,9 @@ msgstr "范围类型"
 msgid "Range can't be longer than %(limit)s. This one is %(length)s."
 msgstr ""
 
+#, fuzzy
 msgid "Range colors"
-msgstr ""
+msgstr "范围颜色"
 
 msgid "Range filter"
 msgstr "范围筛选"
@@ -15018,15 +15297,19 @@ msgstr "范围类型"
 msgid "Ranges"
 msgstr "范围"
 
-#, no-python-format
+#, fuzzy, no-python-format
 msgid "Ranges as % of target"
-msgstr ""
+msgstr "范围占目标的百分比"
 
 msgid "Ranking"
 msgstr "排名"
 
 msgid "Ratio"
 msgstr "比率"
+
+#, fuzzy
+msgid "Ratio (%)"
+msgstr "比率 (%)"
 
 msgid ""
 "Raw epoch conversion does not specify the partition bucket. Use the "
@@ -15057,12 +15340,13 @@ msgstr "重新选择字段"
 msgid "Re-pick fields for this chart"
 msgstr "为此图表重新选择字段"
 
+#, fuzzy
 msgid "Re-select fields"
-msgstr ""
+msgstr "重新选择字段"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Re-select fields for %s"
-msgstr ""
+msgstr "为 %s 重新选择字段"
 
 msgid "Read from the token's exp claim."
 msgstr ""
@@ -15077,14 +15361,16 @@ msgid ""
 "bands scale with each row. Requires Target from metric."
 msgstr ""
 
+#, fuzzy
 msgid "Ready to create"
-msgstr ""
+msgstr "可以创建"
 
 msgid "Rearranged layout"
 msgstr "已调整布局"
 
+#, fuzzy
 msgid "Rearranged the layout"
-msgstr ""
+msgstr "重新排列了布局"
 
 msgid ""
 "Rebase each series to its percent change from a baseline point, like the "
@@ -15125,8 +15411,9 @@ msgstr "长方形"
 msgid "Recurring (every)"
 msgstr "重复（每）"
 
+#, fuzzy
 msgid "Redo"
-msgstr ""
+msgstr "重做"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -15192,8 +15479,9 @@ msgstr "刷新图表"
 msgid "Refreshing columns"
 msgstr "刷新列"
 
+#, fuzzy
 msgid "Region"
-msgstr ""
+msgstr "区域"
 
 msgid "Region name"
 msgstr "区域名称"
@@ -15246,9 +15534,8 @@ msgstr "相对量"
 msgid "Reload"
 msgstr "重新加载"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
 msgid "Reload SQL Lab"
-msgstr "重新加载 SQL 工具箱"
+msgstr "重新加载 SQL Lab"
 
 msgid "Reload metadata"
 msgstr "重新加载元数据"
@@ -15271,8 +15558,9 @@ msgstr "移除系统默认主题"
 msgid "Remove color mapping"
 msgstr "移除颜色映射"
 
+#, fuzzy
 msgid "Remove condition"
-msgstr ""
+msgstr "移除条件"
 
 #, fuzzy
 msgid "Remove cross-filter"
@@ -15281,11 +15569,13 @@ msgstr "删除交叉筛选"
 msgid "Remove customization"
 msgstr "移除自定义"
 
+#, fuzzy
 msgid "Remove dashboard limits"
-msgstr ""
+msgstr "移除看板限制"
 
+#, fuzzy
 msgid "Remove dataset limits"
-msgstr ""
+msgstr "移除数据集限制"
 
 msgid "Remove dependency"
 msgstr "移除依赖"
@@ -15305,12 +15595,13 @@ msgstr "删除分组"
 msgid "Remove item"
 msgstr "删除项"
 
+#, fuzzy
 msgid "Remove level"
-msgstr ""
+msgstr "移除层级"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Remove level %s"
-msgstr ""
+msgstr "移除层级 %s"
 
 msgid "Remove mapping"
 msgstr "移除映射"
@@ -15332,20 +15623,22 @@ msgid ""
 " section."
 msgstr ""
 
+#, fuzzy
 msgid "Remove widget"
-msgstr ""
+msgstr "移除组件"
 
+#, fuzzy
 msgid "Removed"
-msgstr ""
+msgstr "已移除"
 
 #, python-format
 msgid "Removed %s '%s'"
 msgstr "已移除 %s“%s”"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Removed %s widget"
 msgid_plural "Removed %s widgets"
-msgstr[0] ""
+msgstr[0] "移除了 %s 个组件"
 
 #, python-format
 msgid "Removed '%s' dimension"
@@ -15379,9 +15672,9 @@ msgstr "已移除一个指标"
 msgid "Removed filter on '%s'"
 msgstr "已移除“%s”上的筛选条件"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Removed: %s"
-msgstr ""
+msgstr "已移除：%s"
 
 msgid "Rename tab"
 msgstr "重命名选项卡"
@@ -15389,9 +15682,9 @@ msgstr "重命名选项卡"
 msgid "Renamed chart"
 msgstr "已重命名图表"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Renamed to “%s”"
-msgstr ""
+msgstr "重命名为“%s”"
 
 msgid ""
 "Renaming the tab keeps its URL name. Links that use a previous URL name "
@@ -15437,7 +15730,7 @@ msgid "Report Failed - All Retries Exhausted: %(name)s"
 msgstr "报表失败，已用尽所有重试次数：%(name)s"
 
 msgid "Report Name"
-msgstr "报告名称"
+msgstr "报表名称"
 
 msgid "Report Recipients"
 msgstr "报表收件人"
@@ -15459,19 +15752,19 @@ msgid "Report Schedule execute now failed."
 msgstr "报表计划立即执行失败。"
 
 msgid "Report Schedule execution failed when generating a csv."
-msgstr "在生成 CSV 文件时，报告计划执行失败。"
+msgstr "在生成 CSV 文件时，报表计划执行失败。"
 
 msgid "Report Schedule execution failed when generating a dataframe."
-msgstr "在生成数据框时，报告计划执行失败。"
+msgstr "在生成数据框时，报表计划执行失败。"
 
 msgid "Report Schedule execution failed when generating a pdf."
-msgstr "生成 PDF 文件时，报告计划执行失败。"
+msgstr "生成 PDF 文件时，报表计划执行失败。"
 
 msgid "Report Schedule execution failed when generating a screenshot."
-msgstr "在生成屏幕截图时，报告计划执行失败。"
+msgstr "在生成屏幕截图时，报表计划执行失败。"
 
 msgid "Report Schedule execution failed when generating an Excel file."
-msgstr "生成 Excel 文件时，报告计划执行失败。"
+msgstr "生成 Excel 文件时，报表计划执行失败。"
 
 msgid "Report Schedule execution got an unexpected error."
 msgstr "报表计划执行遇到意外错误。"
@@ -15480,7 +15773,7 @@ msgid ""
 "Report Schedule execution requires a Celery backend to be configured. "
 "Please configure a Celery broker (Redis or RabbitMQ) and worker "
 "processes."
-msgstr "报告计划执行需要配置 Celery 后端。请配置 Celery 代理（Redis 或 RabbitMQ）和工作进程。"
+msgstr "报表计划执行需要配置 Celery 后端。请配置 Celery 代理（Redis 或 RabbitMQ）和工作进程。"
 
 #, python-format
 msgid "Report Schedule executor user %(username)s was not found."
@@ -15514,52 +15807,53 @@ msgid "Report a bug"
 msgstr "报告 Bug"
 
 msgid "Report contents"
-msgstr "报告内容"
+msgstr "报表内容"
 
 msgid "Report failed"
-msgstr "报告失败"
+msgstr "报表失败"
 
 msgid "Report is active"
-msgstr "报告已激活"
+msgstr "报表已激活"
 
 msgid "Report minimum interval"
 msgstr "报表最小间隔"
 
 msgid "Report name"
-msgstr "报告名称"
+msgstr "报表名称"
 
+#, fuzzy
 msgid "Report name is required"
-msgstr ""
+msgstr "必须填写报表名称"
 
 msgid "Report not yet run"
-msgstr "报告尚未运行"
+msgstr "报表尚未运行"
 
 msgid "Report retrying"
 msgstr "报表正在重试"
 
 msgid "Report schedule client error"
-msgstr "报告计划任务客户端错误"
+msgstr "报表计划任务客户端错误"
 
 msgid "Report schedule execution started successfully"
 msgstr "报表调度任务已成功开始执行"
 
 msgid "Report schedule system error"
-msgstr "报告计划任务系统错误"
+msgstr "报表计划任务系统错误"
 
 msgid "Report schedule unexpected error"
-msgstr "报告计划任务意外错误。"
+msgstr "报表计划任务意外错误。"
 
 msgid "Report sending"
-msgstr "报告发送"
+msgstr "报表发送"
 
 msgid "Report sent"
-msgstr "已发送报告"
+msgstr "已发送报表"
 
 msgid "Report updated"
-msgstr "报告已更新"
+msgstr "报表已更新"
 
 msgid "Reports"
-msgstr "报告"
+msgstr "报表"
 
 msgid "Reports require a content format"
 msgstr "报表必须指定内容格式"
@@ -15697,21 +15991,22 @@ msgstr "重置您的 %(app_name)s 密码"
 msgid "Resize"
 msgstr "调整大小"
 
+#, fuzzy
 msgid "Resize column"
-msgstr ""
+msgstr "调整列宽"
 
 #, python-format
 msgid "Resize widget from the %s corner"
 msgstr ""
 
+#, fuzzy
 msgid "Resized"
-msgstr ""
+msgstr "已调整大小"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
 # uk]
 msgid "Resource already has an attached report."
-msgstr "资源已附加报告。"
+msgstr "资源已附加报表。"
 
 msgid "Resource was not found."
 msgstr "未找到资源。"
@@ -15721,14 +16016,17 @@ msgstr "未找到资源。"
 msgid "Resource was removed before editorship could be verified"
 msgstr "在验证编辑权之前，资源已被移除"
 
+#, fuzzy
 msgid "Response"
-msgstr ""
+msgstr "响应"
 
+#, fuzzy
 msgid "Response size"
-msgstr ""
+msgstr "响应大小"
 
+#, fuzzy
 msgid "Restore default values"
-msgstr ""
+msgstr "恢复默认值"
 
 msgid "Restore filter"
 msgstr "还原筛选条件"
@@ -15739,9 +16037,9 @@ msgstr "恢复此版本"
 msgid "Restore this version?"
 msgstr "恢复此版本？"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Restored %s"
-msgstr ""
+msgstr "已恢复 %s"
 
 #, python-format
 msgid ""
@@ -15752,8 +16050,9 @@ msgid_plural ""
 "so they were left out."
 msgstr[0] ""
 
+#, fuzzy
 msgid "Restored an earlier version"
-msgstr ""
+msgstr "已恢复较早版本"
 
 #, python-format
 msgid "Restored to '%s' version"
@@ -15766,9 +16065,9 @@ msgstr "已恢复到版本 %s"
 msgid "Restored version"
 msgstr "已恢复的版本"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Restored version %s"
-msgstr ""
+msgstr "已恢复版本 %s"
 
 #, python-format
 msgid "Restored version · %s"
@@ -15814,8 +16113,9 @@ msgstr "未配置异步查询所需的结果后端。"
 msgid "Resume auto-refresh"
 msgstr "恢复自动刷新"
 
+#, fuzzy
 msgid "Resume editing"
-msgstr ""
+msgstr "继续编辑"
 
 msgid "Retry"
 msgstr "重试"
@@ -15823,8 +16123,9 @@ msgstr "重试"
 msgid "Retry fetching results"
 msgstr "重试获取结果"
 
+#, fuzzy
 msgid "Retry filter"
-msgstr ""
+msgstr "重试筛选"
 
 msgid ""
 "Retry generation failures before delivery starts. Alerts re-check their "
@@ -15840,8 +16141,9 @@ msgstr "返回 Superset"
 msgid "Return to specific datetime."
 msgstr "返回指定的日期时间。"
 
+#, fuzzy
 msgid "Returned rows"
-msgstr ""
+msgstr "返回行数"
 
 #, python-format
 msgid "Reused by 1 other submission"
@@ -15985,8 +16287,9 @@ msgstr "作为列名的标题行（0 是数据的第一行）。"
 msgid "Row height"
 msgstr "行高"
 
+#, fuzzy
 msgid "Row label max width (px)"
-msgstr ""
+msgstr "行标签最大宽度 (px)"
 
 msgid "Row limit"
 msgstr "行限制"
@@ -16019,8 +16322,13 @@ msgstr "每页行数，0 表示没有分页"
 msgid "Rows per page. Viewers can change it under the table."
 msgstr ""
 
+#, fuzzy
+msgid "Rows scanned"
+msgstr "已扫描的行数"
+
+#, fuzzy
 msgid "Rows shown per parent"
-msgstr ""
+msgstr "每个父级显示的行数"
 
 msgid "Rows subtotal position"
 msgstr "行小计的位置"
@@ -16082,8 +16390,9 @@ msgstr "在新选项卡中运行查询"
 msgid "Run selection"
 msgstr "运行选定的查询"
 
+#, fuzzy
 msgid "Run the chart to load series"
-msgstr ""
+msgstr "运行图表以加载系列"
 
 msgid "Running"
 msgstr "正在执行"
@@ -16100,8 +16409,9 @@ msgid ""
 "result location or uses managed query results."
 msgstr ""
 
+#, fuzzy
 msgid "S3 query results location"
-msgstr ""
+msgstr "S3 查询结果位置"
 
 msgid "SAT"
 msgstr "星期六"
@@ -16112,11 +16422,12 @@ msgstr "九月"
 msgid "SQL"
 msgstr "SQL"
 
+#, fuzzy
 msgid "SQL Editor"
-msgstr ""
+msgstr "SQL 编辑器"
 
 msgid "SQL Lab"
-msgstr "SQL 实验室"
+msgstr "SQL Lab"
 
 msgid ""
 "SQL Lab cannot authorise a script that changes the schema used to resolve"
@@ -16267,7 +16578,7 @@ msgid "Save"
 msgstr "保存"
 
 msgid "Save & Explore"
-msgstr "保存和浏览"
+msgstr "保存并探索"
 
 msgid "Save & go to dashboard"
 msgstr "保存并转到看板"
@@ -16322,8 +16633,9 @@ msgstr "保存看板"
 msgid "Save dataset"
 msgstr "保存数据集"
 
+#, fuzzy
 msgid "Save fields"
-msgstr ""
+msgstr "保存字段"
 
 msgid "Save for this session"
 msgstr "保存此会话"
@@ -16378,13 +16690,13 @@ msgid "Saved queries"
 msgstr "已保存查询"
 
 msgid "Saved queries could not be deleted."
-msgstr "保存的查询无法被删除"
+msgstr "已保存查询无法被删除"
 
 msgid "Saved query not found."
-msgstr "保存的查询未找到"
+msgstr "已保存查询未找到"
 
 msgid "Saved query parameters are invalid."
-msgstr "保存的查询参数无效"
+msgstr "已保存查询参数无效"
 
 msgid ""
 "Saved semantic selections use a different identity format. Reset the "
@@ -16406,8 +16718,9 @@ msgstr ""
 msgid "Saved when you apply, separately from the dashboard."
 msgstr ""
 
+#, fuzzy
 msgid "Saving your changes…"
-msgstr ""
+msgstr "正在保存更改…"
 
 msgid "Saving..."
 msgstr "保存中..."
@@ -16439,7 +16752,7 @@ msgid "Schedule"
 msgstr "调度"
 
 msgid "Schedule a new email report"
-msgstr "安排新的电子邮件报告"
+msgstr "安排新的电子邮件报表"
 
 msgid "Schedule query"
 msgstr "计划查询"
@@ -16567,8 +16880,9 @@ msgstr "搜索列..."
 msgid "Search editors"
 msgstr "搜索编辑器"
 
+#, fuzzy
 msgid "Search groups"
-msgstr ""
+msgstr "搜索分组"
 
 msgid "Search in filters"
 msgstr "在筛选器中搜索"
@@ -16576,14 +16890,16 @@ msgstr "在筛选器中搜索"
 msgid "Search metrics by key or label"
 msgstr "按键或标签搜索指标"
 
+#, fuzzy
 msgid "Search rules"
-msgstr ""
+msgstr "搜索规则"
 
 msgid "Search tags"
 msgstr "搜索标签"
 
+#, fuzzy
 msgid "Search users"
-msgstr ""
+msgstr "搜索用户"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fa, fi, fr, it, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn,
@@ -16613,11 +16929,13 @@ msgstr ""
 msgid "Second"
 msgstr "秒"
 
+#, fuzzy
 msgid "Second column"
-msgstr ""
+msgstr "第二列"
 
+#, fuzzy
 msgid "Second operator"
-msgstr ""
+msgstr "第二个运算符"
 
 msgid "Secondary"
 msgstr "次要"
@@ -16629,8 +16947,9 @@ msgstr "次要指标"
 msgid "Secondary currency format"
 msgstr "次级货币格式"
 
+#, fuzzy
 msgid "Secondary text"
-msgstr ""
+msgstr "次要文本"
 
 #, fuzzy
 msgid "Secondary y-axis Bounds"
@@ -16725,8 +17044,9 @@ msgstr "选择列"
 msgid "Select a dashboard"
 msgstr "选择看板"
 
+#, fuzzy
 msgid "Select a data connection"
-msgstr ""
+msgstr "选择数据连接"
 
 msgid "Select a database"
 msgstr "选择数据库"
@@ -16770,10 +17090,9 @@ msgid ""
 "column or write custom SQL to create a metric."
 msgstr "选择一个要展示的指标。您可以使用聚合函数对列进行操作，或编写自定义SQL来创建一个指标。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
 # lv, ro, ru, sk, sr, sr_Latn, tr, uk]
 msgid "Select a predefined CSS template to apply to your dashboard"
-msgstr "选择一个预定义的CSS模板应用到你的看板"
+msgstr "选择一个预定义的CSS模板应用到您的看板"
 
 msgid "Select a schema"
 msgstr "选择一个模式"
@@ -16810,8 +17129,9 @@ msgstr "为可视化选择一个时间粒度。粒度是图表中单个点所代
 msgid "Select a time range within this dashboard's limits."
 msgstr ""
 
+#, fuzzy
 msgid "Select a unit."
-msgstr ""
+msgstr "请选择单位。"
 
 msgid "Select a visualization type"
 msgstr "选择一个可视化类型"
@@ -16922,8 +17242,9 @@ msgstr "选择用于 Top N 的维度"
 msgid "Select dimension values"
 msgstr "选择维度值"
 
+#, fuzzy
 msgid "Select each table only once."
-msgstr ""
+msgstr "每个表只能选择一次。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fa, fi, fr, it, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn,
@@ -16935,8 +17256,9 @@ msgstr "选择编辑器"
 msgid "Select file"
 msgstr "选择文件"
 
+#, fuzzy
 msgid "Select files"
-msgstr ""
+msgstr "选择文件"
 
 msgid "Select filter"
 msgstr "选择筛选器"
@@ -16966,8 +17288,9 @@ msgstr "按您想要的堆叠顺序选择图层。第一个选中的图层将显
 msgid "Select layers to hide"
 msgstr "选择要隐藏的图层"
 
+#, fuzzy
 msgid "Select multiple tables"
-msgstr ""
+msgstr "选择多个表"
 
 msgid "Select object name"
 msgstr "选择对象名称"
@@ -17034,8 +17357,9 @@ msgstr "选择方案"
 msgid "Select semantic views"
 msgstr "选择语义视图"
 
+#, fuzzy
 msgid "Select series"
-msgstr ""
+msgstr "选择系列"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -17053,9 +17377,9 @@ msgstr "选择主题"
 msgid "Select tab"
 msgstr "选择标签页"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Select table %s.%s"
-msgstr ""
+msgstr "选择表 %s.%s"
 
 #, fuzzy
 msgid "Select table or type to search tables"
@@ -17164,8 +17488,9 @@ msgstr "已选择"
 msgid "Selected automatically (only option)"
 msgstr ""
 
+#, fuzzy
 msgid "Selected table or view"
-msgstr ""
+msgstr "已选择的表或视图"
 
 msgid "Selecting a database is required"
 msgstr "必须选择一个数据库"
@@ -17194,14 +17519,16 @@ msgstr "语义视图"
 msgid "Semantic cache"
 msgstr "语义缓存"
 
+#, fuzzy
 msgid "Semantic colors"
-msgstr ""
+msgstr "语义颜色"
 
 msgid "Semantic layer"
 msgstr "语义层"
 
+#, fuzzy
 msgid "Semantic layer connected"
-msgstr ""
+msgstr "语义层已连接"
 
 msgid "Semantic layer could not be created."
 msgstr "无法创建语义层。"
@@ -17230,8 +17557,9 @@ msgstr "语义层类型"
 msgid "Semantic layer updated"
 msgstr "语义层已更新"
 
+#, fuzzy
 msgid "Semantic layers"
-msgstr ""
+msgstr "语义层"
 
 #, python-format
 msgid ""
@@ -17242,8 +17570,9 @@ msgid_plural ""
 "deleted."
 msgstr[0] "语义数据源被 %(count)s 个依赖资源使用，无法删除。"
 
+#, fuzzy
 msgid "Semantic view"
-msgstr ""
+msgstr "语义视图"
 
 msgid "Semantic view could not be created."
 msgstr "无法创建语义视图。"
@@ -17266,8 +17595,9 @@ msgstr ""
 msgid "Semantic view fields could not be updated. Please try again."
 msgstr ""
 
+#, fuzzy
 msgid "Semantic view fields updated"
-msgstr ""
+msgstr "语义视图字段已更新"
 
 msgid "Semantic view parameters are invalid."
 msgstr "语义视图参数无效。"
@@ -17292,8 +17622,9 @@ msgstr "语义视图"
 msgid "Semantic views cannot enforce guest row-level security rules."
 msgstr "语义视图无法执行访客的行级安全规则。"
 
+#, fuzzy
 msgid "Semantic views in this layer"
-msgstr ""
+msgstr "此层中的语义视图"
 
 msgid "Send Failed Reports"
 msgstr "发送失败的报表"
@@ -17459,7 +17790,7 @@ msgid ""
 msgstr "设置此看板的自动刷新频率。看板将按指定间隔重新加载数据。"
 
 msgid "Set up an email report"
-msgstr "设置邮件报告"
+msgstr "设置邮件报表"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fa, fr, ja, lv, mi, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
@@ -17497,8 +17828,9 @@ msgstr "形状"
 msgid "Share"
 msgstr "分享"
 
+#, fuzzy
 msgid "Share canvas"
-msgstr ""
+msgstr "分享画布"
 
 msgid "Share chart by email"
 msgstr "通过电子邮件分享图表"
@@ -17644,8 +17976,9 @@ msgstr "显示全部"
 msgid "Show all columns"
 msgstr "显示所有列"
 
+#, fuzzy
 msgid "Show axis labels"
-msgstr ""
+msgstr "显示轴标签"
 
 msgid "Show axis line ticks"
 msgstr "显示轴线刻度"
@@ -17673,8 +18006,9 @@ msgstr "显示列汇总"
 msgid "Show columns subtotal"
 msgstr "显示列小计"
 
+#, fuzzy
 msgid "Show control buttons in legend"
-msgstr ""
+msgstr "在图例中显示控制按钮"
 
 #, fuzzy
 msgid "Show empty columns"
@@ -17697,8 +18031,9 @@ msgstr "显示数据的层次关系，值由面积表示，展示其在整体中
 msgid "Show info tooltip"
 msgstr "显示信息提示"
 
+#, fuzzy
 msgid "Show inner box"
-msgstr ""
+msgstr "显示内部箱体"
 
 msgid "Show label"
 msgstr "显示标签"
@@ -17774,8 +18109,9 @@ msgstr "显示分割线"
 msgid "Show summary"
 msgstr "显示摘要"
 
+#, fuzzy
 msgid "Show the IP addresses to allow"
-msgstr ""
+msgstr "显示允许的 IP 地址"
 
 msgid "Show the main ticks on axes."
 msgstr "显示坐标轴上的主刻度。"
@@ -17783,8 +18119,9 @@ msgstr "显示坐标轴上的主刻度。"
 msgid "Show the numbers along the value axis."
 msgstr "显示数值轴上的数字。"
 
+#, fuzzy
 msgid "Show the saved canvas"
-msgstr ""
+msgstr "显示已保存的画布"
 
 #, fuzzy
 msgid "Show total"
@@ -17811,7 +18148,7 @@ msgid ""
 "Showcases a single metric front-and-center. Big number is best used to "
 "call attention to a KPI or the one thing you want your audience to focus "
 "on."
-msgstr "将一个指标置于最显眼的位置。大数字最适合用来吸引注意力，突出KPI或者你希望观众关注的一个重点内容。"
+msgstr "将一个指标置于最显眼的位置。大数字最适合用来吸引注意力，突出KPI或者您希望观众关注的一个重点内容。"
 
 msgid ""
 "Showcases a single number accompanied by a simple line chart, to call "
@@ -17833,7 +18170,7 @@ msgstr "使用弦的厚度显示类别之间的流或链接。每一侧的值和
 msgid ""
 "Showcases the progress of a single metric against a given target. The "
 "higher the fill, the closer the metric is to the target."
-msgstr "显示单个指标相对于给定目标的进度。填充越高，度量越接近目标"
+msgstr "显示单个指标相对于给定目标的进度。填充越高，指标越接近目标"
 
 #, python-format
 msgid "Showing %s of %s items"
@@ -17891,10 +18228,10 @@ msgid "Size of marker. Also applies to forecast observations."
 msgstr "标记的大小。也适用于预测观察。"
 
 msgid "Size of the dot representing the largest value of the dot size metric."
-msgstr "表示点大小度量最大值的点的大小。"
+msgstr "表示点大小指标最大值的点的大小。"
 
 msgid "Size of the dot representing the smallest value of the dot size metric."
-msgstr "表示点大小度量最小值的点的大小。"
+msgstr "表示点大小指标最小值的点的大小。"
 
 #, fuzzy
 msgid "Skip blank lines rather than interpreting them as Not A Number values"
@@ -17911,11 +18248,13 @@ msgstr "需要跳过行数"
 msgid "Skip spaces after delimiter"
 msgstr "在分隔符之后跳过空格。"
 
+#, fuzzy
 msgid "Skip to main content"
-msgstr ""
+msgstr "跳转到主要内容"
 
+#, fuzzy
 msgid "Skipped"
-msgstr ""
+msgstr "已跳过"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
 # ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -18026,8 +18365,9 @@ msgid ""
 "reapply them."
 msgstr "您打开此数据集后，其他用户或您的另一个浏览器标签页保存了该数据集。继续保存会覆盖那些更改，因此本次保存已取消。请复制您的修改，关闭此对话框，然后重新打开数据集并重新应用修改。"
 
+#, fuzzy
 msgid "Something went wrong"
-msgstr ""
+msgstr "出错了"
 
 msgid ""
 "Something went wrong loading the dashboard. Check the dev console for "
@@ -18209,8 +18549,9 @@ msgstr "源 SQL"
 msgid "Source category"
 msgstr "源分类"
 
+#, fuzzy
 msgid "Source layer"
-msgstr ""
+msgstr "源图层"
 
 msgid "Source location"
 msgstr "源位置"
@@ -18225,8 +18566,9 @@ msgstr "迷你趋势图"
 msgid "Spatial"
 msgstr "空间"
 
+#, fuzzy
 msgid "Spatial Index"
-msgstr ""
+msgstr "空间索引"
 
 msgid "Specific Date/Time"
 msgstr "具体日期/时间"
@@ -18352,11 +18694,13 @@ msgid ""
 "data."
 msgstr "从零开始Y轴。取消选中以从数据中的最小值开始Y轴 "
 
+#, fuzzy
 msgid "Start-to-end duration."
-msgstr ""
+msgstr "起止时长。"
 
+#, fuzzy
 msgid "Start-up cost"
-msgstr ""
+msgstr "启动成本"
 
 msgid "Started"
 msgstr "已开始"
@@ -18376,8 +18720,9 @@ msgstr "状态"
 msgid "Statistical"
 msgstr "统计"
 
+#, fuzzy
 msgid "Stats"
-msgstr ""
+msgstr "统计"
 
 msgid "Status"
 msgstr "状态"
@@ -18423,8 +18768,9 @@ msgstr "停止运行 (Ctrl + e)"
 msgid "Stop running (Ctrl + x)"
 msgstr "停止运行 (Ctrl + x)"
 
+#, fuzzy
 msgid "Stopped"
-msgstr ""
+msgstr "已停止"
 
 msgid "Stopped an unsafe database connection"
 msgstr "已停止不安全的数据库连接"
@@ -18618,8 +18964,9 @@ msgid ""
 "one."
 msgstr ""
 
+#, fuzzy
 msgid "Supported grains"
-msgstr ""
+msgstr "支持的粒度"
 
 #, python-format
 msgid "Swap %s"
@@ -18743,8 +19090,9 @@ msgstr "选项卡名字"
 msgid "Tab schema is invalid, caused by: %(error)s"
 msgstr "Tab 模式无效，原因：%(error)s"
 
+#, fuzzy
 msgid "Tab settings"
-msgstr ""
+msgstr "标签页设置"
 
 msgid "Tab title"
 msgstr "选项卡标题"
@@ -18778,6 +19126,15 @@ msgstr "表已存在。您可以将“如果表已存在”的策略更改为追
 msgid "Table cache timeout"
 msgstr "数据库表缓存超时"
 
+#, fuzzy, python-brace-format
+msgid ""
+"Table chart only. Show cells as links that open in a new tab. {value} is "
+"replaced with the cell value, for example "
+"https://example.com/items/{value}. Exports keep the plain value."
+msgstr ""
+"仅适用于表格图表。将单元格显示为在新标签页中打开的链接。{value} 会被替换为单元格的值，例如 "
+"https://example.com/items/{value}。导出时保留原始值。"
+
 #, fuzzy
 msgid "Table columns"
 msgstr "表的列"
@@ -18796,8 +19153,9 @@ msgstr "表名未定义"
 msgid "Table or View \"%(table)s\" does not exist."
 msgstr "表或视图 '%(table)s' 不存在"
 
+#, fuzzy
 msgid "Table or view"
-msgstr ""
+msgstr "表或视图"
 
 msgid "Table side"
 msgstr "表格一侧"
@@ -18857,9 +19215,10 @@ msgstr "标签参数无效。"
 msgid "Tag updated"
 msgstr "标签已更新"
 
-#, python-format
-msgid "Tagged %s %ss"
-msgstr "已标记 %s %ss"
+#. i18n: %s is a count with a type, such as "2 charts"
+#, fuzzy, python-format
+msgid "Tagged %s"
+msgstr "已标记 %s"
 
 #, fuzzy
 msgid "Tagged Object could not be deleted."
@@ -18878,8 +19237,9 @@ msgstr "目标颜色"
 msgid "Target category"
 msgstr "目标类别"
 
+#, fuzzy
 msgid "Target from metric"
-msgstr ""
+msgstr "指标目标值"
 
 msgid "Target value"
 msgstr "目标值"
@@ -18932,8 +19292,9 @@ msgstr ""
 msgid "Teams deployment is not configured"
 msgstr ""
 
+#, fuzzy
 msgid "Teams destination"
-msgstr ""
+msgstr "Teams 目标"
 
 msgid "Teams destination is not approved"
 msgstr ""
@@ -19012,6 +19373,10 @@ msgstr "文本 / Markdown"
 
 msgid "Text align"
 msgstr "文本对齐"
+
+#, fuzzy
+msgid "Text displayed between the primary and secondary metrics"
+msgstr "显示在主指标和次指标之间的文本"
 
 msgid "Text embedded in email"
 msgstr "邮件中嵌入的文本"
@@ -19246,11 +19611,36 @@ msgstr ""
 msgid "The canvas changed too much since your revision; reload it."
 msgstr ""
 
+#, fuzzy
+msgid "The canvas could not be created."
+msgstr "无法创建画布。"
+
+#, fuzzy
+msgid "The canvas is ready. Everything on the dashboard was carried over."
+msgstr "画布已就绪。看板上的所有内容均已迁移。"
+
+#, fuzzy
+msgid ""
+"The canvas is ready. These parts of the dashboard have no canvas "
+"equivalent and were left out:"
+msgstr "画布已就绪。看板中的以下部分没有对应的画布元素，已省略："
+
 msgid ""
 "The canvas was replaced since this draft started, so all your changes "
 "were reapplied to it without checking what they overwrite. Review them, "
 "then save."
 msgstr ""
+
+#, fuzzy
+msgid ""
+"The canvas was saved after its history loaded, so the restore was "
+"cancelled to keep that save. Reload the history and choose the version to"
+" restore again."
+msgstr "历史记录加载完成后画布又被保存，因此已取消还原以保留该次保存。请重新加载历史记录，并再次选择要还原的版本。"
+
+#, fuzzy, python-format
+msgid "The canvas could not be renamed: %s"
+msgstr "无法重命名画布：%s"
 
 #, python-format
 msgid "The canvas will be restored to %s."
@@ -19283,8 +19673,9 @@ msgstr ""
 msgid "The changes needed changed since you reviewed them. Review the new list."
 msgstr ""
 
+#, fuzzy
 msgid "The chart could not be loaded."
-msgstr ""
+msgstr "无法加载图表。"
 
 msgid ""
 "The chart data is too large to download. Please try reducing the date "
@@ -19296,11 +19687,10 @@ msgstr "图表数据过大，无法下载。请尝试缩小日期范围、限制
 msgid "The chart is still loading. Please wait a moment and try again."
 msgstr "图表仍在加载中。请稍候片刻再试。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
 msgid ""
 "The chart this report targets was deleted. Restore the chart, or update "
 "the report to point at an active chart."
-msgstr "此报告所针对的图表已被删除。请恢复该图表，或将报告更新为指向有效的图表。"
+msgstr "此报表所针对的图表已被删除。请恢复该图表，或将报表更新为指向有效的图表。"
 
 msgid ""
 "The chart was changed by another user or browser tab after you opened it."
@@ -19320,7 +19710,7 @@ msgid ""
 " relative proportion is important, consider using a bar or other chart "
 "type instead."
 msgstr ""
-"经典图表。非常适合展示每位投资者获得公司的多少份额、关注你博客的人群特征，或预算中用于军工复合体的比例。\n"
+"经典图表。非常适合展示每位投资者获得公司的多少份额、关注您博客的人群特征，或预算中用于军工复合体的比例。\n"
 "\n"
 "        饼图可能难以精确解读。如果相对比例的清晰度很重要，请考虑改用柱状图或其他图表类型。"
 
@@ -19437,11 +19827,16 @@ msgstr "该看板已成功保存。"
 msgid "The dashboard layout (position_json) is not a JSON object"
 msgstr ""
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
+#, fuzzy
+msgid ""
+"The dashboard tab this report was sending no longer exists. Select a tab "
+"before saving, or the report will send the whole dashboard."
+msgstr "此报表要发送的看板标签页已不存在。请在保存前选择标签页，否则报表将发送整个看板。"
+
 msgid ""
 "The dashboard this report targets was deleted. Restore the dashboard, or "
 "update the report to point at an active dashboard."
-msgstr "此报告所针对的看板已被删除。请恢复该看板，或将报告更新为指向一个有效的看板。"
+msgstr "此报表所针对的看板已被删除。请恢复该看板，或将报表更新为指向一个有效的看板。"
 
 #, python-format
 msgid ""
@@ -19538,17 +19933,15 @@ msgstr ""
 msgid "The dataset associated with this chart no longer exists"
 msgstr "与此图表关联的数据集已不存在。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
 # uk]
 msgid "The dataset column/metric that returns the values on your chart's x-axis."
-msgstr "返回图表x轴数值的数据集列/度量。"
+msgstr "返回图表x轴数值的数据集列/指标。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
 # uk]
 msgid "The dataset column/metric that returns the values on your chart's y-axis."
-msgstr "返回图表y轴数值的数据集列/度量。"
+msgstr "返回图表y轴数值的数据集列/指标。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
 # ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -19589,6 +19982,16 @@ msgid ""
 "The dataset was changed by another user or browser tab after you opened "
 "it. Reopen it to pick up the latest version, then reapply your changes."
 msgstr "您打开此数据集后，其他用户或浏览器标签页修改了该数据集。请重新打开以获取最新版本，然后重新应用您的更改。"
+
+#, fuzzy, python-format
+msgid ""
+"The dataset was saved, but its columns could not be refreshed from its "
+"SQL: %(error)s"
+msgstr "数据集已保存，但无法根据其 SQL 刷新列：%(error)s"
+
+#, fuzzy
+msgid "The dataset was saved, but its columns could not be refreshed."
+msgstr "数据集已保存，但无法刷新其列。"
 
 msgid "The datasource couldn't be loaded"
 msgstr "这个数据源无法被加载"
@@ -19711,7 +20114,7 @@ msgstr "以下图表已被跳过，因为运行前无法确定其数据量。请
 msgid ""
 "The following charts were omitted because they have no saved query "
 "context. To include them, open each chart in Explore and re-save."
-msgstr "以下图表因没有已保存的查询上下文而被省略。要包含它们，请在 Explore 中打开每个图表并重新保存。"
+msgstr "以下图表因没有已保存查询上下文而被省略。要包含它们，请在探索中打开每个图表并重新保存。"
 
 #, python-format
 msgid ""
@@ -19831,7 +20234,7 @@ msgid ""
 msgstr "每组的最大细分数；较低的值首先被删除"
 
 msgid "The maximum value of metrics. It is an optional configuration"
-msgstr "度量的最大值。这是一个可选配置"
+msgstr "指标的最大值。这是一个可选配置"
 
 msgid ""
 "The metadata_cache_timeout must be a mapping from string keys to non-"
@@ -19867,7 +20270,7 @@ msgstr ""
 msgid ""
 "The minimum value of metrics. It is an optional configuration. If not "
 "set, it will be the minimum value of the data"
-msgstr "度量的最小值。这是一个可选配置。如果未设置，则为数据的最小值"
+msgstr "指标的最小值。这是一个可选配置。如果未设置，则为数据的最小值"
 
 msgid "The name of the geometry column"
 msgstr "几何列的名称"
@@ -20099,7 +20502,7 @@ msgstr "与结果关联的查询已删除。"
 msgid ""
 "The query associated with these results could not be found. You need to "
 "re-run the original query."
-msgstr "找不到与这些结果相关联的查询。你需要重新运行查询"
+msgstr "找不到与这些结果相关联的查询。您需要重新运行查询"
 
 msgid "The query contains no executable statements."
 msgstr ""
@@ -20169,7 +20572,7 @@ msgid ""
 msgstr "点要素的半径，单位如下所示。最终渲染大小为此值乘以点半径比例。"
 
 msgid "The report has been created"
-msgstr "报告已创建"
+msgstr "报表已创建"
 
 #, python-format
 msgid ""
@@ -20178,7 +20581,7 @@ msgid ""
 msgstr "报表以 %(username)s 的身份运行，该用户无法访问其%(kind)s：%(reason)s"
 
 msgid "The report will be sent to your email at"
-msgstr "报告将发送到您的电子邮件"
+msgstr "报表将发送到您的电子邮件"
 
 msgid "The restored time range limits are invalid."
 msgstr ""
@@ -20339,9 +20742,9 @@ msgstr "方形单元格的大小，以像素为单位"
 msgid "The slope to compute all sizes from. \"LINEAR\" only"
 msgstr "计算所有尺寸的斜率。仅限\"LINEAR\""
 
-#, python-format
+#, fuzzy, python-format
 msgid "The stored %s expired on %s."
-msgstr ""
+msgstr "存储的 %s 已于 %s 过期。"
 
 #, python-format
 msgid "The stored %s expires in %s day (%s)."
@@ -20474,13 +20877,13 @@ msgstr "每个块的时间单位。应比 domain_granularity 更小。应大于�
 msgid "The time unit used for the grouping of blocks"
 msgstr "用于块分组的时间单位"
 
-#, python-format
+#, fuzzy, python-format
 msgid "The token expired on %s."
-msgstr ""
+msgstr "该令牌已于 %s 过期。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "The token expires on %s."
-msgstr ""
+msgstr "该令牌将于 %s 过期。"
 
 msgid ""
 "The transform answered with a value the driver and the database do not "
@@ -20665,6 +21068,10 @@ msgstr "%(mapped)s 上的值转换未同步应用筛选条件，因此查询将�
 msgid "The values overlap other breakpoint values"
 msgstr "这些值与其他断点值重叠"
 
+#, fuzzy
+msgid "The version list could not be reloaded, so Restore is unavailable."
+msgstr "无法重新加载版本列表，因此“恢复”不可用。"
+
 msgid "The version of the service"
 msgstr "服务的版本"
 
@@ -20690,8 +21097,9 @@ msgid ""
 "to revision %(revision)s."
 msgstr ""
 
+#, fuzzy
 msgid "The widget's query failed"
-msgstr ""
+msgstr "组件的查询失败"
 
 #, fuzzy
 msgid "The width of the Isoline in pixels"
@@ -20728,8 +21136,9 @@ msgstr "无法创建主题。"
 msgid "Theme could not be updated."
 msgstr "无法更新主题。"
 
+#, fuzzy
 msgid "Theme does not exist"
-msgstr ""
+msgstr "主题不存在"
 
 msgid "Theme imported"
 msgstr "主题已导入"
@@ -20747,11 +21156,11 @@ msgid "Themes could not be deleted."
 msgstr "无法删除主题。"
 
 msgid "There are associated alerts or reports"
-msgstr "存在关联的告警或报告"
+msgstr "存在关联的告警或报表"
 
 #, python-format
 msgid "There are associated alerts or reports: %(report_names)s"
-msgstr "存在关联的告警或报告：%(report_names)s"
+msgstr "存在关联的告警或报表：%(report_names)s"
 
 #, fuzzy
 msgid "There are no charts added to this dashboard"
@@ -21027,7 +21436,7 @@ msgstr "获取您最近的活动时出错：%s"
 
 #, python-format
 msgid "There was an issue fetching your saved queries: %s"
-msgstr "获取已保存的查询时出现问题：%s"
+msgstr "获取已保存查询时出现问题：%s"
 
 #, python-format
 msgid "There was an issue loading access for %s: %s"
@@ -21179,7 +21588,7 @@ msgid "This action will permanently delete the role."
 msgstr "此操作将永久删除该角色。"
 
 msgid "This action will permanently delete the saved query."
-msgstr "此操作将永久删除保存的查询。"
+msgstr "此操作将永久删除已保存查询。"
 
 msgid "This action will permanently delete the template."
 msgstr "此操作将永久删除模板。"
@@ -21245,8 +21654,9 @@ msgid ""
 "up for embedded dashboards. Please contact the dashboard's owner."
 msgstr ""
 
+#, fuzzy
 msgid "This chart couldn't be drawn."
-msgstr ""
+msgstr "无法绘制此图表。"
 
 msgid "This chart has been moved to a different filter scope."
 msgstr "此图表已移至其他筛选器范围内。"
@@ -21606,6 +22016,10 @@ msgid "This filter needs a value before the changes can be applied: %s"
 msgid_plural "These filters need a value before the changes can be applied: %s"
 msgstr[0] ""
 
+#, fuzzy
+msgid "This filter's semantic view changed; an editor has to update the filter."
+msgstr "此筛选器的语义视图已更改，需要编辑者更新该筛选器。"
+
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
 # lv, ru, sk, sr, sr_Latn, tr, uk]
 #, fuzzy
@@ -21827,6 +22241,12 @@ msgid ""
 "Request fewer rows, add filters, or go back to an earlier page."
 msgstr ""
 
+#, fuzzy, python-format
+msgid ""
+"This report refers to %(missing)s, which no longer exists on the "
+"dashboard. Update the report to refer to active filters."
+msgstr "此报表引用了 %(missing)s，但该对象在看板上已不存在。请更新报表，使其引用有效的筛选器。"
+
 #, python-format
 msgid ""
 "This report runs as %(username)s, who cannot access this %(kind)s. Choose"
@@ -22047,11 +22467,13 @@ msgid "This was triggered by:"
 msgid_plural "This may be triggered by:"
 msgstr[0] "这是由以下因素引发的："
 
+#, fuzzy
 msgid "This widget is unavailable"
-msgstr ""
+msgstr "此组件不可用"
 
+#, fuzzy
 msgid "This widget names no chart."
-msgstr ""
+msgstr "此组件未指定图表。"
 
 msgid "This widget's data couldn't be loaded."
 msgstr ""
@@ -22105,11 +22527,13 @@ msgstr "缩略图"
 msgid "Thursday"
 msgstr "星期四"
 
+#, fuzzy
 msgid "Tidy up layout"
-msgstr ""
+msgstr "整理布局"
 
+#, fuzzy
 msgid "Tile URL"
-msgstr ""
+msgstr "瓦片 URL"
 
 msgid ""
 "Tile properties to list in the tooltip, in this order. To place them "
@@ -22119,17 +22543,20 @@ msgstr ""
 msgid "Tile property whose values decide each feature's color."
 msgstr ""
 
+#, fuzzy
 msgid "Tile source"
-msgstr ""
+msgstr "瓦片源"
 
+#, fuzzy
 msgid "TileJSON URL"
-msgstr ""
+msgstr "TileJSON URL"
 
 msgid "Time"
 msgstr "时间"
 
+#, fuzzy
 msgid "Time (UTC)"
-msgstr ""
+msgstr "时间 (UTC)"
 
 msgid "Time Column"
 msgstr "时间列"
@@ -22282,12 +22709,13 @@ msgstr ""
 msgid "Time range limit \"%s\": \"%s\" → \"%s\""
 msgstr ""
 
-#, python-format
+#, fuzzy, python-format
 msgid "Time range limit: %(limits)s."
-msgstr ""
+msgstr "时间范围限制：%(limits)s。"
 
+#, fuzzy
 msgid "Time range limits"
-msgstr ""
+msgstr "时间范围限制"
 
 msgid ""
 "Time range limits are on. Save the filter to load its values here, or set"
@@ -22313,8 +22741,9 @@ msgstr ""
 msgid "Time range limits must be an object"
 msgstr ""
 
+#, fuzzy
 msgid "Time range not allowed"
-msgstr ""
+msgstr "不允许的时间范围"
 
 msgid ""
 "Time range of the time filters Explore adds for this dataset, such as on "
@@ -22376,9 +22805,9 @@ msgstr "已配置超时（%s 秒），但未定义中止处理程序。任务将
 msgid "Timeout error"
 msgstr "超时错误"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Times in %(timezone)s."
-msgstr ""
+msgstr "时间采用 %(timezone)s 时区。"
 
 msgid "Timestamp format"
 msgstr "时间戳格式"
@@ -22407,8 +22836,9 @@ msgstr "标题是必填项"
 msgid "Title or Slug"
 msgstr "标题或者Slug"
 
+#, fuzzy
 msgid "Title template"
-msgstr ""
+msgstr "标题模板"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -22431,8 +22861,9 @@ msgid "To request access, reach out to the chart owner: %s."
 msgid_plural "To request access, reach out to the chart owners: %s."
 msgstr[0] "如需申请访问权限，请联系图表所有者：%s。"
 
+#, fuzzy
 msgid "Today"
-msgstr ""
+msgstr "今天"
 
 msgid "Toggle to show/hide the All, Invert, and Highlight buttons in the legend."
 msgstr ""
@@ -22445,8 +22876,9 @@ msgstr "令牌请求URI"
 msgid "Tokens expired or expiring soon"
 msgstr ""
 
+#, fuzzy
 msgid "Too many custom time presets"
-msgstr ""
+msgstr "自定义时间预设过多"
 
 msgid "Too many preview requests for this dataset. Wait a moment and try again."
 msgstr "此数据集的预览请求过多，请稍后重试。"
@@ -22474,11 +22906,13 @@ msgid ""
 "allowed."
 msgstr "单次请求中的视图过多：提供了 %(count)s 个，最多允许 %(limit)s 个。"
 
+#, fuzzy
 msgid "Too short"
-msgstr ""
+msgstr "过短"
 
+#, fuzzy
 msgid "Too short to show safely"
-msgstr ""
+msgstr "过短，无法安全显示"
 
 msgid "Tool Panel"
 msgstr "工具面板"
@@ -22500,8 +22934,9 @@ msgstr "提示内容"
 msgid "Tooltip contents"
 msgstr "提示内容"
 
+#, fuzzy
 msgid "Tooltip properties"
-msgstr ""
+msgstr "提示框属性"
 
 msgid "Tooltip sort by metric"
 msgstr "按指标排序的提示"
@@ -22546,8 +22981,9 @@ msgstr "图表覆盖的总角度，以度为单位。360°绘制一个完整的�
 msgid "Total color"
 msgstr "总颜色"
 
+#, fuzzy
 msgid "Total cost"
-msgstr ""
+msgstr "总成本"
 
 msgid "Total label"
 msgstr "总计标签"
@@ -22584,8 +23020,9 @@ msgstr "转置透视图"
 msgid "Treat values as categorical."
 msgstr "将值视为分类。"
 
+#, fuzzy
 msgid "Tree"
-msgstr ""
+msgstr "树形"
 
 msgid "Tree Chart"
 msgstr "树状图"
@@ -22596,8 +23033,9 @@ msgstr ""
 msgid "Tree layout"
 msgstr "树形布局"
 
+#, fuzzy
 msgid "Tree mode is turned off"
-msgstr ""
+msgstr "树形模式已关闭"
 
 msgid "Tree orientation"
 msgstr "树形方向"
@@ -22634,8 +23072,9 @@ msgstr ""
 msgid "True"
 msgstr "真"
 
+#, fuzzy
 msgid "Truncate"
-msgstr ""
+msgstr "截断"
 
 msgid "Truncate Axis"
 msgstr "截断坐标轴"
@@ -22785,8 +23224,9 @@ msgstr "URL 参数"
 msgid "URL Slug"
 msgstr "URL 别名"
 
+#, fuzzy
 msgid "URL name"
-msgstr ""
+msgstr "URL 名称"
 
 msgid "URL parameters"
 msgstr "URL 参数"
@@ -22864,12 +23304,11 @@ msgstr ""
 msgid "Unable to create chart without a query id."
 msgstr "无法在没有查询ID的情况下创建图表。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
 # lv, ru, sk, sr, sr_Latn, tr, uk]
 msgid ""
 "Unable to create report: User email address is required but not found. "
 "Please ensure your user profile has a valid email address."
-msgstr "无法创建报告：需要用户邮箱地址但未找到。请确保您的用户资料中包含有效的邮箱地址。"
+msgstr "无法创建报表：需要用户邮箱地址但未找到。请确保您的用户资料中包含有效的邮箱地址。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -23088,6 +23527,10 @@ msgstr "未知用户"
 msgid "Unknown value"
 msgstr "未知值"
 
+#, fuzzy
+msgid "Unnamed filter"
+msgstr "未命名筛选器"
+
 msgid "Unpin"
 msgstr "取消固定"
 
@@ -23176,8 +23619,9 @@ msgstr "未命名的数据集"
 msgid "Untitled Query"
 msgstr "未命名的查询"
 
+#, fuzzy
 msgid "Untitled canvas"
-msgstr ""
+msgstr "未命名画布"
 
 msgid "Untitled chart"
 msgstr "未命名图表"
@@ -23191,15 +23635,16 @@ msgstr "未命名数据集"
 msgid "Untitled query"
 msgstr "未命名的查询"
 
+#, fuzzy
 msgid "Untitled tab"
-msgstr ""
+msgstr "未命名标签页"
 
 msgid "Unverified"
 msgstr "未验证"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Up to %s"
-msgstr ""
+msgstr "最多 %s"
 
 msgid "Update"
 msgstr "更新"
@@ -23302,8 +23747,9 @@ msgid ""
 "based on your tooltip contents selection above."
 msgstr "使用Handlebars语法创建自定义工具提示。可用变量基于您上方选择的工具提示内容。"
 
+#, fuzzy
 msgid "Use a dynamic title"
-msgstr ""
+msgstr "使用动态标题"
 
 msgid "Use a log scale"
 msgstr "使用对数刻度"
@@ -23314,8 +23760,9 @@ msgstr "Y轴上使用对数刻度"
 msgid "Use a logarithmic scale for the Y axis"
 msgstr ""
 
+#, fuzzy
 msgid "Use a unit shorter than a day."
-msgstr ""
+msgstr "请使用短于一天的单位。"
 
 msgid "Use an encrypted connection to the database"
 msgstr "使用到数据库的加密连接"
@@ -23344,8 +23791,9 @@ msgstr "使用当前范围"
 msgid "Use date formatting even when metric value is not a timestamp"
 msgstr "即使指标值不是时间戳，也使用日期格式"
 
+#, fuzzy
 msgid "Use default"
-msgstr ""
+msgstr "使用默认值"
 
 msgid ""
 "Use each metric’s own definition for cells and summaries (the default "
@@ -23367,12 +23815,13 @@ msgstr ""
 msgid "Use gradient"
 msgstr "使用渐变"
 
+#, fuzzy
 msgid "Use instance default"
-msgstr ""
+msgstr "使用实例默认值"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Use last %(limit)s"
-msgstr ""
+msgstr "使用最近 %(limit)s"
 
 #, python-format
 msgid "Use lowercase letters, numbers and single hyphens, up to %s characters."
@@ -23387,21 +23836,21 @@ msgstr "将指标作为列或行的顶级组使用"
 msgid "Use only a single value."
 msgstr "只使用一个值"
 
+#, fuzzy
 msgid "Use scheme colors"
-msgstr ""
+msgstr "使用配色方案颜色"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Use suggested slug: %s"
-msgstr ""
+msgstr "使用建议的短链接名：%s"
 
 msgid "Use the Advanced Analytics options below"
 msgstr "使用下面的高级分析选项"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
 # uk]
 msgid "Use this section if you want a query that aggregates"
-msgstr "如果你想要一个聚合查询，请使用此部分"
+msgstr "如果您想要一个聚合查询，请使用此部分"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -23418,8 +23867,9 @@ msgstr ""
 msgid "Use whole seconds in Workers Analytics Engine timestamp filters."
 msgstr ""
 
+#, fuzzy
 msgid "Used by:"
-msgstr ""
+msgstr "使用者："
 
 msgid ""
 "Used internally to identify the plugin. Should be set to the package name"
@@ -23514,8 +23964,9 @@ msgstr "使用圆圈来可视化数据在系统不同阶段的流动。将鼠标
 msgid "Uses the first 25 values if the dimension has more."
 msgstr "如果维度包含超过25个值，则仅使用前25个。"
 
+#, fuzzy
 msgid "Using a firewall?"
-msgstr ""
+msgstr "正在使用防火墙？"
 
 msgid "Valid SQL expression"
 msgstr "有效的 SQL 表达式"
@@ -23643,8 +24094,9 @@ msgstr "值依赖于"
 msgid "Values less than this percentage will be grouped into the Other category."
 msgstr "低于此百分比的数值将被归入“其他”类别。"
 
+#, fuzzy
 msgid "Values load after you save"
-msgstr ""
+msgstr "保存后将加载值"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -23657,9 +24109,9 @@ msgstr "在其他筛选器中选择的值将影响筛选选项，仅显示相关
 msgid "Version"
 msgstr "版本"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Version %s"
-msgstr ""
+msgstr "版本 %s"
 
 msgid "Version history"
 msgstr "版本历史"
@@ -23698,14 +24150,15 @@ msgstr "查看所有图表"
 msgid "View as table"
 msgstr "以表格形式查看"
 
+#, fuzzy
 msgid "View datasets"
-msgstr ""
+msgstr "查看数据集"
 
 msgid "View in Recently Archived →"
 msgstr "在“最近归档”中查看 →"
 
 msgid "View in SQL Lab"
-msgstr "在 SQL 实验室中查看"
+msgstr "在 SQL Lab 中查看"
 
 msgid "View query"
 msgstr "查看查询语句"
@@ -23753,9 +24206,9 @@ msgid ""
 "datasource permissions."
 msgstr "查看者是指可以查看该看板的主体列表。如果未定义查看者，则所有具有相应数据源权限的用户均可访问该看板。"
 
-#, python-format
+#, fuzzy, python-format
 msgid "Viewing %s"
-msgstr ""
+msgstr "正在查看 %s"
 
 msgid "Viewport"
 msgstr "视口"
@@ -23763,11 +24216,13 @@ msgstr "视口"
 msgid "Views must be a list of objects"
 msgstr "视图必须为对象列表"
 
+#, fuzzy
 msgid "Violin"
-msgstr ""
+msgstr "小提琴图"
 
+#, fuzzy
 msgid "Violin style"
-msgstr ""
+msgstr "小提琴图样式"
 
 #, fuzzy
 msgid "Virtual"
@@ -23789,8 +24244,9 @@ msgstr "虚拟数据集查询必须是只读的"
 msgid "Virtual dataset template error: %(msg)s"
 msgstr "虚拟数据集模板错误：%(msg)s"
 
+#, fuzzy
 msgid "Visual"
-msgstr ""
+msgstr "可视化"
 
 msgid "Visual Tweaks"
 msgstr "视觉调整"
@@ -23805,7 +24261,7 @@ msgid ""
 "Visualize a parallel set of metrics across multiple groups. Each group is"
 " visualized using its own line of points and each metric is represented "
 "as an edge in the chart."
-msgstr "在多个组中可视化一组平行的度量。每个组都使用自己的点线进行可视化，每个度量在图表中表示为一条边。"
+msgstr "在多个组中可视化一组平行的指标。每个组都使用自己的点线进行可视化，每个指标在图表中表示为一条边。"
 
 msgid ""
 "Visualize a related metric across pairs of groups. Heatmaps excel at "
@@ -23841,7 +24297,7 @@ msgid ""
 "Visualizes a metric across three dimensions of data in a single chart (X "
 "axis, Y axis, and bubble size). Bubbles from the same group can be "
 "showcased using bubble color."
-msgstr "在单个图表中跨三维数据（X轴、Y轴和气泡大小）可视化度量。同一组中的气泡可以使用气泡颜色显示。"
+msgstr "在单个图表中跨三维数据（X轴、Y轴和气泡大小）可视化指标。同一组中的气泡可以使用气泡颜色显示。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -23889,8 +24345,9 @@ msgstr "WFS"
 msgid "WMS"
 msgstr "WMS"
 
+#, fuzzy
 msgid "Waiting for a valid time range"
-msgstr ""
+msgstr "正在等待有效的时间范围"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
 # sr_Latn]
@@ -23935,7 +24392,7 @@ msgstr "警告：ILIKE 查询在大型数据集上可能较慢，因为它们无
 
 #, fuzzy
 msgid "Was unable to check your query"
-msgstr "无法检查你的查询语句"
+msgstr "无法检查您的查询语句"
 
 #, fuzzy
 msgid "Waterfall Chart"
@@ -23968,7 +24425,7 @@ msgid ""
 msgstr ""
 
 msgid "We were unable to activate or deactivate this report."
-msgstr "我们无法激活或禁用该报告。"
+msgstr "我们无法激活或禁用该报表。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -24086,7 +24543,7 @@ msgid ""
 msgstr "启用后，坐标轴将显示数据最小值和最大值的标签"
 
 msgid "When enabled, users are able to visualize SQL Lab results in Explore."
-msgstr "启用后，用户可以在Explore中可视化SQL实验室结果。"
+msgstr "启用后，用户可以在探索中可视化 SQL Lab 结果。"
 
 msgid ""
 "When grouping by a column, sort the rows by the first time series column,"
@@ -24142,7 +24599,7 @@ msgid ""
 msgstr "当使用“自动补全筛选器”时，这可用于提高获取值的查询性能。使用此选项可将谓词（WHERE子句）应用于从表中选择不同值的查询。通常，这样做的目的是通过对分区或索引的时间相关字段应用相对时间筛选来限制扫描范围。"
 
 msgid "When using 'Group By' you are limited to use a single metric"
-msgstr "当使用“Group by”时，只限于使用单个度量。"
+msgstr "当使用“Group by”时，只限于使用单个指标。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -24354,17 +24811,21 @@ msgstr "异常值/离群值选项"
 msgid "Why are you downloading this data?"
 msgstr ""
 
+#, fuzzy
 msgid "Widget could not be created."
-msgstr ""
+msgstr "无法创建组件。"
 
+#, fuzzy
 msgid "Widget could not be deleted."
-msgstr ""
+msgstr "无法删除组件。"
 
+#, fuzzy
 msgid "Widget could not be updated."
-msgstr ""
+msgstr "无法更新组件。"
 
+#, fuzzy
 msgid "Widget parameters are invalid."
-msgstr ""
+msgstr "组件参数无效。"
 
 msgid ""
 "Widgets this draft changes were saved since; rebase the draft onto the "
@@ -24377,8 +24838,9 @@ msgstr ""
 msgid "Width"
 msgstr "宽度"
 
+#, fuzzy
 msgid "Width metric"
-msgstr ""
+msgstr "宽度指标"
 
 msgid "Width of the arc with the highest width metric value, in pixels."
 msgstr ""
@@ -24426,8 +24888,9 @@ msgstr "词汇云"
 msgid "Word Rotation"
 msgstr "单词旋转"
 
+#, fuzzy
 msgid "Work Group"
-msgstr ""
+msgstr "工作组"
 
 msgid "Working"
 msgstr "正在执行"
@@ -24514,8 +24977,9 @@ msgstr "Y 轴格式化"
 msgid "Y Axis Label"
 msgstr "Y 轴标签"
 
+#, fuzzy
 msgid "Y Axis Log Scale"
-msgstr ""
+msgstr "Y 轴对数刻度"
 
 msgid "Y Axis Minimum Interval"
 msgstr "Y 轴最小间隔"
@@ -24593,17 +25057,18 @@ msgstr "是的，取消"
 msgid "Yes, overwrite changes"
 msgstr "是的，覆盖更改"
 
+#, fuzzy
 msgid "You"
-msgstr ""
+msgstr "您"
 
 msgid ""
 "You already had unsaved changes to this canvas, so they were reopened. "
 "Discard them to start over."
 msgstr ""
 
-#, python-format
-msgid "You are adding tags to %s %ss"
-msgstr "您正在为 %s %ss 添加标签"
+#, fuzzy, python-format
+msgid "You are adding tags to %s"
+msgstr "您正在为 %s 添加标签"
 
 msgid ""
 "You are already subscribed to this chart. Your existing report has been "
@@ -24676,7 +25141,7 @@ msgstr ""
 
 #, fuzzy
 msgid "You can"
-msgstr "你可以"
+msgstr "您可以"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -24736,8 +25201,9 @@ msgstr "您可以在图表设置的下拉菜单中预览看板列表。"
 msgid "You can't apply cross-filter on this data point."
 msgstr "您无法在这个数据点上应用交叉筛选。"
 
+#, fuzzy
 msgid "You can't undo this."
-msgstr ""
+msgstr "此操作无法撤销。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -24890,7 +25356,7 @@ msgstr "您没有权限创建看板"
 
 #, python-format
 msgid "You have been removed from task: %s"
-msgstr "你已被移出任务：%s"
+msgstr "您已被移出任务：%s"
 
 msgid "You have removed this filter."
 msgstr "您已删除此筛选条件。"
@@ -25005,13 +25471,12 @@ msgid ""
 "button or"
 msgstr "您已更新了控制面板中的值，但图表未自动更新。请点击“更新图表”按钮运行查询或"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
 # sr_Latn]
 #, python-format
 msgid ""
 "You'll be removed from this task. It will continue running for %s other "
 "subscriber(s)."
-msgstr "你将被移出此任务。该任务将继续为其他 %s 名订阅者运行。"
+msgstr "您将被移出此任务。该任务将继续为其他 %s 名订阅者运行。"
 
 msgid ""
 "You're editing. Only you can see changes until you save. You can also ask"
@@ -25030,6 +25495,15 @@ msgid ""
 "You've changed datasets. Any controls with data (columns, metrics) that "
 "match this new dataset have been retained."
 msgstr "您已更改数据集。任何与新数据集匹配的数据控件（列、指标）均已被保留。"
+
+#, fuzzy
+msgid ""
+"Your Snowflake trial has expired and your warehouses are suspended. The "
+"Snowflake account owner needs to add billing information in the Snowflake"
+" web UI to re-enable access."
+msgstr ""
+"您的 Snowflake 试用期已过期，数据仓库已暂停。Snowflake 账户所有者需要在 Snowflake Web UI "
+"中添加账单信息以重新启用访问。"
 
 msgid "Your account is activated. You can sign in with your credentials."
 msgstr "您的账户已激活。您可以使用您的凭据登录。"
@@ -25060,8 +25534,9 @@ msgid ""
 " applies."
 msgstr ""
 
+#, fuzzy
 msgid "Your canvas is empty"
-msgstr ""
+msgstr "您的画布为空"
 
 msgid "Your changes could not be reapplied to the latest canvas."
 msgstr ""
@@ -25157,7 +25632,7 @@ msgstr "无法更新您的查询"
 msgid ""
 "Your query has been scheduled. To see details of your query, navigate to "
 "Saved queries"
-msgstr "您的查询已被调度。要查看查询的详细信息，请跳转到保存查询页面查看。"
+msgstr "您的查询已被调度。要查看查询的详细信息，请跳转到已保存查询页面查看。"
 
 msgid "Your query was not properly saved"
 msgstr "您的查询未正确保存"
@@ -25169,7 +25644,7 @@ msgid "Your query was updated"
 msgstr "您的查询已更新"
 
 msgid "Your report could not be deleted"
-msgstr "这个报告无法被删除"
+msgstr "这个报表无法被删除"
 
 msgid ""
 "Your role does not have access to the profile page needed to change your "
@@ -25211,8 +25686,9 @@ msgstr "缩放级别"
 msgid "Zoom level of the map"
 msgstr "地图缩放等级"
 
+#, fuzzy
 msgid "[ untitled chart ]"
-msgstr ""
+msgstr "[ 未命名图表 ]"
 
 msgid "[ untitled dashboard ]"
 msgstr "[ 未命名看板 ]"
@@ -25238,6 +25714,10 @@ msgid ""
 "against the primary metric. When omitted, the color is categorical and "
 "based on labels"
 msgstr "[可选] 此次要指标用于定义颜色与主要指标的比率。如果省略，则颜色为分类色，基于标签"
+
+#, fuzzy
+msgid "[unknown error]"
+msgstr "[未知错误]"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
 # lv, ru, sk, sr, sr_Latn, tr, uk]
@@ -25299,23 +25779,28 @@ msgstr "一个数据集"
 msgid "a few seconds"
 msgstr "几秒"
 
+#, fuzzy
 msgid "a move"
-msgstr ""
+msgstr "一次移动"
 
+#, fuzzy
 msgid "a new widget"
-msgstr ""
+msgstr "一个新组件"
 
+#, fuzzy
 msgid "a removal"
-msgstr ""
+msgstr "一次移除"
 
+#, fuzzy
 msgid "a resize"
-msgstr ""
+msgstr "一次调整大小"
 
 msgid "aggregate"
 msgstr "合计"
 
+#, fuzzy
 msgid "ago"
-msgstr ""
+msgstr "前"
 
 msgid "alert"
 msgstr "告警"
@@ -25333,16 +25818,17 @@ msgstr "全部"
 msgid "also copy (duplicate) charts"
 msgstr "同时复制图表"
 
+#, fuzzy
 msgid "an edit"
-msgstr ""
+msgstr "一次编辑"
 
 msgid "ancestor"
 msgstr "上一级"
 
-#, python-format
+#, fuzzy, python-format
 msgid "and %(count)s more"
 msgid_plural "and %(count)s more"
-msgstr[0] ""
+msgstr[0] "以及另外 %(count)s 个"
 
 #, python-format
 msgid "and %s more"
@@ -25429,14 +25915,16 @@ msgstr "布尔类型图标"
 msgid "bottom"
 msgstr "底部"
 
+#, fuzzy
 msgid "bottom left"
-msgstr ""
+msgstr "左下"
 
+#, fuzzy
 msgid "bottom right"
-msgstr ""
+msgstr "右下"
 
 msgid "button (cmd + z) until you save your changes."
-msgstr "按钮（cmd + z）直到你保存更改。"
+msgstr "按钮（cmd + z）直到您保存更改。"
 
 msgid "by using"
 msgstr "通过使用"
@@ -25449,12 +25937,13 @@ msgstr[0] "无法删除，因为仍有关联的 %s 个数据集。"
 msgid "cannot be empty"
 msgstr "不能为空"
 
-#, python-format
+#, fuzzy, python-format
 msgid "cannot exceed %s"
-msgstr ""
+msgstr "不能超过 %s"
 
+#, fuzzy
 msgid "canvases"
-msgstr ""
+msgstr "画布"
 
 msgid "cell bar"
 msgstr "单元格栏"
@@ -25520,8 +26009,9 @@ msgstr "创建"
 msgid "create a new chart"
 msgstr "创建新图表"
 
+#, fuzzy
 msgid "create a semantic view"
-msgstr ""
+msgstr "创建语义视图"
 
 #, fuzzy
 msgid "create dataset from SQL query"
@@ -25536,6 +26026,10 @@ msgstr "css"
 
 msgid "css_template"
 msgstr "css模板"
+
+#, fuzzy
+msgid "ctrl + click"
+msgstr "Ctrl + 单击"
 
 msgid "cumsum"
 msgstr "累积求和"
@@ -25556,9 +26050,9 @@ msgstr "数据连接"
 msgid "database"
 msgstr "数据库"
 
-#, python-format
+#, fuzzy, python-format
 msgid "database \"%(name)s\" (%(file)s)"
-msgstr ""
+msgstr "数据库“%(name)s”（%(file)s）"
 
 #, fuzzy
 msgid "databases"
@@ -25595,8 +26089,9 @@ msgstr "一个月中的某一天"
 msgid "day of the week"
 msgstr "星期几"
 
+#, fuzzy
 msgid "days"
-msgstr ""
+msgstr "天"
 
 msgid "deck.gl 3D Hexagon"
 msgstr "deck.gl 3D 六边形"
@@ -25614,8 +26109,9 @@ msgstr "deck.gl Geojson"
 msgid "deck.gl Grid"
 msgstr "deck.gl 网格图"
 
+#, fuzzy
 msgid "deck.gl H3 Hexagon"
-msgstr ""
+msgstr "deck.gl H3 六边形"
 
 msgid "deck.gl Heatmap"
 msgstr "deck.gl 热力图"
@@ -25635,8 +26131,9 @@ msgstr "deck.gl 散点图"
 msgid "deck.gl Screen Grid"
 msgstr "deck.gl 屏幕网格"
 
+#, fuzzy
 msgid "deck.gl Vector Tiles"
-msgstr ""
+msgstr "deck.gl 矢量瓦片"
 
 msgid "deck.gl layers (charts)"
 msgstr "deck.gl 图层（图表）"
@@ -25684,36 +26181,41 @@ msgstr "文档"
 msgid "dttm"
 msgstr ""
 
-#, python-format
+#, fuzzy, python-format
 msgid "e.g. %(example)s"
-msgstr ""
+msgstr "例如 %(example)s"
 
 msgid "e.g. 127.0.0.1"
 msgstr "例如：127.0.0.1"
 
+#, fuzzy
 msgid "e.g. 1433"
-msgstr ""
+msgstr "例如 1433"
 
+#, fuzzy
 msgid "e.g. 22"
-msgstr ""
+msgstr "例如 22"
 
 msgid "e.g. 5432"
 msgstr "例如：5432"
 
+#, fuzzy
 msgid "e.g. 8080 (443 for HTTPS)"
-msgstr ""
+msgstr "例如 8080（HTTPS 为 443）"
 
 msgid "e.g. 8082 (8888 for the router)"
 msgstr ""
 
+#, fuzzy
 msgid "e.g. AKIAIOSFODNN7EXAMPLE"
-msgstr ""
+msgstr "例如 AKIAIOSFODNN7EXAMPLE"
 
 msgid "e.g. Analytics"
 msgstr "例如：Analytics"
 
+#, fuzzy
 msgid "e.g. analyst"
-msgstr ""
+msgstr "例如 analyst"
 
 msgid "e.g. compute_wh"
 msgstr "例如：compute_wh"
@@ -25721,54 +26223,63 @@ msgstr "例如：compute_wh"
 msgid "e.g. default"
 msgstr "例如：默认"
 
+#, fuzzy
 msgid "e.g. embedded_viewer"
-msgstr ""
+msgstr "例如 embedded_viewer"
 
+#, fuzzy
 msgid "e.g. hive or hive/sales"
-msgstr ""
+msgstr "例如 hive 或 hive/sales"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fa, fr, ja, lv, mi, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
 msgid "e.g. hive_metastore"
 msgstr "例如：hive_metastore"
 
+#, fuzzy
 msgid "e.g. myorg-myaccount"
-msgstr ""
+msgstr "例如 myorg-myaccount"
 
 msgid "e.g. param1=value1&param2=value2"
 msgstr "例如：param1=value1&param2=value2"
 
+#, fuzzy
 msgid "e.g. primary"
-msgstr ""
+msgstr "例如 primary"
 
+#, fuzzy
 msgid "e.g. quickstart"
-msgstr ""
+msgstr "例如 quickstart"
 
 msgid "e.g. s3://my-bucket/athena-results/"
 msgstr ""
 
+#, fuzzy
 msgid "e.g. schema1,schema2"
-msgstr ""
+msgstr "例如 schema1,schema2"
 
 msgid "e.g. sql/protocolv1/o/12345"
 msgstr "例如：sql/protocolv1/o/12345"
 
+#, fuzzy
 msgid "e.g. us-east-1"
-msgstr ""
+msgstr "例如 us-east-1"
 
 msgid "e.g. world_population"
 msgstr "例如：world_population"
 
+#, fuzzy
 msgid "e.g. your-project-1234-a1"
-msgstr ""
+msgstr "例如 your-project-1234-a1"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
 # sr_Latn]
 msgid "e.g., CI/CD Pipeline, Analytics Script"
 msgstr "例如：CI/CD 流水线、分析脚本"
 
+#, fuzzy
 msgid "e.g., Last 5 minutes"
-msgstr ""
+msgstr "例如：最近 5 分钟"
 
 #, fuzzy
 msgid "edit mode"
@@ -25864,11 +26375,13 @@ msgstr "有关如何构造 URI 的更多信息。"
 msgid "formatted"
 msgstr "格式化"
 
+#, fuzzy
 msgid "from now"
-msgstr ""
+msgstr "从现在起"
 
+#, fuzzy
 msgid "from today"
-msgstr ""
+msgstr "从今天起"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -25914,8 +26427,9 @@ msgstr "这里"
 msgid "hour"
 msgstr "小时"
 
+#, fuzzy
 msgid "hours"
-msgstr ""
+msgstr "小时"
 
 msgid "in"
 msgstr "处于"
@@ -25980,9 +26494,9 @@ msgstr "是空"
 msgid "is true"
 msgstr "为真"
 
-#, python-format
+#, fuzzy, python-format
 msgid "it has no layer named \"%s\""
-msgstr ""
+msgstr "它没有名为“%s”的图层"
 
 msgid "key a-z"
 msgstr "a-z键"
@@ -26024,14 +26538,17 @@ msgstr "Markdown"
 msgid "max"
 msgstr "最大值"
 
+#, fuzzy
 msgid "maximum look-back"
-msgstr ""
+msgstr "最大回溯时间"
 
+#, fuzzy
 msgid "maximum look-forward"
-msgstr ""
+msgstr "最大前瞻时间"
 
+#, fuzzy
 msgid "maximum span"
-msgstr ""
+msgstr "最大跨度"
 
 #, fuzzy
 msgid "mean"
@@ -26067,8 +26584,9 @@ msgstr "分钟"
 msgid "month"
 msgstr "月"
 
+#, fuzzy
 msgid "month to date"
-msgstr ""
+msgstr "本月至今"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -26080,29 +26598,31 @@ msgstr "超过 {max} 个 {name}"
 msgid "multi-value type icon"
 msgstr "多值类型图标"
 
+#, fuzzy
 msgid "must be 1"
-msgstr ""
+msgstr "必须为 1"
 
 #, python-format
 msgid "must be a whole number from %(low)s to %(high)s"
 msgstr ""
 
-#, python-format
+#, fuzzy, python-format
 msgid "must be at least %s"
-msgstr ""
+msgstr "必须至少为 %s"
 
 msgid "must be null or an object with exactly quantity and time_grain"
 msgstr ""
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "must contain {z}, {x} and {y}"
-msgstr ""
+msgstr "必须包含 {z}、{x} 和 {y}"
 
 msgid "must have a value"
 msgstr "必填"
 
+#, fuzzy
 msgid "n must be a positive integer"
-msgstr ""
+msgstr "n 必须为正整数"
 
 #, fuzzy
 msgid "name"
@@ -26147,6 +26667,10 @@ msgid "nativeFilters[%(idx)s].nativeFilterId must be a non-empty string"
 msgstr "nativeFilters[%(idx)s].nativeFilterId 必须是非空字符串"
 
 #, fuzzy
+msgid "new label"
+msgstr "新标签"
+
+#, fuzzy
 msgid "no SQL validator is configured"
 msgstr "没有配置SQL验证器"
 
@@ -26154,14 +26678,16 @@ msgstr "没有配置SQL验证器"
 msgid "no SQL validator is configured for %(engine_spec)s"
 msgstr "没有为%(engine_spec)s配置SQL验证器"
 
+#, fuzzy
 msgid "no future dates"
-msgstr ""
+msgstr "不允许未来日期"
 
 msgid "not containing"
 msgstr "不包含"
 
+#, fuzzy
 msgid "now"
-msgstr ""
+msgstr "现在"
 
 #, fuzzy
 msgid "numeric"
@@ -26221,8 +26747,9 @@ msgstr "p95"
 msgid "p99"
 msgstr "p99"
 
+#, fuzzy
 msgid "pages"
-msgstr ""
+msgstr "页"
 
 #, fuzzy
 msgid "pending"
@@ -26266,8 +26793,9 @@ msgstr "提供授权"
 msgid "quarter"
 msgstr "季度"
 
+#, fuzzy
 msgid "quarter to date"
-msgstr ""
+msgstr "本季度至今"
 
 msgid "queries"
 msgstr "查询"
@@ -26279,8 +26807,9 @@ msgstr "查询"
 msgid "query_context is invalid: %(details)s"
 msgstr ""
 
+#, fuzzy
 msgid "query_context is required"
-msgstr ""
+msgstr "必须提供 query_context"
 
 msgid "query_context must be a JSON object"
 msgstr "query_context 必须为 JSON 对象"
@@ -26310,10 +26839,10 @@ msgid "red — increase / green — decrease"
 msgstr "红色 — 上升 / 绿色 — 下降"
 
 msgid "report"
-msgstr "报告"
+msgstr "报表"
 
 msgid "reports"
-msgstr "报告"
+msgstr "报表"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
 # de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
@@ -26332,8 +26861,9 @@ msgstr "行"
 msgid "rowlevelsecurity"
 msgstr "行级安全"
 
+#, fuzzy
 msgid "rows"
-msgstr ""
+msgstr "行"
 
 msgid "run as"
 msgstr "运行身份"
@@ -26357,8 +26887,9 @@ msgstr "秒"
 msgid "semantic layer"
 msgstr "语义层"
 
+#, fuzzy
 msgid "semantic view"
-msgstr ""
+msgstr "语义视图"
 
 msgid "send_failed_reports requires retry_on_failure to be enabled"
 msgstr "使用 send_failed_reports 需要先启用 retry_on_failure"
@@ -26469,8 +27000,9 @@ msgstr ""
 msgid "the response has no vector_layers"
 msgstr ""
 
+#, fuzzy
 msgid "the response is not valid JSON"
-msgstr ""
+msgstr "响应不是有效的 JSON"
 
 msgid ""
 "the server could not be reached, or it does not allow requests from "
@@ -26493,18 +27025,21 @@ msgstr "时间戳"
 msgid "to"
 msgstr "至"
 
+#, fuzzy
 msgid "today"
-msgstr ""
+msgstr "今天"
 
 #, fuzzy
 msgid "top"
 msgstr "顶部"
 
+#, fuzzy
 msgid "top left"
-msgstr ""
+msgstr "左上"
 
+#, fuzzy
 msgid "top right"
-msgstr ""
+msgstr "右上"
 
 #, fuzzy
 msgid "undo"
@@ -26521,16 +27056,17 @@ msgstr ""
 msgid "unset"
 msgstr "未设置"
 
-#, python-format
+#, fuzzy, python-format
 msgid "up to %(limit)s"
-msgstr ""
+msgstr "最多 %(limit)s"
 
-#, python-format
+#, fuzzy, python-format
 msgid "up to %(limit)s ahead"
-msgstr ""
+msgstr "最多提前 %(limit)s"
 
+#, fuzzy
 msgid "up to now"
-msgstr ""
+msgstr "截至目前"
 
 msgid "updated"
 msgstr "已更新"
@@ -26586,12 +27122,13 @@ msgstr "周六为一周结束"
 msgid "week starting Sunday"
 msgstr "周日为一周开始"
 
+#, fuzzy
 msgid "week to date"
-msgstr ""
+msgstr "本周至今"
 
-#, python-format
+#, fuzzy, python-format
 msgid "within the last %(limit)s"
-msgstr ""
+msgstr "在最近 %(limit)s 内"
 
 #, fuzzy
 msgid "working timeout"
@@ -26626,8 +27163,9 @@ msgstr "y: 每行内的值已归一化"
 msgid "year"
 msgstr "年"
 
+#, fuzzy
 msgid "year to date"
-msgstr ""
+msgstr "本年至今"
 
 msgid "you do not have permission to edit this dashboard."
 msgstr ""
@@ -26654,3 +27192,12 @@ msgstr[0] "…以及其他 %s 个图表"
 #, fuzzy
 msgid "№"
 msgstr "№"
+
+#: superset/common/query_actions.py
+#, fuzzy
+msgid "No numeric metric values returned for this range."
+msgstr "此范围内未返回数值型指标值。"
+
+#, fuzzy
+msgid "⌘ + click"
+msgstr "⌘ + 单击"
