@@ -124,20 +124,16 @@ msgstr " 一个已存在的看板或者 "
 msgid " a new one"
 msgstr "另存为新的"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid " at line %(line)d"
-msgstr "在第 %(line)d 行"
+msgstr " 第 %(line)d 行"
 
 msgid " for details."
 msgstr " 详细信息"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid " near '%(highlight)s'"
-msgstr "在 '%(highlight)s' 附近"
+msgstr " 位于 '%(highlight)s' 附近"
 
 msgid " to add calculated columns"
 msgstr "以添加计算列"
@@ -380,8 +376,6 @@ msgstr "%(name)s 已成功恢复"
 msgid "%(name)s.%(extension)s"
 msgstr "%(name)s.%(extension)s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
 #, python-format
 msgid "%(name)s.pdf"
 msgstr "%(name)s.pdf"
@@ -449,20 +443,15 @@ msgstr "%(number)s %(name)s"
 msgid "%(object)s does not exist in this database."
 msgstr "数据库中不存在 %(object)s 。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 #, python-format
 msgid "%(prefix)s %(title)s"
 msgstr "%(prefix)s %(title)s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, es, sr,
-# sr_Latn]
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "%(prefix)sResults truncated to %(row_count)s rows due to memory "
 "constraints."
-msgstr "%(prefix)s由于内存限制，结果被截断为 %(row_count)s 行。"
+msgstr "%(prefix)s由于内存限制，结果已截断为 %(row_count)s 行。"
 
 #, fuzzy, python-format
 msgid ""
@@ -932,8 +921,6 @@ msgstr "无描述，单击可查看堆栈跟踪"
 msgid "), and they become available in your SQL (example:"
 msgstr "），并且它们会在您的SQL中变为可用（例如："
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
 #, fuzzy, python-format
 msgid ""
 "*%(name)s*\n"
@@ -964,8 +951,6 @@ msgstr ""
 "\n"
 "%(table)s\n"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, nl, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
 #, fuzzy, python-format
 msgid ""
 "*%(name)s*\n"
@@ -1227,9 +1212,6 @@ msgstr "30秒钟"
 msgid "30 seconds"
 msgstr "30秒钟"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 msgid "3D"
 msgstr "3D"
 
@@ -1447,10 +1429,9 @@ msgid ""
 "administrator with the reference below."
 msgstr "数据库操作失败。请测试目标数据库连接并检查其凭据和权限。如果仍然失败，请携带下方参考编号联系管理员。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "A database port is required when connecting via SSH Tunnel."
-msgstr "通过SSH隧道连接时需要数据库端口。"
+msgstr "通过 SSH 隧道连接时必须提供数据库端口。"
 
 msgid "A database with the same name already exists."
 msgstr "已存在同名的数据库。"
@@ -1523,22 +1504,20 @@ msgstr "已应用于此看板的标签列表。"
 msgid "A map of the world, that can indicate values in different countries."
 msgstr "一张世界地图，可以显示不同国家的数值。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid ""
 "A map that takes rendering circles with a variable radius at "
 "latitude/longitude coordinates"
-msgstr "一个在地理坐标上绘制可变半径圆的地图"
+msgstr "在经纬度坐标上绘制具有可变半径的圆形的地图"
 
 msgid "A metric to use for color"
 msgstr "用于颜色的指标"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
+#, fuzzy
 msgid ""
 "A multiplier applied to the point radius. Use this to uniformly scale all"
 " points."
-msgstr "应用于点半径的乘数。使用此选项可统一缩放所有点。"
+msgstr "应用于点半径的乘数，可用于统一缩放所有点。"
 
 #, fuzzy
 msgid ""
@@ -1676,25 +1655,23 @@ msgid ""
 "templating syntax"
 msgstr "使用 Jinja 模板语法在查询中可用的一组参数"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "A soft-deleted dataset (uuid %(uuid)s) already references this table. "
 "Restore it via POST /api/v1/dataset/%(uuid)s/restore before creating a "
 "new dataset over this table, or use a different table name."
 msgstr ""
-"一个已软删除的数据集（uuid %(uuid)s）已引用此表。请先通过 POST /api/v1/dataset/%(uuid)s/restore"
-" 恢复该数据集，再在此表上创建新数据集，或使用不同的表名。"
+"已软删除的数据集（uuid %(uuid)s）已引用此表。请先通过 POST /api/v1/dataset/%(uuid)s/restore "
+"恢复该数据集，再基于此表创建新数据集，或使用其他表名。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "A soft-deleted dataset (uuid %(uuid)s) already references this table. "
 "Restore it via POST /api/v1/dataset/%(uuid)s/restore before uploading, or"
 " upload to a different table name."
 msgstr ""
-"一个已软删除的数据集（uuid %(uuid)s）已引用此表。请先通过 POST /api/v1/dataset/%(uuid)s/restore"
-" 恢复它，然后再上传，或上传到不同的表名。"
+"已软删除的数据集（uuid %(uuid)s）已引用此表。请先通过 POST /api/v1/dataset/%(uuid)s/restore "
+"恢复它再上传，或上传到其他表名。"
 
 msgid "A timeout occurred while executing the query."
 msgstr "执行查询时发生超时。"
@@ -2294,9 +2271,6 @@ msgid ""
 "produce the cluster label."
 msgstr "应用于每个群集中点列表的聚合函数，用于生成群集标签。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 msgid ""
 "Aggregates data within the boundary of grid cells and maps the aggregated"
 " values to a dynamic color scale"
@@ -3585,21 +3559,17 @@ msgstr "基数指数"
 msgid "Base height"
 msgstr "基础高度"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Base layer map style. Accepts a MapLibre-compatible style URL."
-msgstr "基础图层地图样式。接受与MapLibre兼容的样式URL。"
+msgstr "基础图层地图样式。接受兼容 MapLibre 的样式 URL。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Base layer map style. Accepts a Mapbox style URL (mapbox://styles/...)."
-msgstr "基础图层地图样式。接受Mapbox样式URL（mapbox://styles/...）。"
+msgstr "基础图层地图样式。接受 Mapbox 样式 URL（mapbox://styles/...）。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
-#, python-format
+#, fuzzy, python-format
 msgid "Base layer map style. See MapLibre documentation: %s"
-msgstr "基础图层地图样式。参见MapLibre文档：%s"
+msgstr "基础图层地图样式。请参阅 MapLibre 文档：%s"
 
 msgid "Base slope"
 msgstr "基础斜率"
@@ -3668,11 +3638,9 @@ msgstr "分箱"
 msgid "Blanks"
 msgstr "空白"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "Block %(block_num)s out of %(block_count)s"
-msgstr "块 %(block_num)s，共 %(block_count)s 块"
+msgstr "第 %(block_num)s 块，共 %(block_count)s 块"
 
 msgid "Border"
 msgstr "边框"
@@ -4107,10 +4075,9 @@ msgstr "无法删除系统主题"
 msgid "Cannot delete theme that is set as system default or dark theme"
 msgstr "不能删除已设为系统默认或深色主题的主题"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Cannot delete theme that is set as system default or dark theme."
-msgstr "无法删除设置为系统默认或深色主题的主题。"
+msgstr "无法删除已设为系统默认或深色主题的主题。"
 
 #, fuzzy, python-format
 msgid "Cannot find the table (%s) metadata."
@@ -4123,17 +4090,13 @@ msgid ""
 "dimension."
 msgstr "无法展平结果：%(names)s 列同时作为索引层级和列存在。请重命名或移除重复的列或维度。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Cannot have multiple credentials for the SSH Tunnel"
-msgstr "不能为SSH隧道设置多个凭据"
+msgstr "SSH 隧道不能设置多个凭据"
 
 msgid "Cannot load filter"
 msgstr "无法加载筛选器"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
 msgid "Cannot modify system themes."
 msgstr "无法修改系统主题。"
 
@@ -4438,11 +4401,9 @@ msgstr "图表“%(chart)s”正被告警或报表使用：%(names)s。"
 msgid "Chart \"%s\" (%s)"
 msgstr "图表“%s”（%s）"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
-#, python-format
+#, fuzzy, python-format
 msgid "Chart %(chart_id)s is not on dashboard %(dashboard_id)s"
-msgstr "图表 %(chart_id)s 不在看板 %(dashboard_id)s 上"
+msgstr "图表 %(chart_id)s 不在看板 %(dashboard_id)s 中"
 
 #, python-format
 msgid "Chart %(id)s not found"
@@ -4504,9 +4465,9 @@ msgstr "图表变化"
 msgid "Chart could not be created."
 msgstr "图表无法创建。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
+#, fuzzy
 msgid "Chart could not be restored."
-msgstr "图表无法恢复。"
+msgstr "无法恢复图表。"
 
 msgid "Chart could not be updated."
 msgstr "您的图表无法更新。"
@@ -4817,13 +4778,11 @@ msgstr "选择应视为 null 的值。警告：Hive 数据库仅支持单个值�
 msgid "Choose where to display values relative to the bars"
 msgstr "选择数值相对条形的显示位置"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid ""
 "Choose whether a country should be shaded by the metric, or assigned a "
 "color based on a categorical color palette"
-msgstr "选择国家应根据指标进行着色，还是根据分类调色板分配颜色"
+msgstr "选择国家/地区是按指标值着色，还是根据分类调色板分配颜色"
 
 msgid "Choose..."
 msgstr "选择..."
@@ -5103,10 +5062,9 @@ msgstr "按颜色"
 msgid "Color by direction"
 msgstr "按涨跌着色"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Color field must be a hex color (#rrggbb) or 'rgb(r, g, b)'"
-msgstr "颜色字段必须是十六进制颜色(#rrggbb)或'rgb(r, g, b)'"
+msgstr "颜色字段必须是十六进制颜色（#rrggbb）或 'rgb(r, g, b)'"
 
 #, python-format
 msgid "Color for %s"
@@ -5377,9 +5335,9 @@ msgstr "逗号分隔文本标签，每个标记值对应一个标签"
 msgid "Comma-separated text labels, one per range value"
 msgstr "逗号分隔文本标签，每个区间值对应一个标签"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
+#, fuzzy
 msgid "Common (unit per pixel at zoom 0)"
-msgstr "通用（缩放级别 0 时每像素单位）"
+msgstr "通用（缩放级别 0 时每像素的单位数）"
 
 msgid "Comparator option"
 msgstr "比较器选项"
@@ -5423,11 +5381,9 @@ msgstr "比较字体大小"
 msgid "Comparison suffix"
 msgstr "比较后缀"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Compose multiple layers together to form complex visuals."
-msgstr "将多个图层组合在一起，形成复杂的视觉效果。"
+msgstr "组合多个图层以构建复杂视觉效果。"
 
 msgid "Compute the contribution to the total"
 msgstr "计算对总数的贡献值"
@@ -5844,9 +5800,6 @@ msgid ""
 "permissions."
 msgstr "无法刷新元数据。请检查连接信息和您的权限。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 #, python-format
 msgid "Could not resolve hostname: \"%(host)s\"."
 msgstr "无法解析主机名：\"%(host)s\"。"
@@ -5860,10 +5813,9 @@ msgstr "无法解析数据库连接所要模拟的用户。查询未执行，因
 msgid "Could not save this schedule"
 msgstr "无法保存此计划"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Could not validate the user in the current session."
-msgstr "无法在当前会话中验证该用户。"
+msgstr "无法验证当前会话中的用户。"
 
 msgid ""
 "Could not verify which dimensions are compatible. All dimensions are "
@@ -6107,24 +6059,20 @@ msgstr "自定义SQL"
 msgid "Custom SQL ad-hoc metrics are not enabled for this dataset"
 msgstr "此数据集未启用自定义SQL即席指标"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Custom SQL fields cannot be parsed as a single SQL statement."
-msgstr "自定义 SQL 字段无法作为单个 SQL 语句进行解析。"
+msgstr "自定义 SQL 字段无法解析为单条 SQL 语句。"
 
 msgid "Custom SQL fields cannot be safely rewritten with RLS filters."
 msgstr "自定义SQL字段无法使用行级安全筛选器安全重写。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Custom SQL fields cannot contain set operations."
-msgstr "自定义SQL字段不能包含集合操作。"
+msgstr "自定义 SQL 字段不能包含集合运算。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Custom SQL fields cannot contain sub-queries."
-msgstr "自定义SQL字段不能包含子查询。"
+msgstr "自定义 SQL 字段不能包含子查询。"
 
 msgid "Custom color palettes"
 msgstr "自定义调色板"
@@ -6143,10 +6091,9 @@ msgstr "自定义条件格式"
 msgid "Custom date"
 msgstr "自定义日期"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Custom fields not available in aggregated heatmap cells"
-msgstr "聚合热力图单元格中不可用自定义字段"
+msgstr "聚合热力图单元格中无法使用自定义字段"
 
 msgid "Custom time filter plugin"
 msgstr "自定义时间筛选器插件"
@@ -6154,10 +6101,9 @@ msgstr "自定义时间筛选器插件"
 msgid "Custom time presets"
 msgstr "自定义时间预设"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Custom width of the screenshot in pixels"
-msgstr "截图的像素自定义宽度"
+msgstr "截图的自定义宽度（像素）"
 
 msgid "Custom..."
 msgstr "自定义…"
@@ -6249,12 +6195,9 @@ msgstr "D3 时间格式语法：https://github.com/d3/d3-time-format"
 msgid "DATETIME"
 msgstr "日期时间"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
-#, python-format
+#, fuzzy, python-format
 msgid "DB column %(col_name)s has unknown type: %(value_type)s"
-msgstr "数据库列 %(col_name)s 存在未知类型：%(value_type)s"
+msgstr "数据库列 %(col_name)s 的类型未知：%(value_type)s"
 
 msgid "DB engine"
 msgstr "数据库引擎"
@@ -6285,9 +6228,6 @@ msgstr "深色（卡通）"
 msgid "Dark (inactive)"
 msgstr "深色（未启用）"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 msgid "Dark Cyan"
 msgstr "深青色"
 
@@ -6355,10 +6295,9 @@ msgstr "看板 ID"
 msgid "Dashboard [%s] just got created and chart [%s] was added to it"
 msgstr "看板 [%s] 刚刚被创建，并且图表 [%s] 已被添加到其中"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Dashboard cannot be copied due to invalid parameters."
-msgstr "由于参数无效，无法复制看板。"
+msgstr "参数无效，无法复制看板。"
 
 msgid "Dashboard cannot be favorited."
 msgstr "看板无法收藏。"
@@ -6387,9 +6326,9 @@ msgstr "看板内容"
 msgid "Dashboard could not be deleted."
 msgstr "看板无法被删除。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [no refs]
+#, fuzzy
 msgid "Dashboard could not be restored."
-msgstr "看板无法被恢复。"
+msgstr "无法恢复看板。"
 
 msgid "Dashboard could not be updated."
 msgstr "看板无法更新。"
@@ -6513,11 +6452,9 @@ msgstr "数据导出选项"
 msgid "Data Table"
 msgstr "数据表"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Data URI is not allowed."
-msgstr "不允许使用数据URI。"
+msgstr "不允许使用 data URI。"
 
 msgid "Data Zoom"
 msgstr "数据缩放"
@@ -6643,15 +6580,13 @@ msgstr "数据库设置已更新"
 msgid "Database type does not support file uploads."
 msgstr "数据库类型不支持文件上传。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [no refs]
+#, fuzzy
 msgid "Database upload file exceeds the maximum allowed size."
-msgstr "数据库上传文件超过了允许的最大大小。"
+msgstr "数据库上传文件超过允许的最大大小。"
 
 msgid "Database upload file failed"
 msgstr "数据库上传文件失败"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
 msgid "Database upload file failed, while saving metadata"
 msgstr "数据库上传文件失败，保存元数据时出错"
 
@@ -6678,12 +6613,12 @@ msgstr "数据集名称"
 msgid "Dataset already exists."
 msgstr "数据集已存在。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
+#, fuzzy
 msgid ""
 "Dataset cannot be restored because another active dataset already "
 "references the same physical table (same database, catalog, schema, and "
 "table name). Delete the duplicate or rename the table before restoring."
-msgstr "数据集无法恢复，因为另一个活跃数据集已引用同一物理表（相同的数据库、目录、模式和表名）。请先删除重复项或重命名表，然后再恢复。"
+msgstr "无法恢复数据集，因为已有另一个活动数据集引用同一物理表（相同的数据库、目录、模式和表名）。请先删除重复数据集或重命名该表，然后再恢复。"
 
 msgid "Dataset changed since you opened it"
 msgstr "数据集自打开后已变更"
@@ -6700,9 +6635,9 @@ msgstr "无法创建数据集。"
 msgid "Dataset could not be duplicated."
 msgstr "数据集无法复制。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
+#, fuzzy
 msgid "Dataset could not be restored."
-msgstr "数据集无法恢复。"
+msgstr "无法恢复数据集。"
 
 msgid "Dataset could not be updated."
 msgstr "无法更新数据集。"
@@ -6754,9 +6689,6 @@ msgstr "数据集重命名为'%s'"
 msgid "Dataset saved, columns not refreshed"
 msgstr "数据集已保存，但列未刷新"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 #, python-format
 msgid "Dataset schema is invalid, caused by: %(error)s"
 msgstr "数据集模式无效，原因：%(error)s"
@@ -6806,9 +6738,6 @@ msgstr "数据源是必需的"
 msgid "Datasource is required for validation"
 msgstr "验证需要数据源"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 msgid "Datasource type is invalid"
 msgstr "数据源类型无效"
 
@@ -6961,8 +6890,6 @@ msgid ""
 "default\" is checked"
 msgstr "当勾选“默认选择第一个筛选值”时，将自动设置默认值。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
 msgid "Define color breakpoints for the data"
 msgstr "为数据定义颜色断点"
 
@@ -6989,9 +6916,6 @@ msgid ""
 "[Periods] text box"
 msgstr "定义要应用的滚动窗口函数，与 [期限] 文本框一起使用"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 msgid "Defines the grid size in pixels"
 msgstr "以像素为单位定义网格大小"
 
@@ -7418,13 +7342,12 @@ msgstr "暗灰色"
 msgid "Dimension"
 msgstr "维度"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid ""
 "Dimension column emitted as a cross-filter when a feature is clicked. "
 "Other charts on the dashboard match against this column. If unset, falls "
 "back to the geometry column (legacy behavior, often unmatchable)."
-msgstr "当某个要素被点击时，作为交叉筛选器发出的维度列。看板上的其他图表会与此列进行匹配。如果未设置，则回退到几何列（旧行为，通常无法匹配）。"
+msgstr "点击某个要素时作为交叉筛选器发出的维度列。看板上的其他图表会匹配此列。未设置时回退到几何列（旧版行为，通常无法匹配）。"
 
 msgid "Dimension is required"
 msgstr "需要维度"
@@ -7698,13 +7621,12 @@ msgstr "拖放组件和图表到看板"
 msgid "Drag and drop components to this tab"
 msgstr "拖放组件或图表到此选项卡"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "Drag columns and metrics here to customize tooltip content. Order matters"
 " - items will appear in the same order in tooltips. Click the button to "
 "manually select columns and metrics."
-msgstr "将列和指标拖拽至此以自定义工具提示内容。顺序很重要——项目将按相同顺序显示在工具提示中。点击按钮可手动选择列和指标。"
+msgstr "将列和指标拖到此处以自定义工具提示内容。顺序很重要——项目会按相同顺序显示在工具提示中。点击按钮可手动选择列和指标。"
 
 msgid "Drag to move"
 msgstr "拖动以移动"
@@ -8072,8 +7994,6 @@ msgstr "编辑时间范围"
 msgid "Edit user"
 msgstr "编辑用户"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# fr, it, ja, lv, mi, nl, ru, sk, sl, tr, uk]
 msgid "Editable"
 msgstr "可编辑"
 
@@ -8113,11 +8033,9 @@ msgid ""
 "name."
 msgstr "编辑者是可以修改画布的主体列表。可按名称搜索。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fi, fr, it, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn,
-# th, tr, uk]
+#, fuzzy
 msgid "Editors is a list of subjects who can alter the dashboard."
-msgstr "编辑者是一个主体列表，这些主体可以修改看板。"
+msgstr "编辑者是可以修改看板的主体列表。"
 
 #, fuzzy
 msgid ""
@@ -8292,13 +8210,10 @@ msgstr "支持服务器端结果分页(实验功能)"
 msgid "Enable the Highlight button in the legend."
 msgstr "启用图例中的“高亮”按钮。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, pt_BR, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Enables rendering of icons for GeoJSON points"
-msgstr "启用GeoJSON点的图标渲染"
+msgstr "启用 GeoJSON 点的图标渲染"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, pt_BR, ru, sk, sr, sr_Latn, tr, uk]
 msgid "Enables rendering of labels for GeoJSON points"
 msgstr "启用 GeoJSON 点的标签渲染"
 
@@ -8711,8 +8626,6 @@ msgstr "Excel 导出"
 msgid "Excel XML Export"
 msgstr "Excel XML 导出"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
 msgid "Excel file format cannot be determined"
 msgstr "无法确定 Excel 文件格式"
 
@@ -9118,9 +9031,6 @@ msgstr "删除 OAuth2 令牌失败。请重试。"
 msgid "Failed to establish an SSH tunnel to the database: %(reason)s"
 msgstr "无法建立到数据库的 SSH 隧道：%(reason)s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 #, python-format
 msgid "Failed to execute %(query)s"
 msgstr "执行 %(query)s 失败"
@@ -9246,10 +9156,9 @@ msgstr "无法在 worker 上启动远程查询。"
 msgid "Failed to stop query."
 msgstr "停止查询失败。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Failed to store query results. Please try again."
-msgstr "存储查询结果失败。请重试。"
+msgstr "查询结果保存失败，请重试。"
 
 msgid "Failed to tag items"
 msgstr "为项目添加标签失败"
@@ -9292,8 +9201,6 @@ msgstr "功能未启用"
 msgid "Featured"
 msgstr "特色"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
 msgid "Featured color palettes"
 msgstr "精选调色板"
 
@@ -9333,10 +9240,9 @@ msgid ""
 "the semantic view; they may have been renamed or removed."
 msgstr "语义视图中缺少字段：%(invalid_columns)s。请从语义视图中重新选择它们；它们可能已被重命名或移除。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, ja, lv, mi, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "File extension is not allowed."
-msgstr "文件扩展名不允许。"
+msgstr "不允许此文件扩展名。"
 
 #, fuzzy
 msgid ""
@@ -9715,17 +9621,13 @@ msgstr "忘记密码"
 msgid "Forgot password?"
 msgstr "忘记密码？"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Form data not found in cache, reverting to chart metadata."
-msgstr "缓存中未找到表单数据，正在回退到图表元数据。"
+msgstr "缓存中找不到表单数据，正在回退到图表元数据。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Form data not found in cache, reverting to dataset metadata."
-msgstr "缓存中未找到表单数据，正在回退到数据集元数据。"
+msgstr "缓存中找不到表单数据，正在回退到数据集元数据。"
 
 msgid "Format"
 msgstr "格式"
@@ -10016,10 +9918,9 @@ msgstr "访客"
 msgid "Guest user cannot access this query"
 msgstr "访客用户无法访问此查询"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Guest user cannot modify chart payload"
-msgstr "访客用户无法修改图表负载"
+msgstr "访客用户不能修改图表负载"
 
 msgid "H3"
 msgstr "H3"
@@ -10196,11 +10097,9 @@ msgid ""
 "lines."
 msgstr "超过最大宽度的标签如何缩短。“截断”会截断标签并添加省略号。“换行”会将标签换到更多行。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "How many buckets should the data be grouped in."
-msgstr "数据应分组成多少个桶。"
+msgstr "数据应划分成多少个桶。"
 
 #, fuzzy
 msgid ""
@@ -10579,10 +10478,9 @@ msgstr "强度半径"
 msgid "Intensity Radius is the radius at which the weight is distributed"
 msgstr "强度半径是指权重分布的半径"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Intensity is the value multiplied by the weight to obtain the final weight"
-msgstr "强度是值乘以权重后得到的最终权重"
+msgstr "强度是将值乘以权重后得到的最终权重"
 
 msgid "Internal"
 msgstr "内部"
@@ -10763,17 +10661,13 @@ msgstr "无效的numpy函数：%(operator)s"
 msgid "Invalid options for %(rolling_type)s: %(options)s"
 msgstr "%(rolling_type)s 的选项无效：%(options)s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Invalid permalink key"
-msgstr "无效的固定链接键"
+msgstr "无效的永久链接键"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "Invalid reference to column: \"%(column)s\""
-msgstr "对列 \"%(column)s\" 的引用无效"
+msgstr "无效的列引用：\"%(column)s\""
 
 #, python-format
 msgid "Invalid resample rule: %(rule)s"
@@ -11323,8 +11217,6 @@ msgstr "第 %(number)s 级：开启“将日期筛选应用于子项”时，其
 msgid "Levels"
 msgstr "层级"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
 msgid "Liberty (OpenFreeMap)"
 msgstr "Liberty（OpenFreeMap）"
 
@@ -11513,11 +11405,9 @@ msgid ""
 "toggles it on the chart"
 msgstr "在图例中列出所有范围、标记和标记线；点击图例项可切换其在图表中的显示状态"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "List of n+1 values for bucketing metric into n buckets."
-msgstr "用于将指标分桶为 n 个桶的 n+1 个值的列表。"
+msgstr "用于将指标分桶为 n 个桶的 n+1 个值组成的列表。"
 
 msgid "List of the column names that should be read"
 msgstr "应当读取的列名列表"
@@ -12275,13 +12165,11 @@ msgstr "两个坐标轴刻度之间的最小间隔。可用于避免整数指标
 msgid "Minimum must be strictly less than maximum"
 msgstr "最小值必须严格小于最大值"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid ""
 "Minimum radius size of the circle, in pixels. As the zoom level changes, "
 "this insures that the circle respects this minimum radius."
-msgstr "圆形的最小半径大小（以像素为单位）。随着缩放级别的变化，这确保圆形遵循此最小半径。"
+msgstr "圆形的最小半径（像素）。当缩放级别变化时，可保证圆形不小于此半径。"
 
 msgid "Minimum threshold in percentage points for showing labels."
 msgstr "标签显示百分比最小阈值"
@@ -12497,11 +12385,9 @@ msgstr "需要唯一"
 msgid "Must choose either a chart or a dashboard"
 msgstr "必须选择图表或看板"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Must provide credentials for the SSH Tunnel"
-msgstr "必须提供SSH隧道的凭据"
+msgstr "必须提供 SSH 隧道凭据"
 
 msgid "Must specify a value for filters with comparison operators"
 msgstr "必须为带有比较操作符的筛选器指定一个值"
@@ -13004,11 +12890,9 @@ msgstr "暂无用户注册记录"
 msgid "No users yet"
 msgstr "暂无用户"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "No validator found (configured for the engine)"
-msgstr "未找到验证器（已为引擎配置）"
+msgstr "未找到验证器（针对该引擎配置）"
 
 #, python-format
 msgid ""
@@ -13502,11 +13386,9 @@ msgstr "气泡的不透明度，0表示完全透明，1表示不透明"
 msgid "Opacity of deselected series."
 msgstr "已取消选择系列的透明度。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Opacity, expects values between 0 and 100"
-msgstr "不透明度，期望值在0到100之间"
+msgstr "不透明度，取值范围应为 0 到 100"
 
 msgid "Open AI assistant"
 msgstr "打开 AI 助手"
@@ -14120,11 +14002,9 @@ msgid ""
 "keep following the chosen color scheme until an interval color is edited."
 msgstr "按上限为上方定义的每个区间带选择颜色。使用旧版从 1 开始索引的“区间颜色”文本字段保存的图表会继续遵循所选配色方案，直到编辑某个区间颜色。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Pick a dimension from which categorical colors are defined"
-msgstr "从定义分类颜色的维度中选择一个"
+msgstr "选择定义分类颜色的维度"
 
 msgid "Pick a name to help you identify this database."
 msgstr "选择一个名称来帮助您识别这个数据库。"
@@ -14343,11 +14223,9 @@ msgid ""
 "yesterday)."
 msgstr "绘制每个时间平移序列的完整时间范围，而不是将其截断到主序列。适用于将部分当前期间（例如，截至目前）与完整的前期（例如，昨天全天）进行比较。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Plot the distance (like flight paths) between origin and destination."
-msgstr "绘制起点与终点之间的距离（如飞行路径）。"
+msgstr "绘制起点与终点之间的连线（如航线）。"
 
 msgid ""
 "Plots the individual metrics for each row in the data vertically and "
@@ -14690,11 +14568,9 @@ msgstr "径向"
 msgid "Radius"
 msgstr "半径"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Radius in kilometers"
-msgstr "半径（公里）"
+msgstr "半径（千米）"
 
 msgid "Radius in meters"
 msgstr "半径（米）"
@@ -15419,10 +15295,9 @@ msgstr "资源已附加报表。"
 msgid "Resource was not found."
 msgstr "未找到资源。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# fi, fr, it, ja, lv, mi, nl, ru, sk, sl, tr, uk]
+#, fuzzy
 msgid "Resource was removed before editorship could be verified"
-msgstr "在验证编辑权之前，资源已被移除"
+msgstr "在验证编辑权限之前，资源已被移除"
 
 msgid "Response"
 msgstr "响应"
@@ -15827,13 +15702,12 @@ msgid ""
 "tables explicitly instead."
 msgstr "SQL Lab 无法授权会更改未限定表名解析所用模式的脚本（例如 USE 或 search_path 变更）。请改用显式限定的表名。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid ""
 "SQL Lab cannot authorise a statement that could not be fully parsed. "
 "Qualify tables explicitly and avoid dynamic SQL inside stored-procedure "
 "or vendor-specific calls."
-msgstr "SQL Lab 无法授权无法完全解析的语句。请显式限定表名，并避免在存储过程或供应商特定调用中使用动态 SQL。"
+msgstr "SQL Lab 无法授权未能完整解析的语句。请显式限定表名，并避免在存储过程或供应商特定调用中使用动态 SQL。"
 
 msgid "SQL Lab queries"
 msgstr "SQL Lab 查询"
@@ -16102,10 +15976,9 @@ msgstr "保存中..."
 msgid "Scale and Move"
 msgstr "缩放和移动"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Scale factor applied to metric-driven line widths"
-msgstr "应用于指标驱动线宽的缩放因子"
+msgstr "应用于基于指标的线宽的缩放系数"
 
 msgid "Scale only"
 msgstr "仅缩放"
@@ -16610,15 +16483,16 @@ msgstr "选择格式"
 msgid "Select groups"
 msgstr "选择分组"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "Select layers in the order you want them stacked. First selected appears "
 "at the bottom.Layers let you combine multiple visualizations on one map. "
 "Each layer is a saved deck.gl chart (like scatter plots, polygons, or "
 "arcs) that displays different data or insights. Stack them to reveal "
 "patterns and relationships across your data."
-msgstr "按您想要的堆叠顺序选择图层。第一个选中的图层将显示在底部。图层让您可以在一个地图上组合多个可视化效果。每个图层都是一个已保存的deck.gl图表（如散点图、多边形或弧线），用于显示不同的数据或见解。将它们堆叠起来，以揭示数据中的模式和关系。"
+msgstr ""
+"按所需堆叠顺序选择图层，首个选中的图层显示在最底层。图层可将多个可视化组合到同一张地图上。每个图层都是一个已保存的 deck.gl "
+"图表（如散点图、多边形或弧线），展示不同的数据或洞察。将它们堆叠起来可揭示数据中的模式与关系。"
 
 msgid "Select layers to hide"
 msgstr "选择要隐藏的图层"
@@ -16762,19 +16636,17 @@ msgstr "选择GeoJSON列"
 msgid "Select the legend series to fade."
 msgstr "选择要淡化的图例系列。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid ""
 "Select the map tile provider. MapLibre is open-source and requires no API"
 " key. Mapbox requires MAPBOX_API_KEY to be configured in Superset."
-msgstr "选择地图瓦片提供商。MapLibre 是开源的，无需 API 密钥。Mapbox 需要在 Superset 中配置 MAPBOX_API_KEY。"
+msgstr "选择地图瓦片提供商。MapLibre 开源且无需 API 密钥。Mapbox 需要在 Superset 中配置 MAPBOX_API_KEY。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid ""
 "Select the metric used to determine which color breakpoint range each "
 "path falls into."
-msgstr "选择用于确定每条路径所属颜色断点范围的指标。"
+msgstr "选择用于确定每条路径落入哪个颜色断点范围的指标。"
 
 msgid "Select the type of color scheme to use."
 msgstr "选择要使用的颜色方案类型。"
@@ -17137,9 +17009,6 @@ msgstr "共享查询字段"
 msgid "Sheet name"
 msgstr "工作表名称"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 msgid "Shift + Click to sort by multiple columns"
 msgstr "Shift + 点击可按多列排序"
 
@@ -17770,13 +17639,12 @@ msgstr "排序指标"
 msgid "Sort query by"
 msgstr "按查询排序"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid ""
 "Sort results by series name in ascending order. When combined with \"Sort"
 " by metric\", this acts as a tiebreaker for equal metric values. Adding "
 "this sort may reduce query performance on some databases."
-msgstr "按系列名称升序排列结果。与\"按指标排序\"结合使用时，此选项可作为指标值相同时的决胜排序。添加此排序可能会降低某些数据库的查询性能。"
+msgstr "按系列名称升序排列结果。与“按指标排序”同时使用时，可在指标值相同时作为次级排序。添加此排序可能降低某些数据库的查询性能。"
 
 msgid "Sort rows by"
 msgstr "按行排序"
@@ -18025,9 +17893,9 @@ msgstr "街道"
 msgid "Streets (Carto)"
 msgstr "街道（Carto）"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
+#, fuzzy
 msgid "Streets (OSM)"
-msgstr "街道（OSM）"
+msgstr "Streets（OSM）"
 
 msgid "Strength to pull the graph toward center"
 msgstr "将图形拉向中心"
@@ -18074,19 +17942,17 @@ msgstr "主体"
 msgid "Subject list"
 msgstr "主题列表"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# fr, it, ja, lv, mi, nl, ru, sk, sl, tr, uk]
+#, fuzzy
 msgid "Subject type"
-msgstr "主题类型"
+msgstr "主体类型"
 
 #, fuzzy
 msgid "Subjects"
 msgstr "主体"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# fr, it, ja, lv, mi, nl, ru, sk, sl, tr, uk]
+#, fuzzy
 msgid "Subjects are invalid"
-msgstr "主题无效"
+msgstr "主体无效"
 
 msgid "Submit"
 msgstr "提交"
@@ -18282,11 +18148,9 @@ msgstr "星期二"
 msgid "Tab name"
 msgstr "选项卡名字"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, ja, lv, mi, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "Tab schema is invalid, caused by: %(error)s"
-msgstr "Tab 模式无效，原因：%(error)s"
+msgstr "标签页模式无效，原因：%(error)s"
 
 msgid "Tab settings"
 msgstr "标签页设置"
@@ -18313,12 +18177,11 @@ msgid ""
 "connection, schema, and table name"
 msgstr "找不到 [%(table)s] 表，请仔细检查您的数据库连接、Schema 和 表名"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "Table already exists. You can change your 'if table already exists' "
 "strategy to append or replace or provide a different Table Name to use."
-msgstr "表已存在。您可以将“如果表已存在”的策略更改为追加或替换，或提供不同的表名来使用。"
+msgstr "表已存在。您可以将“如果表已存在”策略改为追加或替换，或提供其他表名。"
 
 msgid "Table cache timeout"
 msgstr "数据库表缓存超时"
@@ -18446,12 +18309,11 @@ msgstr "任务无法更新。"
 msgid "Task dependencies would introduce a cycle."
 msgstr "任务依赖关系会形成循环。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid ""
 "Task is not abortable. The task is in progress but has not registered an "
 "abort handler."
-msgstr "任务不可中止。该任务正在执行中，但尚未注册中止处理程序。"
+msgstr "任务不可中止。该任务正在运行，但尚未注册中止处理程序。"
 
 msgid "Task parameters are invalid."
 msgstr "任务参数无效。"
@@ -18626,28 +18488,25 @@ msgid ""
 "Enable it in the server configuration and restart."
 msgstr "服务器启动时必须开启 ENABLE_EXTENSIONS 功能标志。请在服务器配置中启用该标志并重启。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid ""
 "The GeoJsonLayer takes in GeoJSON formatted data and renders it as "
 "interactive polygons, lines and points (circles, icons and/or texts)."
-msgstr "GeoJsonLayer 接收 GeoJSON 格式的数据，并将其渲染为交互式多边形、线条和点（圆形、图标和/或文本）。"
+msgstr "GeoJsonLayer 接收 GeoJSON 格式的数据，并将其渲染为可交互的多边形、线和小点（圆、图标和/或文本）。"
 
 msgid ""
 "The Global Task Framework is not enabled. Please contact your "
 "administrator to enable the GLOBAL_TASK_FRAMEWORK feature flag."
 msgstr "全局任务框架未启用。请联系管理员启用 GLOBAL_TASK_FRAMEWORK 功能标志。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid ""
 "The Global Task Framework is not enabled. Set GLOBAL_TASK_FRAMEWORK=True "
 "in your feature flags to use @task. See "
 "https://superset.apache.org/docs/configuration/async-queries-celery for "
 "configuration details."
 msgstr ""
-"全局任务框架未启用。请在功能标志中设置 GLOBAL_TASK_FRAMEWORK=True 以使用 @task。配置详情请参见 "
+"全局任务框架未启用。请在功能标志中设置 GLOBAL_TASK_FRAMEWORK=True 以使用 @task。配置详情请参阅 "
 "https://superset.apache.org/docs/configuration/async-queries-celery"
 
 msgid "The Length filter requires a numeric value."
@@ -18672,9 +18531,9 @@ msgstr "PDF 显示 %s 行中的 %s 行。请使用 CSV 或 Excel 导出以获取
 msgid "The SQL query mutator removed all executable statements from this query."
 msgstr "SQL 查询修改器已从此查询中移除所有可执行的语句。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
+#, fuzzy
 msgid "The SSH server host key could not be verified against the expected key."
-msgstr "无法根据预期密钥验证 SSH 服务器主机密钥。"
+msgstr "无法用预期密钥验证 SSH 服务器主机密钥。"
 
 #, fuzzy
 msgid ""
@@ -18936,10 +18795,9 @@ msgstr ""
 "配色方案由相关的看板决定。\n"
 "        在看板属性中编辑配色方案"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "The color used when a value doesn't match any defined breakpoints."
-msgstr "当某个值不匹配任何定义的断点时使用的颜色。"
+msgstr "当值不匹配任何已定义断点时使用的颜色。"
 
 msgid ""
 "The colors of this chart might be overridden by custom label colors of "
@@ -19269,10 +19127,9 @@ msgid ""
 "allows users to define the extent manually."
 msgstr "地图在应用启动时的范围。FIT DATA 会自动设置范围，使所有数据点包含在视口内。CUSTOM 允许用户手动定义范围。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "The feature property to use for point labels"
-msgstr "用于点标签的特征属性"
+msgstr "用于点标签的要素属性"
 
 #, fuzzy
 msgid ""
@@ -19396,13 +19253,12 @@ msgstr "提供的主机名无法解析。"
 msgid "The id of the active chart"
 msgstr "活动图表的ID"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "The image URL of the icon to display for GeoJSON points. Note that the "
 "image URL must conform to the content security policy (CSP) in order to "
 "load correctly."
-msgstr "用于显示GeoJSON点的图标图像URL。请注意，图像URL必须符合内容安全策略（CSP）才能正确加载。"
+msgstr "为 GeoJSON 点显示的图标图片 URL。注意，图片 URL 必须符合内容安全策略（CSP）才能正确加载。"
 
 #, fuzzy
 msgid ""
@@ -19774,11 +19630,11 @@ msgid ""
 " cluster"
 msgstr "单个点的半径（不在聚合群中的点）。一个数值列或“AUTO”，它根据最大的聚合群来缩放点。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
+#, fuzzy
 msgid ""
 "The radius of point features, in the units specified below. The final "
 "rendered size is this value multiplied by Point Radius Scale."
-msgstr "点要素的半径，单位如下所示。最终渲染大小为此值乘以点半径比例。"
+msgstr "点要素的半径，单位见下方。最终渲染大小为此值乘以点半径缩放比例。"
 
 msgid "The report has been created"
 msgstr "报表已创建"
@@ -19803,10 +19659,9 @@ msgid ""
 "function)."
 msgstr "此查询的结果必须可解析为数值，例如 1、1.0 或 \"1\"（兼容 Python 的 float() 函数）。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "The result size exceeds the allowed limit."
-msgstr "结果大小超过了允许的限制。"
+msgstr "结果大小超出允许的限制。"
 
 msgid "The results backend no longer has the data from the query."
 msgstr "结果后端不再拥有来自查询的数据。"
@@ -19865,11 +19720,9 @@ msgid ""
 "used to run this query."
 msgstr "架构 \"%(schema_name)s\" 不存在。必须使用有效的架构来运行此查询。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "The schema of the submitted payload is invalid."
-msgstr "提交的有效载荷模式无效。"
+msgstr "提交的载荷模式无效。"
 
 msgid "The schema was deleted or renamed in the database."
 msgstr "该模式已在数据库中删除或重命名。"
@@ -20177,16 +20030,14 @@ msgstr "要显示的可视化类型"
 msgid "The unit for icon size"
 msgstr "图标大小的单位"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ru, sk, sr, sr_Latn, tr, uk]
 msgid "The unit for label size"
 msgstr "标签尺寸的单位"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
+#, fuzzy
 msgid ""
 "The unit for point radius. Use \"pixels\" for consistent screen-space "
 "sizing regardless of zoom level."
-msgstr "点半径的单位。使用“像素”可确保无论缩放级别如何，屏幕空间大小保持一致。"
+msgstr "点半径的单位。使用“像素”可确保屏幕空间大小不随缩放级别变化。"
 
 msgid "The unit of measure for the specified point radius"
 msgstr "指定点半径的度量单位"
@@ -20222,11 +20073,9 @@ msgid ""
 "can pick another user."
 msgstr "渲染此%s时所使用的权限和数据库凭据对应的用户。应用默认设置使用 ALERT_REPORTS_EXECUTORS。只有管理员可以选择其他用户。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "The user/password combination is not valid (Incorrect password for user)."
-msgstr "用户/密码组合无效（用户密码错误）。"
+msgstr "用户名/密码组合无效（用户密码错误）。"
 
 #, python-format
 msgid "The username \"%(username)s\" does not exist."
@@ -20322,12 +20171,11 @@ msgstr "元素边框的宽度"
 msgid "The width of the lines"
 msgstr "线条的宽度"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid ""
 "The width of the lines as either a fixed value or variable width based on"
 " a metric."
-msgstr "线条的宽度，可以是固定值，也可以是基于指标的变量宽度。"
+msgstr "线条宽度，可以是固定值，也可以是基于指标的可变宽度。"
 
 msgid "Theme"
 msgstr "主题"
@@ -21252,8 +21100,6 @@ msgid ""
 "It can stay empty but will only accept metric items."
 msgstr "这是默认的指标文件夹。其名称不能更改或移除。它可以保持为空，但只能放入指标项。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ro, ru, sk, sr, sr_Latn, tr, uk]
 msgid "This is custom error message for a"
 msgstr "这是针对 a 的自定义错误消息"
 
@@ -22072,12 +21918,11 @@ msgstr "预览请求过多。请稍候片刻后重试。"
 msgid "Too many requests. Please wait and try again."
 msgstr "请求过多，请稍后重试。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Too many sub-slices requested. The maximum allowed is %(max)s, but "
 "%(count)s were requested."
-msgstr "请求的子切片数量过多。最大允许数量为 %(max)s，但实际请求了 %(count)s 个子切片。"
+msgstr "请求的子切片过多。最多允许 %(max)s 个，但请求了 %(count)s 个。"
 
 #, fuzzy, python-format
 msgid "Too many time presets: %s. A dashboard can have at most %s."
@@ -22403,10 +22248,9 @@ msgid ""
 "dimensions. Standardize the source values or add a Time Grain."
 msgstr "无法对齐时间比较，因为时间轴中的不同值在相同维度下被标准化为同一时刻。请统一源数据值，或添加时间粒度。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Unable to calculate such a date delta"
-msgstr "无法计算这样的日期差值"
+msgstr "无法计算这样的日期增量"
 
 msgid "Unable to clear metadata cache"
 msgstr "无法清除元数据缓存"
@@ -22423,18 +22267,17 @@ msgstr "不能连接到数据库\"%(database)s\""
 msgid "Unable to connect to the metadata database."
 msgstr "无法连接到元数据数据库。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid ""
 "Unable to connect. Verify that the following roles are set on the service"
 " account: \"BigQuery Data Viewer\", \"BigQuery Metadata Viewer\", "
 "\"BigQuery Job User\" and the following permissions are set "
 "\"bigquery.readsessions.create\", \"bigquery.readsessions.getData\""
-msgstr "无法连接。请确保服务账号已设置以下角色：\"BigQuery数据查看者\"、\"BigQuery元数据查看者\"、\"BigQuery作业用户\"，并已设置以下权限：\"bigquery.readsessions.create\"、\"bigquery.readsessions.getData\""
+msgstr ""
+"无法连接。请确认服务账号已设置以下角色：\"BigQuery Data Viewer\"、\"BigQuery Metadata "
+"Viewer\"、\"BigQuery Job "
+"User\"，并已设置以下权限：\"bigquery.readsessions.create\"、\"bigquery.readsessions.getData\""
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
 msgid ""
 "Unable to connect. Verify that the following roles are set on the service"
 " account: \"Cloud Datastore Viewer\", \"Cloud Datastore User\", \"Cloud "
@@ -22483,13 +22326,11 @@ msgstr "无法生成下载负载"
 msgid "Unable to generate forecast: %(error)s"
 msgstr "无法生成预测：%(error)s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
 #, fuzzy
 msgid ""
 "Unable to identify temporal column for date range time comparison.Please "
 "ensure your dataset has a properly configured time column."
-msgstr "无法识别用于日期范围时间比较的时间列。请确保您的数据集已正确配置时间列。"
+msgstr "无法识别日期范围时间对比所需的时间列。请确保数据集已正确配置时间列。"
 
 #, python-format
 msgid ""
@@ -22845,12 +22686,11 @@ msgstr "使用 :value 表示筛选边界值。"
 msgid "Use Area Proportions"
 msgstr "使用面积比例"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "Use Handlebars syntax to create custom tooltips. Available variables are "
 "based on your tooltip contents selection above."
-msgstr "使用Handlebars语法创建自定义工具提示。可用变量基于您上方选择的工具提示内容。"
+msgstr "使用 Handlebars 语法创建自定义工具提示。可用变量取决于您上方选择的工具提示内容。"
 
 msgid "Use a dynamic title"
 msgstr "使用动态标题"
@@ -23335,13 +23175,11 @@ msgid ""
 "to emphasize the strength of the link between each pair of groups."
 msgstr "可视化各组之间的相关指标。热图擅长显示两组之间的相关性或强度。颜色用于强调各组之间的联系强度。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid ""
 "Visualize geospatial data like 3D buildings, landscapes, or objects in "
 "grid view."
-msgstr "在网格视图中可视化地理空间数据，如3D建筑、景观或物体。"
+msgstr "以网格视图可视化地理空间数据，例如 3D 建筑、景观或物体。"
 
 #, fuzzy
 msgid ""
@@ -23366,19 +23204,15 @@ msgid ""
 "showcased using bubble color."
 msgstr "在单个图表中跨三维数据（X轴、Y轴和气泡大小）可视化指标。同一组中的气泡可以使用气泡颜色显示。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Visualizes connected points, which form a path, on a map."
-msgstr "在地图上可视化连接的点，这些点形成一条路径。"
+msgstr "在地图上可视化由相连的点组成的路径。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid ""
 "Visualizes geographic areas from your data as polygons on a Mapbox "
 "rendered map. Polygons can be colored using a metric."
-msgstr "将数据中的地理区域以多边形形式可视化在Mapbox渲染的地图上。多边形可使用指标进行着色。"
+msgstr "将数据中的地理区域以多边形形式可视化在由 Mapbox 渲染的地图上。多边形可按指标着色。"
 
 msgid ""
 "Visualizes how a metric has changed over a time using a color scale and a"
@@ -24144,25 +23978,23 @@ msgstr "您正在导入一个或多个已存在的主题。覆盖可能会导致
 msgid "You are not an editor of this theme - Read Only"
 msgstr "您不是此主题的编辑者，当前为只读状态"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "You are viewing this chart in a dashboard context with labels shared "
 "across multiple charts.\n"
 "        The color scheme selection is disabled."
 msgstr ""
-"您正在看板上下文中查看此图表，标签与多个图表共享。\n"
+"您正在看板上下文中查看此图表，标签在多个图表间共享。\n"
 "        颜色方案选择已禁用。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "You are viewing this chart in the context of a dashboard that is directly"
 " affecting its colors.\n"
 "        To edit the color scheme, open this chart outside of the "
 "dashboard."
 msgstr ""
-"您正在查看的图表位于一个直接影响其颜色的看板上下文中。\n"
+"您正在一个直接影响其颜色的看板上下文中查看此图表。\n"
 "        要编辑配色方案，请在看板外打开此图表。"
 
 msgid "You can"
@@ -24301,9 +24133,9 @@ msgstr "您没有编辑此图表的权限"
 msgid "You don't have access to annotation layers"
 msgstr "您无权访问注释层"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
+#, fuzzy
 msgid "You don't have access to one or more of the referenced datasources."
-msgstr "您没有访问其中一个或多个所引用数据源的权限。"
+msgstr "您无权访问一个或多个引用的数据源。"
 
 msgid "You don't have access to this chart's data"
 msgstr "您无权访问此图表的数据"
@@ -24446,9 +24278,9 @@ msgid ""
 "dataset editor to request modifications or edit access."
 msgstr "您必须是数据集编辑者才能编辑。请联系数据集编辑者申请修改或编辑权限。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja, tr]
+#, fuzzy
 msgid "You must change your password before continuing."
-msgstr "继续之前，您必须更改密码。"
+msgstr "继续之前，您必须先更改密码。"
 
 msgid "You must pick a name for the new dashboard"
 msgstr "您必须为新的看板选择一个名称"
@@ -24460,12 +24292,13 @@ msgstr "必须先成功运行查询"
 msgid "You need access to the following database: %(name)s"
 msgstr "您需要以下数据库的访问权限：%(name)s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "You need access to the following tables: %(tables)s, "
 "'all_database_access' or 'all_datasource_access' permission"
-msgstr "您需要访问以下表的权限：%(tables)s、'all_database_access' 或 'all_datasource_access'"
+msgstr ""
+"您需要访问以下表的权限：%(tables)s，或拥有 'all_database_access' 或 "
+"'all_datasource_access' 权限"
 
 msgid "You need to"
 msgstr "您需要"
@@ -24656,7 +24489,6 @@ msgid ""
 "password. Contact an administrator."
 msgstr "您的角色无权访问更改密码所需的个人资料页面，请联系管理员。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
 msgid "Your session has ended. Please sign in again."
 msgstr "您的会话已结束，请重新登录。"
 
@@ -24743,7 +24575,6 @@ msgstr "如果使用了分组，`count` 为 COUNT(*)。数值列将使用聚合�
 msgid "`operation` property of post processing object undefined"
 msgstr "`operation` 后处理对象的属性未定义"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [no refs]
 #, python-format
 msgid "`periods` must be between 1 and %(max)s"
 msgstr "`periods` 必须介于 1 和 %(max)s 之间"
@@ -24765,9 +24596,9 @@ msgstr "`row_offset` 必须大于或等于0"
 msgid "`width` must be greater or equal to 0"
 msgstr "`width` 必须大于或等于0"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
+#, fuzzy
 msgid "`window` must be between 1 and 10000"
-msgstr "`window` 必须介于 1 和 10000 之间。"
+msgstr "`window` 必须介于 1 和 10000 之间"
 
 msgid "a dataset"
 msgstr "一个数据集"
@@ -24931,21 +24762,12 @@ msgstr "点击这里"
 msgid "close"
 msgstr "关闭"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 msgid "code ISO 3166-1 alpha-2 (cca2)"
 msgstr "代码 ISO 3166-1 alpha-2 (cca2)"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 msgid "code ISO 3166-1 alpha-3 (cca3)"
 msgstr "代码 ISO 3166-1 alpha-3 (cca3)"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 msgid "code International Olympic Committee (cioc)"
 msgstr "代码 国际奥林匹克委员会 (cioc)"
 
@@ -25296,9 +25118,6 @@ msgstr "从今天起"
 msgid "function type icon"
 msgstr "函数类型图标"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 msgid "geohash (square)"
 msgstr "geohash（方形）"
 
@@ -25508,11 +25327,9 @@ msgstr "名称"
 msgid "nativeFilters must be a list"
 msgstr "nativeFilters 必须是一个列表"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
-#, python-format
+#, fuzzy, python-format
 msgid "nativeFilters[%(idx)s] missing required keys: %(keys)s"
-msgstr "nativeFilters[%(idx)s]缺少必要键：%(keys)s"
+msgstr "nativeFilters[%(idx)s] 缺少必需键：%(keys)s"
 
 #, python-format
 msgid "nativeFilters[%(idx)s] must be an object"
@@ -25522,8 +25339,6 @@ msgstr "nativeFilters[%(idx)s] 必须是一个对象"
 msgid "nativeFilters[%(idx)s].filterValues must be a list"
 msgstr "nativeFilters[%(idx)s].filterValues 必须是一个列表"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
 #, python-format
 msgid ""
 "nativeFilters[%(idx)s].nativeFilterId '%(filter_id)s' does not exist on "
