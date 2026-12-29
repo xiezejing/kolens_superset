@@ -166,17 +166,13 @@ msgstr " 查看查询详情"
 msgid "!= (Is not equal)"
 msgstr "不等于（!=）"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "\"%s\" is now the system dark theme"
-msgstr "\"%s\"现在是系统的深色主题"
+msgstr "“%s”现已成为系统深色主题"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "\"%s\" is now the system default theme"
-msgstr "\"%s\" 现在是系统默认主题"
+msgstr "“%s”现已成为系统默认主题"
 
 #, no-python-format
 msgid "% calculation"
@@ -343,8 +339,6 @@ msgstr ""
 msgid "%(global)s and %(dashboard)s; both enforced"
 msgstr "%(global)s 和 %(dashboard)s；两者均强制执行"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
 #, python-format
 msgid "%(label)s file"
 msgstr "%(label)s 文件"
@@ -645,8 +639,6 @@ msgstr "%s 已选（物理）"
 msgid "%s Selected (Virtual)"
 msgstr "%s 已选（虚拟）"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, es, sr,
-# sr_Latn]
 #, python-format
 msgid "%s Semantic View"
 msgstr "%s 语义视图"
@@ -890,20 +882,14 @@ msgstr[0] "%s 秒"
 msgid "%s selected"
 msgstr "已选择 %s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, es, sr,
-# sr_Latn]
 #, python-format
 msgid "%s semantic view(s) added"
 msgstr "已添加 %s 个语义视图"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, es, sr,
-# sr_Latn]
 #, python-format
 msgid "%s semantic view(s) failed to add"
 msgstr "%s 个语义视图添加失败"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
 #, python-format
 msgid "%s semantic view(s) failed to add: %s"
 msgstr "%s 个语义视图添加失败：%s"
@@ -1043,10 +1029,9 @@ msgstr ""
 msgid "+ %s more"
 msgstr "+ 还有 %s 个"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ", then paste the JSON below. See our"
-msgstr "，然后粘贴下面的 JSON。请参阅我们的"
+msgstr "，然后粘贴下方 JSON。请参阅我们的"
 
 msgid ""
 "-- Note: Unless you save your query, these tabs will NOT persist if you "
@@ -1079,11 +1064,9 @@ msgid "... and %s other"
 msgid_plural "... and %s others"
 msgstr[0] "……以及其他 %s 个"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "... and %s others"
-msgstr "... 以及另外 %s 人"
+msgstr "……以及另外 %s 人"
 
 msgid "0 Selected"
 msgstr "0个被选中"
@@ -1826,15 +1809,13 @@ msgstr "API 密钥创建成功"
 msgid "API key name is required"
 msgstr "API 密钥名称是必填项"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, ja, sr,
-# sr_Latn]
+#, fuzzy
 msgid "API key revoked successfully"
-msgstr "API 密钥已成功撤销"
+msgstr "API 密钥撤销成功"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, es, sr,
-# sr_Latn]
+#, fuzzy
 msgid "API keys allow scoped programmatic access to Superset."
-msgstr "API密钥允许对Superset进行作用域化的编程访问。"
+msgstr "API 密钥可用于以限定范围的方式对 Superset 进行编程访问。"
 
 msgid "APR"
 msgstr "四月"
@@ -2326,12 +2307,11 @@ msgstr "受影响数据集"
 msgid "After"
 msgstr "之后"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "After making the changes, copy the query and paste in the virtual dataset"
 " SQL snippet settings."
-msgstr "做出更改后，复制查询并粘贴到虚拟数据集SQL代码片段的设置中。"
+msgstr "修改完成后，请复制查询并粘贴到虚拟数据集的 SQL 片段设置中。"
 
 #, fuzzy, python-format
 msgid "After the latest end allowed (%(date)s)"
@@ -2559,13 +2539,10 @@ msgstr "允许 CREATE TABLE AS"
 msgid "Allow CREATE VIEW AS"
 msgstr "允许 CREATE VIEW AS"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Allow DDL and DML"
-msgstr "允许DDL和DML"
+msgstr "允许 DDL 和 DML"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
 msgid "Allow changing catalogs"
 msgstr "允许更改目录"
 
@@ -2600,13 +2577,14 @@ msgstr "允许上传文件到数据库"
 msgid "Allow node selections"
 msgstr "允许节点选择"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "Allow the execution of DDL (Data Definition Language: CREATE, DROP, "
 "TRUNCATE, etc.) and DML (Data Modification Language: INSERT, UPDATE, "
 "DELETE, etc)"
-msgstr "允许执行DDL（数据定义语言：CREATE、DROP、TRUNCATE等）和DML（数据修改语言：INSERT、UPDATE、DELETE等）"
+msgstr ""
+"允许执行 DDL（数据定义语言：CREATE、DROP、TRUNCATE 等）和 DML（数据修改语言：INSERT、UPDATE、DELETE "
+"等）"
 
 #, fuzzy
 msgid "Allow these addresses in your firewall or network policy."
@@ -2795,19 +2773,13 @@ msgstr "获取可用主题时出错"
 msgid "An error occurred while fetching available views"
 msgstr "获取可用视图时发生错误"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fi, fr, it, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn,
-# th, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "An error occurred while fetching chart editor values: %s"
-msgstr "获取图表编辑器值时出错：%s"
+msgstr "获取图表编辑者值时出错：%s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fi, fr, it, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn,
-# th, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "An error occurred while fetching chart viewer values: %s"
-msgstr "获取图表查看器值时出错：%s"
+msgstr "获取图表查看者值时出错：%s"
 
 msgid "An error occurred while fetching connections"
 msgstr "获取连接时发生错误"
@@ -2816,16 +2788,10 @@ msgstr "获取连接时发生错误"
 msgid "An error occurred while fetching created by values: %s"
 msgstr "获取创建者值时发生错误：%s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fi, fr, it, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn,
-# th, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "An error occurred while fetching dashboard editor values: %s"
-msgstr "获取看板编辑器值时出错：%s"
+msgstr "获取看板编辑者值时出错：%s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fi, fr, it, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn,
-# th, tr, uk]
 #, python-format
 msgid "An error occurred while fetching dashboard viewer values: %s"
 msgstr "获取看板查看者值时出错：%s"
@@ -2849,23 +2815,17 @@ msgstr "获取数据库信息时出错：%s"
 msgid "An error occurred while fetching dataset datasource values: %s"
 msgstr "获取数据集数据源信息时出错： %s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fi, fr, it, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn,
-# th, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "An error occurred while fetching dataset editor values: %s"
-msgstr "获取数据集编辑器值时出错： %s"
+msgstr "获取数据集编辑者值时出错：%s"
 
 #, python-format
 msgid "An error occurred while fetching dataset related data: %s"
 msgstr "获取数据集相关数据时出错：%s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fi, fr, it, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn,
-# th, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "An error occurred while fetching editor values: %s"
-msgstr "获取编辑器值时出错：%s"
+msgstr "获取编辑者值时出错：%s"
 
 msgid "An error occurred while fetching function names."
 msgstr "获取函数名称时出错。"
@@ -2941,11 +2901,11 @@ msgstr "导入 %s 时出错：%s"
 msgid "An error occurred while importing CSS templates: %s"
 msgstr "导入 CSS 模板时出错：%s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
+#, fuzzy
 msgid ""
 "An error occurred while loading SQL Lab. This may be caused by a "
 "corrupted query state."
-msgstr "加载 SQL Lab 时出错。这可能是由损坏的查询状态导致的。"
+msgstr "加载 SQL Lab 时出错，可能是查询状态损坏所致。"
 
 msgid "An error occurred while loading dashboard information."
 msgstr "加载看板信息时出错"
@@ -3159,8 +3119,6 @@ msgstr "该数据集正在执行另一次保存操作，请重新发起当前请
 msgid "Another tab at this level already uses this URL name."
 msgstr "此级别的另一个标签页已使用此 URL 名称。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
 msgid "Ant Design Theme Editor"
 msgstr "Ant Design 主题编辑器"
 
@@ -3175,17 +3133,15 @@ msgid ""
 "dashboard's individual charts"
 msgstr "此处选择的任何调色板都将覆盖应用于此看板的各个图表的颜色"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "Any dashboards using these themes will be automatically dissociated from "
 "them."
-msgstr "任何使用这些主题的看板将自动与它们解除关联。"
+msgstr "所有使用这些主题的看板都将自动解除与这些主题的关联。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Any dashboards using this theme will be automatically dissociated from it."
-msgstr "任何使用此主题的看板都将自动与其解除关联。"
+msgstr "所有使用此主题的看板都将自动解除与该主题的关联。"
 
 #, fuzzy
 msgid "Any database with a SQLAlchemy URI can be added."
@@ -3407,19 +3363,17 @@ msgstr "确定要删除选中的用户吗？"
 msgid "Are you sure you want to overwrite this dataset?"
 msgstr "确定要覆盖此数据集吗？"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "Are you sure you want to remove the system dark theme? The application "
 "will fall back to the configuration file dark theme."
-msgstr "您确定要移除系统深色主题吗？应用程序将回退到配置文件中的深色主题。"
+msgstr "确定要移除系统深色主题吗？应用将回退到配置文件中的深色主题。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "Are you sure you want to remove the system default theme? The application"
 " will fall back to the configuration file default."
-msgstr "您确定要移除系统默认主题吗？应用程序将回退到配置文件默认设置。"
+msgstr "确定要移除系统默认主题吗？应用将回退到配置文件中的默认主题。"
 
 msgid ""
 "Are you sure you want to revoke this API key? This action cannot be "
@@ -3429,21 +3383,17 @@ msgstr "确定要撤销此API密钥吗？此操作无法撤销。"
 msgid "Are you sure you want to save and apply changes?"
 msgstr "确实要保存并应用更改吗？"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Are you sure you want to set \"%s\" as the system dark theme? This will "
 "apply to all users who haven't set a personal preference."
-msgstr "您确定要将\"%s\"设置为系统深色主题吗？这将应用于所有未设置个人偏好的用户。"
+msgstr "确定要将“%s”设为系统深色主题吗？这将应用于所有尚未设置个人偏好的用户。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Are you sure you want to set \"%s\" as the system default theme? This "
 "will apply to all users who haven't set a personal preference."
-msgstr "您确定要将\"%s\"设置为系统默认主题吗？这将应用于所有未设置个人偏好的用户。"
+msgstr "确定要将“%s”设为系统默认主题吗？这将应用于所有尚未设置个人偏好的用户。"
 
 msgid "Area"
 msgstr "面积图"
@@ -3502,10 +3452,9 @@ msgstr "八月"
 msgid "Authentication method"
 msgstr "认证方式"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, fr, ja,
-# lv, ru, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Authorization Request URI"
-msgstr "授权请求URI"
+msgstr "授权请求 URI"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fa, fr, ja, lv, mi, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
@@ -3924,11 +3873,9 @@ msgstr "桶分割点"
 msgid "Bulk select"
 msgstr "批量选择"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Bulk tag"
-msgstr "批量添加标签"
+msgstr "批量打标签"
 
 msgid "Bullet Chart"
 msgstr "子弹图"
@@ -4059,12 +4006,11 @@ msgstr "缓存超时（秒）"
 msgid "Cache cleared; reload to fetch metadata"
 msgstr "缓存已清空，请重新加载以获取元数据"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "Cache data separately for each user based on their data access roles and "
 "permissions. When disabled, a single cache will be used for all users."
-msgstr "根据用户的数据访问角色和权限，为每个用户单独缓存数据。禁用后，所有用户将使用同一个缓存。"
+msgstr "按用户的数据访问角色和权限分别缓存数据。禁用后，所有用户共用同一份缓存。"
 
 msgid "Cache hits"
 msgstr "缓存命中"
@@ -4170,10 +4116,9 @@ msgstr "取消任务"
 msgid "Cancel query on window unload event"
 msgstr "当窗口关闭时取消查询"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, es, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Cancellation not available due to missing abort handler"
-msgstr "由于缺少中止处理程序，无法取消"
+msgstr "缺少中止处理程序，无法取消"
 
 msgid "Candlestick"
 msgstr "K线"
@@ -4225,21 +4170,18 @@ msgstr "无法删除语义视图"
 msgid "Cannot delete system themes"
 msgstr "无法删除系统主题"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Cannot delete theme that is set as system default or dark theme"
-msgstr "无法删除设置为系统默认或深色主题的主题"
+msgstr "不能删除已设为系统默认或深色主题的主题"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
 # ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
 msgid "Cannot delete theme that is set as system default or dark theme."
 msgstr "无法删除设置为系统默认或深色主题的主题。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "Cannot find the table (%s) metadata."
-msgstr "找不到表 (%s) 的元数据。"
+msgstr "无法找到表（%s）的元数据。"
 
 #, fuzzy, python-format
 msgid ""
@@ -5021,8 +4963,6 @@ msgstr "清除缓存的元数据，以便下次使用时重新获取。"
 msgid "Clear default dark theme"
 msgstr "清除默认深色主题"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, ru, sk, sr, sr_Latn, tr, uk]
 msgid "Clear default light theme"
 msgstr "清除默认浅色主题"
 
@@ -5683,17 +5623,13 @@ msgstr "确认保存"
 msgid "Confirm the new password"
 msgstr "确认新密码"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Confirm the user's password"
-msgstr "确认用户密码"
+msgstr "确认用户的密码"
 
 msgid "Connect"
 msgstr "连接"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 msgid "Connect Google Sheet"
 msgstr "连接 Google 表格"
 
@@ -5837,8 +5773,6 @@ msgstr "复制"
 msgid "Copy IP addresses"
 msgstr "复制 IP 地址"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
 msgid "Copy SELECT statement"
 msgstr "复制 SELECT 语句"
 
@@ -5875,7 +5809,6 @@ msgstr "将分区查询复制到剪贴板"
 msgid "Copy permalink to clipboard"
 msgstr "将永久链接复制到剪贴板"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: lv]
 msgid "Copy query"
 msgstr "复制查询"
 
@@ -5980,7 +5913,6 @@ msgstr "未找到%s"
 msgid "Could not import %(asset)s. %(recovery)s Reference: %(reference)s"
 msgstr "无法导入 %(asset)s。%(recovery)s 参考编号：%(reference)s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
 msgid "Could not load SQL Lab"
 msgstr "无法加载 SQL Lab"
 
@@ -6363,8 +6295,6 @@ msgstr "使用Handlebars模板语法自定义单元格标题。可用变量：{{
 msgid "Customize columns"
 msgstr "自定义列"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
 msgid "Customize data source, filters, and layout."
 msgstr "自定义数据源、筛选器和布局。"
 
@@ -6440,10 +6370,9 @@ msgstr "数据库列 %(col_name)s 存在未知类型：%(value_type)s"
 msgid "DB engine"
 msgstr "数据库引擎"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "DD/MM format dates, international and European format"
-msgstr "DD/MM 格式日期，国际与欧洲格式"
+msgstr "DD/MM 格式日期（国际及欧洲格式）"
 
 msgid "DEC"
 msgstr "十二月"
@@ -7159,15 +7088,13 @@ msgid ""
 " a given threshold range."
 msgstr "定义等高线图层。等值线代表一组线段的集合，这些线段将高于和低于给定阈值的区域分隔开来。等值带代表一组多边形的集合，用以填充包含在给定阈值范围内的区域。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Define delivery schedule, timezone, and frequency settings."
-msgstr "定义配送计划、时区和频率设置。"
+msgstr "定义投递调度、时区和频率设置。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Define the database, SQL query, and triggering conditions for alert."
-msgstr "定义数据库、SQL查询和告警触发条件。"
+msgstr "定义数据库、SQL 查询和告警触发条件。"
 
 msgid "Defined through system configuration."
 msgstr "通过系统配置定义。"
@@ -7860,10 +7787,9 @@ msgstr "下载 Excel 文件"
 msgid "Download as Image"
 msgstr "下载为图片"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Download is on the way"
-msgstr "下载正在进行中"
+msgstr "下载即将开始"
 
 msgid "Download reason"
 msgstr "下载原因"
@@ -7874,13 +7800,11 @@ msgstr "下载为CSV"
 msgid "Download to client"
 msgstr "下载到客户端"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Downloading %(rows)s rows based on the LIMIT configuration. If you want "
 "the entire result set, you need to adjust the LIMIT."
-msgstr "根据 LIMIT 配置，正在下载 %(rows)s 行数据。如需获取完整结果集，请调整 LIMIT 值。"
+msgstr "将根据 LIMIT 配置下载 %(rows)s 行。如需完整结果集，请调整 LIMIT 值。"
 
 msgid "Draft"
 msgstr "草稿"
@@ -7973,12 +7897,11 @@ msgid ""
 "dimension value."
 msgstr "由于此图表未按维度值对数据进行分组，因此钻取详情的功能已被禁用。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "Drill to detail is disabled for this database. Change the database "
 "settings to enable it."
-msgstr "此数据库已禁用向下钻取详细信息。请更改数据库设置以启用此功能。"
+msgstr "此数据库已禁用钻取到明细。请修改数据库设置以启用。"
 
 msgid "Drill to detail is not available for this datasource type."
 msgstr "该数据源类型不支持下钻查看明细。"
@@ -8370,8 +8293,6 @@ msgstr "电子邮件收件人"
 msgid "Email reports active"
 msgstr "邮件报表已激活"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
 msgid "Email subject name (optional)"
 msgstr "邮件主题名称（可选）"
 
@@ -8634,10 +8555,9 @@ msgstr "全屏"
 msgid "Enter group name"
 msgstr "输入分组名称"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Enter minimum and maximum values for the range filter"
-msgstr "输入范围筛选器的最小值和最大值"
+msgstr "请输入范围筛选器的最小值和最大值"
 
 msgid "Enter one to three existing partition keys."
 msgstr "输入1至3个已存在的分区键。"
@@ -8691,10 +8611,9 @@ msgstr "输入用户的姓氏"
 msgid "Enter the user's password"
 msgstr "输入用户密码"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Enter the user's username"
-msgstr "输入用户的用户名"
+msgstr "输入该用户的用户名"
 
 #, fuzzy
 msgid "Enter the values that were masked on export to import this database."
@@ -8717,10 +8636,9 @@ msgstr "输入您的 %(provider)s 连接详情"
 msgid "Enter your current password"
 msgstr "输入您的当前密码"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Enter your login and password below:"
-msgstr "请在下方输入您的登录名和密码："
+msgstr "请在下方输入登录名和密码："
 
 msgid "Entity"
 msgstr "实体"
@@ -8942,10 +8860,9 @@ msgstr "Excel上传"
 msgid "Exclude selected values"
 msgstr "排除选定的值"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# fr, it, ja, lv, mi, nl, ru, sk, sl, tr, uk]
+#, fuzzy
 msgid "Excluded subjects"
-msgstr "排除的主题"
+msgstr "排除的主体"
 
 msgid "Execute using my permissions"
 msgstr "使用我的权限执行"
@@ -9231,8 +9148,6 @@ msgstr "扩展加载失败：%s"
 msgid "Extent"
 msgstr "范围"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
 msgid "External link warning"
 msgstr "外部链接警告"
 
@@ -9290,8 +9205,6 @@ msgstr "因子"
 msgid "Factor to multiply the metric by"
 msgstr "用于乘以指标值的因子"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
 msgid "Fail login count"
 msgstr "登录失败次数"
 
@@ -9305,10 +9218,9 @@ msgstr "检索结果失败"
 msgid "Failed to add %s: %s"
 msgstr "添加 %s 失败：%s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Failed to apply theme: Invalid JSON"
-msgstr "应用主题失败：无效的 JSON"
+msgstr "应用主题失败：JSON 无效"
 
 msgid "Failed to copy API key to clipboard"
 msgstr "无法将API密钥复制到剪贴板"
@@ -9366,31 +9278,24 @@ msgstr "获取API密钥失败"
 msgid "Failed to fetch user info: %s"
 msgstr "获取用户信息失败：%s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Failed to generate chart edit URL"
-msgstr "生成图表编辑URL失败"
+msgstr "生成图表编辑 URL 失败"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
-#, python-format
+#, fuzzy, python-format
 msgid "Failed to generate download: %s"
-msgstr "生成下载失败：%s"
+msgstr "生成下载内容失败：%s"
 
 msgid "Failed to load OAuth2 tokens."
 msgstr "加载 OAuth2 令牌失败。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Failed to load chart data"
-msgstr "加载图表数据失败"
+msgstr "图表数据加载失败"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Failed to load chart data."
-msgstr "加载图表数据失败。"
+msgstr "图表数据加载失败。"
 
 #, python-format
 msgid "Failed to load columns for %s %s"
@@ -9421,19 +9326,16 @@ msgstr "加载版本历史失败"
 msgid "Failed to load version preview"
 msgstr "加载版本预览失败"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Failed to open file. Please try again."
-msgstr "无法打开文件。请重试。"
+msgstr "文件打开失败，请重试。"
 
 msgid "Failed to reload the restored version"
 msgstr "重新加载已恢复的版本失败"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ro, ru, sk, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "Failed to remove system dark theme: %s"
-msgstr "移除系统深色主题失败：%s"
+msgstr "系统深色主题移除失败：%s"
 
 #, python-format
 msgid "Failed to remove system default theme: %s"
@@ -9467,16 +9369,13 @@ msgstr "保存交叉筛选作用域失败"
 msgid "Failed to save cross-filters setting"
 msgstr "保存交叉筛选设置失败"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Failed to set local theme: Invalid JSON configuration"
-msgstr "设置本地主题失败：无效的JSON配置"
+msgstr "本地主题设置失败：JSON 配置无效"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ro, ru, sk, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "Failed to set system dark theme: %s"
-msgstr "设置系统深色主题失败：%s"
+msgstr "系统深色主题设置失败：%s"
 
 #, python-format
 msgid "Failed to set system default theme: %s"
@@ -9582,12 +9481,11 @@ msgstr "语义视图中缺少字段：%(invalid_columns)s。请从语义视图�
 msgid "File extension is not allowed."
 msgstr "文件扩展名不允许。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "File handling is not supported in this browser. Please use a modern "
 "browser like Chrome or Edge."
-msgstr "此浏览器不支持文件处理。请使用Chrome或Edge等现代浏览器。"
+msgstr "当前浏览器不支持文件处理。请使用 Chrome 或 Edge 等现代浏览器。"
 
 msgid "File name"
 msgstr "文件名"
@@ -9617,10 +9515,9 @@ msgid ""
 "early."
 msgstr "在图表的整个时间范围内填补缺失的时间段，而不只是填补第一个与最后一个数据点之间的缺失时间段。当数据开始较晚或结束较早时，可使序列覆盖所选的完整时间范围。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Fill out the registration form"
-msgstr "填写注册表单"
+msgstr "请填写注册表单"
 
 msgid "Fill the entire time range"
 msgstr "填补整个时间范围"
@@ -9891,12 +9788,14 @@ msgstr "对于 Trino，描述嵌套 ROW 类型的完整模式，使用点号路�
 msgid "For further instructions, consult the"
 msgstr "如需进一步说明，请参阅"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, ja, tr]
+#, fuzzy
 msgid ""
 "For regular filters, these are the subjects (users, roles, groups) this "
 "filter will be applied to. For base filters, these are the subjects that "
 "the filter DOES NOT apply to, e.g. Admin if admin should see all data."
-msgstr "对于常规筛选器，这些是此筛选器将应用于的主体（用户、角色、组）。对于基本筛选器，这些是筛选器不适用的主体，例如，如果管理员应查看所有数据，则Admin不适用。"
+msgstr ""
+"对于常规筛选器，这些是此筛选器将应用的主体（用户、角色、组）。对于基础筛选器，这些是筛选器不适用于的主体，例如若管理员应查看全部数据，则 "
+"Admin 不适用。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
 # ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -9911,8 +9810,6 @@ msgstr "强制"
 msgid "Force Time Grain as Max Interval"
 msgstr "强制时间粒度作为最大间隔"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
 msgid "Force abort (stops task for all subscribers)"
 msgstr "强制中止（停止所有订阅者的任务）"
 
@@ -10574,12 +10471,11 @@ msgid ""
 "it sorts the results ascending."
 msgstr "如果启用，此控件将对结果/值进行降序排序，否则将进行升序排序。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "If it stays empty, it won't be saved and will be removed from the list. "
 "To remove folders, move metrics and columns to other folders."
-msgstr "如果保持为空，则不会被保存，并将从列表中移除。要删除文件夹，请将指标和列移动到其他文件夹。"
+msgstr "若保持为空，则不会保存并从列表中移除。要移除文件夹，请将指标和列移到其他文件夹。"
 
 msgid "If table already exists"
 msgstr "如果表已存在"
@@ -10694,12 +10590,11 @@ msgstr "进行中"
 msgid "In Range"
 msgstr "在范围内"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "In order to connect to non-public sheets you need to either provide a "
 "service account or configure an OAuth2 client."
-msgstr "为了连接到非公开表格，您需要提供服务账号或配置OAuth2客户端。"
+msgstr "要连接非公开表格，您需要提供服务账号或配置 OAuth2 客户端。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
 # ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -11154,12 +11049,11 @@ msgstr "Issue 1000 - 数据集太大，无法进行查询。"
 msgid "Issue 1001 - The database is under an unusual load."
 msgstr "Issue 1001 - 数据库负载异常。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "It won't be removed even if empty. It won't be shown in chart editing "
 "view if empty."
-msgstr "即使为空也不会被移除。如果为空，则不会在图表编辑视图中显示。"
+msgstr "即使为空也不会移除；若为空，则不会显示在图表编辑视图中。"
 
 #, python-format
 msgid "Item updated: %s"
@@ -11254,10 +11148,9 @@ msgstr "密钥对"
 msgid "Keyboard shortcuts"
 msgstr "键盘快捷键"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Keys are shown only once at creation. Store them securely."
-msgstr "密钥仅在创建时显示一次。请妥善保管。"
+msgstr "密钥仅在创建时显示一次，请妥善保管。"
 
 msgid "Kilometers"
 msgstr "千米"
@@ -11301,10 +11194,9 @@ msgstr "标签颜色"
 msgid "Label descending"
 msgstr "标签降序"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Label for the index column. Don't use an existing column name."
-msgstr "索引列的标签。不要使用现有的列名。"
+msgstr "索引列的标签。请勿使用已有的列名。"
 
 msgid "Label for your query"
 msgstr "为您的查询设置标签"
@@ -13429,10 +13321,9 @@ msgstr "不是有效的映射类型。"
 msgid "Not added to any dashboard"
 msgstr "没有添加到任何看板"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Not all required fields are complete. Please provide the following:"
-msgstr "并非所有必填字段都已填写。请提供以下内容："
+msgstr "并非所有必填字段都已填写。请补充以下内容："
 
 msgid "Not authorized"
 msgstr "未授权"
@@ -13764,10 +13655,9 @@ msgid ""
 "certificate. Paste the CA_BUNDLE contents."
 msgstr "仅当服务器使用私有 CA 或自签名证书时需要。请粘贴 CA_BUNDLE 内容。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Only proceed if you trust the destination or its source."
-msgstr "仅当您信任目标或其来源时才继续。"
+msgstr "仅当您信任该目标或其来源时才继续。"
 
 msgid ""
 "Only show the total value on the stacked chart, and not show on the "
@@ -13853,13 +13743,13 @@ msgstr "作为新看板打开"
 msgid "Open canvas"
 msgstr "打开画布"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
+#, fuzzy
 msgid "Open chart in new tab"
-msgstr "在新选项卡中打开图表"
+msgstr "在新标签页中打开图表"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja]
+#, fuzzy
 msgid "Open dashboard in new tab"
-msgstr "在新选项卡中打开看板"
+msgstr "在新标签页中打开看板"
 
 msgid "Open filters"
 msgstr "打开筛选器"
@@ -14414,11 +14304,9 @@ msgstr "周期数不得超过 %(max)s"
 msgid "Permissions"
 msgstr "权限"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "Permissions successfully synced for %s"
-msgstr "权限已成功同步到 %s"
+msgstr "已成功同步 %s 的权限"
 
 msgid "Person or group that has certified this chart."
 msgstr "认证此图表的个人或组。"
@@ -14611,10 +14499,9 @@ msgstr "请输入有效的邮箱地址"
 msgid "Please enter a valid email address"
 msgstr "请输入有效的电子邮件地址"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Please enter valid text. Spaces alone are not permitted."
-msgstr "请输入有效文本。仅包含空格是不允许的。"
+msgstr "请输入有效文本，不能仅包含空格。"
 
 msgid "Please enter your email"
 msgstr "请输入邮箱"
@@ -14905,10 +14792,9 @@ msgstr "属性已更新"
 msgid "Proportional"
 msgstr "比例"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Public and privately shared sheets"
-msgstr "公开和私下共享的表格"
+msgstr "公开共享和私有共享的表格"
 
 msgid "Publicly shared sheets only"
 msgstr "仅公开共享的表格"
@@ -15909,10 +15795,9 @@ msgstr "撤销"
 msgid "Revoke API Key"
 msgstr "撤销 API 密钥"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, ja, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Revoke this API key"
-msgstr "撤销此API密钥"
+msgstr "撤销此 API 密钥"
 
 msgid "Revoked"
 msgstr "已吊销"
@@ -15953,11 +15838,9 @@ msgstr "从右到左"
 msgid "Right value"
 msgstr "右侧的值"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Right-click on a dimension value to drill to detail by that value."
-msgstr "右键单击维度值以按该值向下钻取到详细信息。"
+msgstr "右键点击维度值，可按该值钻取到明细。"
 
 msgid "Role"
 msgstr "角色"
@@ -16380,10 +16263,9 @@ msgid ""
 "saved columns, and this mapping uses one that has not been saved yet."
 msgstr "请先保存数据集，再预览此映射。预览基于已保存的列运行，而此映射使用了尚未保存的列。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Save this API key securely"
-msgstr "安全保存此API密钥"
+msgstr "请妥善保存此 API 密钥"
 
 msgid "Save this query as a virtual dataset to continue exploring"
 msgstr "将这个查询保存为虚拟数据集以继续探索"
@@ -17430,10 +17312,9 @@ msgstr "在部署配置中设置。更改后需要重启。"
 msgid "Set local theme for testing"
 msgstr "设置用于测试的本地主题"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Set local theme for testing (preview only)"
-msgstr "设置本地主题以进行测试（仅预览）"
+msgstr "设置本地主题用于测试（仅预览）"
 
 msgid "Set refresh frequency for current session only."
 msgstr "仅为当前会话设置刷新频率。"
@@ -17453,10 +17334,9 @@ msgstr "设置此看板的自动刷新频率。看板将按指定间隔重新加
 msgid "Set up an email report"
 msgstr "设置邮件报表"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Set up basic details, such as name and description."
-msgstr "设置基本详细信息，例如名称和描述。"
+msgstr "设置名称和描述等基本信息。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
 # lv, pt_BR, ru, sk, sr, sr_Latn, tr, uk]
@@ -17896,11 +17776,9 @@ msgstr "跳转到主要内容"
 msgid "Skipped"
 msgstr "已跳过"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "Skipped %d system themes that cannot be deleted"
-msgstr "跳过了 %d 个无法删除的系统主题"
+msgstr "已跳过 %d 个无法删除的系统主题"
 
 msgid "Slice Id"
 msgstr "切片 ID"
@@ -17971,18 +17849,16 @@ msgid ""
 "virtual dataset."
 msgstr "此虚拟数据集中引用的物理表会继承一些筛选器。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Some groups could not be resolved and are shown as IDs."
-msgstr "某些组无法解析，已显示为ID。"
+msgstr "部分组无法解析，已显示为 ID。"
 
 msgid "Some layers could not be loaded"
 msgstr "部分图层无法加载"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Some permissions could not be resolved and are shown as IDs."
-msgstr "某些权限无法解析，已显示为ID。"
+msgstr "部分权限无法解析，已显示为 ID。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
 # sr_Latn]
@@ -18209,17 +18085,13 @@ msgstr "具体日期/时间"
 msgid "Specific user"
 msgstr "指定用户"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Specify name to CREATE TABLE AS schema in: public"
-msgstr "指定在 public 模式中执行 CREATE TABLE AS 时的名称"
+msgstr "指定要 CREATE TABLE AS 的名称（模式：public）"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Specify name to CREATE VIEW AS schema in: public"
-msgstr "在 public 中指定要创建视图的架构名称"
+msgstr "指定要 CREATE VIEW AS 的名称（模式：public）"
 
 #, fuzzy
 msgid ""
@@ -18433,10 +18305,9 @@ msgstr "描边"
 msgid "Structural"
 msgstr "结构"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Structure is managed by the upstream semantic layer and is read-only."
-msgstr "结构由上游语义层管理，且为只读。"
+msgstr "结构由上游语义层管理，为只读。"
 
 msgid "Style"
 msgstr "风格"
@@ -18457,8 +18328,6 @@ msgstr "子域"
 msgid "Subgroup %s"
 msgstr "子分组 %s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# fr, it, ja, lv, mi, nl, ru, sk, sl, tr, uk]
 #, fuzzy
 msgid "Subject"
 msgstr "主体"
@@ -18471,8 +18340,6 @@ msgstr "主题列表"
 msgid "Subject type"
 msgstr "主题类型"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# fr, it, ja, lv, mi, nl, ru, sk, sl, tr, uk]
 #, fuzzy
 msgid "Subjects"
 msgstr "主体"
@@ -18644,8 +18511,6 @@ msgstr "系统主题 - 只读"
 msgid "System dark theme removed"
 msgstr "系统深色主题已移除"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
 msgid "System default theme removed"
 msgstr "系统默认主题已移除"
 
@@ -18855,10 +18720,9 @@ msgstr "任务参数无效。"
 msgid "Tasks"
 msgstr "任务"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Tasks will appear here as background operations are executed."
-msgstr "后台操作执行时，任务将在此处显示。"
+msgstr "执行后台操作时，任务会显示在此处。"
 
 #, fuzzy
 msgid ""
@@ -19030,8 +18894,6 @@ msgid ""
 "interactive polygons, lines and points (circles, icons and/or texts)."
 msgstr "GeoJsonLayer 接收 GeoJSON 格式的数据，并将其渲染为交互式多边形、线条和点（圆形、图标和/或文本）。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
 msgid ""
 "The Global Task Framework is not enabled. Please contact your "
 "administrator to enable the GLOBAL_TASK_FRAMEWORK feature flag."
@@ -19542,8 +19404,7 @@ msgstr "返回图表x轴数值的数据集列/指标。"
 msgid "The dataset column/metric that returns the values on your chart's y-axis."
 msgstr "返回图表y轴数值的数据集列/指标。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, fr,
-# ja, lv, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "The dataset columns will be automatically synced\n"
 "              based on the changes in your SQL query. If your changes "
@@ -19551,8 +19412,9 @@ msgid ""
 "              impact the column definitions, you might want to skip this "
 "step."
 msgstr ""
-"数据集列将根据SQL查询中的更改自动同步。\n"
-"如果您的更改不影响列定义，您可能希望跳过此步骤。"
+"数据集列将根据您的 SQL 查询更改自动同步。\n"
+"              如果更改不影响列定义，\n"
+"              您可以跳过此步骤。"
 
 msgid ""
 "The dataset configuration exposed here\n"
@@ -20207,13 +20069,12 @@ msgstr "报表将发送到您的电子邮件"
 msgid "The restored time range limits are invalid."
 msgstr "恢复的时间范围限制无效。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "The result of this query must be a value capable of numeric "
 "interpretation e.g. 1, 1.0, or \"1\" (compatible with Python's float() "
 "function)."
-msgstr "此查询的结果必须是一个能够进行数值解释的值，例如 1、1.0 或 \"1\"（与 Python 的 float() 函数兼容）。"
+msgstr "此查询的结果必须可解析为数值，例如 1、1.0 或 \"1\"（兼容 Python 的 float() 函数）。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
 # es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -21566,11 +21427,9 @@ msgstr ""
 msgid "This dataset has no time column, so time range limits don't apply."
 msgstr "此数据集没有时间列，因此时间范围限制不适用。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "This dataset is managed externally, and can't be edited in Superset"
-msgstr "此数据集由外部管理，无法在Superset中编辑"
+msgstr "此数据集由外部管理，无法在 Superset 中编辑"
 
 msgid ""
 "This dataset is partitioned. Listing filter values without a time range "
@@ -21590,12 +21449,11 @@ msgid ""
 "compatible dimension."
 msgstr "此维度与当前选择不兼容。请选择兼容的维度。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, fr, ja,
-# lv, ro, ru, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "This email is already associated with an account. Please choose another "
 "one."
-msgstr "此邮箱已关联到一个账户。请选择其他邮箱。"
+msgstr "此邮箱已与某个账号关联，请更换其他邮箱。"
 
 #, python-format
 msgid ""
@@ -21679,19 +21537,17 @@ msgstr "此文件夹仅支持列"
 msgid "This folder only supports metrics"
 msgstr "此文件夹仅支持指标"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "This is a default columns folder. Its name cannot be changed or removed. "
 "It can stay empty but will only accept column items."
-msgstr "这是一个默认的列文件夹。其名称无法更改或删除。它可以保持为空，但只能接受列项目。"
+msgstr "这是默认的列文件夹。其名称不能更改或移除。它可以保持为空，但只能放入列项。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid ""
 "This is a default metrics folder. Its name cannot be changed or removed. "
 "It can stay empty but will only accept metric items."
-msgstr "这是一个默认的指标文件夹。其名称无法更改或删除。它可以保持为空，但只能接受指标项目。"
+msgstr "这是默认的指标文件夹。其名称不能更改或移除。它可以保持为空，但只能放入指标项。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
 # lv, ro, ru, sk, sr, sr_Latn, tr, uk]
@@ -21775,12 +21631,11 @@ msgstr "此链接打开的时间范围开始时间早于此看板允许的时间
 msgid "This link opened a time range with no start or end date."
 msgstr "此链接打开的时间范围没有开始或结束日期。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid ""
 "This link will take you to an external website. We cannot guarantee the "
 "safety of external destinations."
-msgstr "此链接将带您前往外部网站。我们无法保证外部目标的安全性。"
+msgstr "此链接将带您前往外部网站，我们无法保证外部目标的安全性。"
 
 msgid "This markdown component has an error."
 msgstr "此 markdown 组件有错误。"
@@ -21837,10 +21692,9 @@ msgid ""
 "end date, then try again."
 msgstr "此指标需要时间范围。请选择包含开始和结束日期的时间范围，然后重试。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, fr, ja,
-# lv, ro, ru, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "This name is already taken. Please choose another one."
-msgstr "此名称已被占用。请选择另一个名称。"
+msgstr "此名称已被占用，请选择其他名称。"
 
 msgid "This option has been disabled by the administrator."
 msgstr "此选项已被管理员禁用。"
@@ -22074,10 +21928,9 @@ msgstr ""
 "此次更新会在复用已存储凭据的同时，更改连接的实际目标（主机或端口、引擎参数、SSH 隧道端点或 OAuth2 端点 URI）。请提供真实密码（或 "
 "SSH 隧道凭据、OAuth2 客户端密钥），以确认更改连接目标。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, pt_BR, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "This username is already taken. Please choose another one."
-msgstr "该用户名已被占用。请选择另一个用户名。"
+msgstr "此用户名已被占用，请选择其他用户名。"
 
 msgid "This value should be greater than the left target value"
 msgstr "这个值应该大于左边的目标值"
@@ -22436,13 +22289,11 @@ msgstr "已超时"
 msgid "Timeline"
 msgstr "时间线"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
 #, fuzzy, python-format
 msgid ""
 "Timeout configured (%s seconds) but no abort handler defined. Task will "
 "continue running past the timeout."
-msgstr "已配置超时（%s 秒），但未定义中止处理程序。任务将在超时后继续运行。"
+msgstr "已配置超时（%s 秒），但未定义中止处理程序。超时后任务将继续运行。"
 
 msgid "Timeout error"
 msgstr "超时错误"
@@ -22509,10 +22360,9 @@ msgstr "今天"
 msgid "Toggle to show/hide the All, Invert, and Highlight buttons in the legend."
 msgstr "切换以显示/隐藏图例中的“全部”“反转”和“高亮”按钮。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Token Request URI"
-msgstr "令牌请求URI"
+msgstr "令牌请求 URI"
 
 #, fuzzy
 msgid "Tokens expired or expiring soon"
@@ -22745,10 +22595,9 @@ msgstr "截断指标轴。可通过指定最小或最大界限来覆盖。"
 msgid "Truncates the specified date to the accuracy specified by the date unit."
 msgstr "将指定的日期截取为指定的日期单位精度。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Trust this URL and don't ask again"
-msgstr "信任此URL且不再询问"
+msgstr "信任此 URL 且不再询问"
 
 msgid "Try a different search term"
 msgstr "请尝试其他搜索词"
@@ -22797,8 +22646,6 @@ msgstr "输入一个值..."
 msgid "Type is required"
 msgstr "类型是必需的"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
 msgid "Type of Google Sheets allowed"
 msgstr "允许的 Google Sheets 类型"
 
@@ -22912,11 +22759,9 @@ msgstr ""
 "无法连接。请确认服务账号已设置以下角色：\"Cloud Datastore Viewer\"、\"Cloud Datastore "
 "User\"、\"Cloud Datastore Creator\""
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "Unable to create chart without a query id."
-msgstr "无法在没有查询ID的情况下创建图表。"
+msgstr "缺少查询 ID，无法创建图表。"
 
 # lv, ru, sk, sr, sr_Latn, tr, uk]
 msgid ""
@@ -23114,10 +22959,9 @@ msgstr "未知输入格式"
 msgid "Unknown time range limits key(s): %(keys)s"
 msgstr "未知的时间范围限制键：%(keys)s"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
+#, fuzzy
 msgid "Unknown tokens will be highlighted as warnings."
-msgstr "未知令牌将高亮显示为警告。"
+msgstr "未知令牌会以警告形式高亮显示。"
 
 msgid "Unknown type"
 msgstr "未知类型"
@@ -23151,9 +22995,9 @@ msgid ""
 "explicitly filter the dataset."
 msgstr "无法识别地区 %s；请选择匹配的国家/地区格式，或明确筛选数据集。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [no refs]
+#, fuzzy
 msgid "Unsafe link blocked"
-msgstr "已阻止不安全链接"
+msgstr "已拦截不安全链接"
 
 #, python-format
 msgid "Unsafe return type for function %(func)s: %(value_type)s"
@@ -23173,10 +23017,9 @@ msgstr "不支持的子句类型: %(clause)s"
 msgid "Unsupported country or region_format for typed geographic chart"
 msgstr "此类型化地理图表不支持指定的国家/地区或 region_format"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Unsupported file type. Please use CSV, Excel, or Columnar files."
-msgstr "不支持的文件类型。请使用CSV、Excel或列式文件。"
+msgstr "不支持的文件类型。请使用 CSV、Excel 或列式文件。"
 
 #, python-format
 msgid "Unsupported post processing operation: %(operation)s"
@@ -23279,11 +23122,9 @@ msgstr "上传Excel到数据库"
 msgid "Upload JSON file"
 msgstr "上传JSON文件"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "Upload a file with a valid extension. Valid: [%s]"
-msgstr "上传一个扩展名有效的文件。有效扩展名：[%s]"
+msgstr "请上传扩展名有效的文件。有效扩展名：[%s]"
 
 msgid "Upload credentials"
 msgstr "上传凭据"
@@ -23555,11 +23396,9 @@ msgstr "验证查询"
 msgid "Validate your expression"
 msgstr "验证您的表达式"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fr, ja, lv, mi, ro, ru, sk, sr, sr_Latn, tr, uk]
-#, python-format
+#, fuzzy, python-format
 msgid "Validating connectivity for %s"
-msgstr "正在验证 %s 的连接性"
+msgstr "正在验证 %s 的连接"
 
 msgid "Validating..."
 msgstr "验证中..."
@@ -23918,8 +23757,6 @@ msgstr "正在等待 %s 个前置任务完成"
 msgid "Waiting on database..."
 msgstr "正在等待数据库..."
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ru, sk, sr, sr_Latn, tr, uk]
 msgid "Warehouse"
 msgstr "仓库"
 
@@ -24013,12 +23850,9 @@ msgstr "周日为一周开始"
 msgid "Weekly Report"
 msgstr "周报"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
-#, python-format
+#, fuzzy, python-format
 msgid "Weekly Report for %s"
-msgstr "%s 的周报"
+msgstr "%s 的每周报表"
 
 msgid "Weekly seasonality"
 msgstr "周度季节性"
@@ -24608,8 +24442,6 @@ msgid ""
 "been opened for editing."
 msgstr "您已订阅此看板。已打开您现有的报表进行编辑。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, ja, lv,
-# ru, sr, sr_Latn, uk]
 msgid "You are editing a query from the virtual dataset "
 msgstr "您正在编辑来自虚拟数据集的查询 "
 
@@ -24680,11 +24512,9 @@ msgstr "您可以在"
 msgid "You can add the components in the edit mode."
 msgstr "您可以在编辑模式下添加组件。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
+#, fuzzy
 msgid "You can also just click on the chart to apply cross-filter."
-msgstr "您也可以直接点击图表应用交叉筛选。"
+msgstr "您也可以直接点击图表来应用交叉筛选。"
 
 #, fuzzy
 msgid "You can also select an authorized account in Run as."
@@ -24955,13 +24785,11 @@ msgid ""
 "dataset editor to request modifications or edit access."
 msgstr "您必须是数据集编辑者才能删除。请联系数据集编辑者请求修改或编辑权限。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fi, fr, it, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn,
-# th, tr, uk]
+#, fuzzy
 msgid ""
 "You must be a dataset editor in order to edit. Please reach out to a "
 "dataset editor to request modifications or edit access."
-msgstr "您必须是数据集编辑者才能编辑。请联系数据集编辑者请求修改或编辑权限。"
+msgstr "您必须是数据集编辑者才能编辑。请联系数据集编辑者申请修改或编辑权限。"
 
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ja, tr]
 msgid "You must change your password before continuing."
@@ -25073,10 +24901,9 @@ msgstr "您的更改已被接受，但尚未生效。"
 msgid "Your changes were saved, discarded or expired elsewhere."
 msgstr "您的更改已在其他位置被保存、丢弃或过期。"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
-# lv, ro, ru, sk, sr, sr_Latn, tr, uk]
+#, fuzzy
 msgid "Your changes will be lost if you leave without saving."
-msgstr "若不保存即离开，您的更改将丢失。"
+msgstr "若不保存就离开，您的更改将丢失。"
 
 msgid "Your chart is not up to date"
 msgstr "您的图表不是最新的"
@@ -25634,9 +25461,6 @@ msgstr "描述"
 msgid "deviation"
 msgstr "偏差"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ar, ca, cs,
-# de, es, fa, fr, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr,
-# uk]
 msgid "dialect+driver://username:password@host:port/database"
 msgstr "dialect+driver://username:password@host:port/database"
 
@@ -25694,8 +25518,6 @@ msgstr "例如 embedded_viewer"
 msgid "e.g. hive or hive/sales"
 msgstr "例如 hive 或 hive/sales"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fr, ja, lv, mi, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn, tr, uk]
 msgid "e.g. hive_metastore"
 msgstr "例如：hive_metastore"
 
@@ -25730,8 +25552,6 @@ msgstr "例如：world_population"
 msgid "e.g. your-project-1234-a1"
 msgstr "例如 your-project-1234-a1"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: de, sr,
-# sr_Latn]
 msgid "e.g., CI/CD Pipeline, Analytics Script"
 msgstr "例如：CI/CD 流水线、分析脚本"
 
@@ -25741,11 +25561,9 @@ msgstr "例如：最近 5 分钟"
 msgid "edit mode"
 msgstr "编辑模式"
 
-# Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: ca, cs, de,
-# es, fa, fi, fr, it, ja, lv, mi, nl, pl, pt_BR, ro, ru, sk, sl, sr, sr_Latn,
-# th, tr, uk]
+#, fuzzy
 msgid "editors"
-msgstr "编辑"
+msgstr "编辑者"
 
 msgid "email subject"
 msgstr "邮件主题"
