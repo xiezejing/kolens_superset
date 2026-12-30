@@ -1136,23 +1136,18 @@ msgstr "156周"
 msgid "156 weeks ago"
 msgstr "156周之前"
 
-#, fuzzy
 msgid "1AS"
 msgstr "1 年"
 
-#, fuzzy
 msgid "1D"
 msgstr "1 天"
 
-#, fuzzy
 msgid "1H"
 msgstr "1 小时"
 
-#, fuzzy
 msgid "1M"
 msgstr "1 个月"
 
-#, fuzzy
 msgid "1T"
 msgstr "1 分钟"
 
@@ -1252,7 +1247,6 @@ msgstr "7个日历日的频率"
 msgid "7 days"
 msgstr "7天"
 
-#, fuzzy
 msgid "7D"
 msgstr "7 天"
 
@@ -24590,7 +24584,6 @@ msgstr "数值"
 msgid "numeric type icon"
 msgstr "数值类型图标"
 
-#, fuzzy
 msgid "of"
 msgstr "共"
 
